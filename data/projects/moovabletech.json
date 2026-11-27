@@ -12,40 +12,27 @@
   "timeline": "January 2026 — Present",
   "coverImage": "/images/projects/moovabletech/cover.png",
   "color": "#FFD400",
-  "overview": "Moovable is a connected logistics operating system for the people who move goods across Africa. I led the design of a six-surface product ecosystem that connects businesses, logistics operators, riders and administrators through role-based workflows, replacing fragmented WhatsApp coordination with shared operational records.",
+  "overview": "Moovable is a connected logistics operating system for the people who move goods across Africa. I led the design of a role-based product ecosystem that connects businesses, logistics operators and administrators through shared operational records, replacing fragmented WhatsApp coordination with structured logistics workflows.",
   "problem": "Logistics is a chain of human decisions. Shipment details, rider communication, dispatch decisions and tracking updates lived across conversations, making a shared understanding of each delivery difficult to maintain as activity grew.",
-  "solution": "Three web portals and three mobile apps share one product language: a Business Portal, Operator Portal, Admin Portal, Rider App, Business App and Operator App. Each experience is tailored to a role, while the workflows between roles stay connected.",
+  "solution": "A connected web platform with dedicated Business, Operator and Admin portals. Each experience is tailored to the responsibilities of its role, while the workflows between roles share one product language and one operational record.",
   "targetAudience": [
     "Businesses shipping goods",
     "Logistics operators and fleet owners",
-    "Riders and delivery drivers",
     "Platform administrators"
   ],
-  "regions": ["Nigeria", "Africa"],
+  "regions": ["Lagos, Nigeria"],
   "features": [
     {
       "title": "Business Portal",
-      "description": "Shipment creation, bulk uploads, tracking and business delivery management."
+      "description": "Shipment creation, bulk uploads, delivery tracking and business delivery management."
     },
     {
       "title": "Operator Portal",
-      "description": "Fleet management, coverage, dispatch and delivery operations."
+      "description": "Fleet management, coverage, dispatch and day-to-day delivery operations."
     },
     {
       "title": "Admin Portal",
       "description": "Platform oversight, operational controls and configuration."
-    },
-    {
-      "title": "Rider App",
-      "description": "Assigned deliveries, trip evidence, communication and in-field updates."
-    },
-    {
-      "title": "Business App",
-      "description": "Shipment management and tracking on the go."
-    },
-    {
-      "title": "Operator App",
-      "description": "Mobile access to operator and dispatch workflows."
     }
   ],
   "techStack": [
@@ -53,14 +40,13 @@
     { "name": "Product Ownership", "category": "design" },
     { "name": "Design Systems", "category": "design" },
     { "name": "Figma", "category": "tools" },
-    { "name": "Web Portals", "category": "frontend" },
-    { "name": "Mobile Apps", "category": "frontend" }
+    { "name": "Web Portals", "category": "frontend" }
   ],
   "architecture": {
-    "title": "One product language across six surfaces",
-    "description": "The work spans web portals and mobile apps with different operational contexts but a shared design language. Components, interaction patterns and product terminology are reused so workflows that cross roles feel like one system.",
+    "title": "One product language across three portals",
+    "description": "The work spans three web portals with different operational contexts but a shared design language. Components, interaction patterns and product terminology are reused so workflows that cross roles feel like one system.",
     "highlights": [
-      "Role-based information architecture across three web portals and three mobile apps",
+      "Role-based information architecture across Business, Operator and Admin portals",
       "Shared design system, reusable components and interaction patterns",
       "Complex operational workflows including bulk shipments, geofencing, pricing, wallets and integrations",
       "Implementation review against approved designs before formal QA"
@@ -70,12 +56,12 @@
     {
       "metric": "Major screens and modals designed",
       "value": "450+",
-      "description": "Across multi-module portals and role-based mobile experiences"
+      "description": "Across multi-module portals and operational workflows"
     },
     {
-      "metric": "Connected product surfaces",
-      "value": "6",
-      "description": "Three web portals and three mobile apps"
+      "metric": "Connected web portals",
+      "value": "3",
+      "description": "Business, Operator and Admin experiences"
     },
     {
       "metric": "Developers collaborating",
@@ -90,5 +76,381 @@
       "type": "live"
     }
   ],
-  "images": []
+  "images": [],
+  "studyDoc": {
+    "badge": "Logistics operating system",
+    "tagline": "A product design and product ownership case study",
+    "meta": [
+      { "label": "Company", "value": "Moovable Technology Limited" },
+      { "label": "Timeline", "value": "January 2026 — Present" },
+      { "label": "Scope", "value": "Web portals · Operational workflows" },
+      { "label": "Team", "value": "Six-person development team" },
+      { "label": "Location", "value": "Lagos, Nigeria" }
+    ],
+    "sections": [
+      {
+        "id": "summary",
+        "nav": "Overview",
+        "title": "Project overview",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "lead": true,
+            "paragraphs": [
+              "Moovable is a connected logistics operating system for the people who move goods across Africa. I led the design of a product ecosystem that connects businesses, logistics operators and administrators through role-based workflows, replacing fragmented WhatsApp coordination with shared operational records.",
+              "The work spans three web portals. Each experience is tailored to a particular operational context, with a shared product language connecting the workflows that cross roles. My challenge was to translate the operational reality into a product structure that would be understandable to each participant, while supporting more complex requirements such as bulk shipments, fleet operations, geographical coverage, pricing and financial workflows."
+            ]
+          },
+          {
+            "type": "figure",
+            "figure": {
+              "src": "/images/projects/moovabletech/homepage.jpg",
+              "alt": "Moovable’s public homepage with shipping containers, logistics vehicles and the headline Africa moves. Moovable powers it.",
+              "caption": "Moovable’s current public homepage · Captured 26 November 2026."
+            }
+          },
+          {
+            "type": "stats",
+            "stats": [
+              {
+                "value": "450+",
+                "label": "Major screens and modals",
+                "description": "Designed across multi-module portals"
+              },
+              {
+                "value": "3",
+                "label": "Connected portals",
+                "description": "Business, Operator and Admin"
+              },
+              {
+                "value": "6",
+                "label": "Developers",
+                "description": "Collaborating on the product"
+              },
+              {
+                "value": "Jan 2026",
+                "label": "Started",
+                "description": "Ongoing product work"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "problem",
+        "nav": "The Problem",
+        "title": "Context & problem",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Moving goods reliably requires several independent actors to coordinate the same delivery, often across different locations, devices and levels of operational responsibility.",
+              "At Moovable, the starting point was existing logistics activity coordinated through WhatsApp and other manual processes. Shipment details, rider communication, dispatch decisions and tracking updates lived across conversations. This made a shared understanding of each delivery difficult to maintain as activity grew."
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Coordination",
+                "body": "Shipment requests, rider updates and dispatch instructions can be spread across conversations, creating a need for centralised operational records."
+              },
+              {
+                "title": "Visibility",
+                "body": "Businesses need shipment visibility. Operators need fleet and dispatch control. Administrators need platform oversight. Each role needs a different view of the same delivery."
+              },
+              {
+                "title": "Scale",
+                "body": "High-volume deliveries, region boundaries, hub coverage, pricing and integrations require structured workflows that can support more than a single shipment."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "The design problem",
+              "text": "How might a logistics platform make every delivery understandable to every role involved, without flattening the different responsibilities each role carries?",
+              "tone": "brand"
+            }
+          }
+        ]
+      },
+      {
+        "id": "solution",
+        "nav": "The Solution",
+        "title": "The product solution",
+        "intro": "One system. Three connected experiences. Each portal is tailored to its role while sharing one operational record.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Business Portal",
+                "body": "Businesses create individual or bulk shipments, review delivery requirements and track progress without calling the driver. The portal holds shipment creation, tracking and delivery history in one place."
+              },
+              {
+                "title": "Operator Portal",
+                "body": "Operators manage fleet availability, coverage, dispatch and delivery operations. The portal supports the coordination work that keeps shipments moving and makes responsibilities visible across the team."
+              },
+              {
+                "title": "Admin Portal",
+                "body": "Administrators oversee platform activity, operational controls and configuration. The portal brings platform-level decisions and oversight into a structured environment."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "Shared product language",
+              "text": "The portals share components, interaction patterns and terminology, so a workflow that starts in one role and continues in another still feels like one product.",
+              "tone": "warm"
+            }
+          },
+          {
+            "type": "paragraphs",
+            "heading": "How the experience comes together",
+            "paragraphs": [
+              "A high-level view of the delivery journey and the responsibilities the product supports."
+            ]
+          },
+          {
+            "type": "timeline",
+            "timeline": [
+              {
+                "when": "01",
+                "title": "Create",
+                "body": "A business prepares shipment details, individually or in bulk, and submits the delivery requirements."
+              },
+              {
+                "when": "02",
+                "title": "Coordinate",
+                "body": "Operators manage coverage, fleet availability and dispatch decisions against the request."
+              },
+              {
+                "when": "03",
+                "title": "Deliver",
+                "body": "Riders handle the delivery while operational updates keep each participant informed."
+              },
+              {
+                "when": "04",
+                "title": "Track & reconcile",
+                "body": "Teams review progress, delivery records and financial activity after the delivery is complete."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "role",
+        "nav": "My Role",
+        "title": "My involvement",
+        "intro": "My role combines end-to-end product design with Product Owner responsibilities. I work across the product lifecycle, translating operational requirements into usable experiences and helping the team agree on what to build.",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Since joining in January 2026, I have designed 450+ major screens and modals across multi-module portals and role-based workflows. I also extend an existing design system, maintain reusable components and collaborate with a six-person development team to turn designs into implemented product behaviour."
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "cards": [
+              {
+                "title": "Lead Product Designer",
+                "body": "Translate operational research into user flows, information architecture and interfaces. Design responsive and role-specific workflows across the portals. Explore complex geospatial interactions through independent research. Extend the design system, component library and interaction patterns. Document designs and review implementation fidelity before formal QA."
+              },
+              {
+                "title": "Product Owner",
+                "body": "Interpret requirements with stakeholders and clarify expected feature behaviour. Contribute to feature prioritisation and product roadmap conversations. Work with developers on user flows, specifications and implementation decisions. Participate in sprint planning, product demonstrations and feature reviews. Help make release decisions and request corrections when implementation diverges from agreed designs."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "process",
+        "nav": "Design Process",
+        "title": "Approach & design process",
+        "intro": "A logistics operating system requires continual work across research, interaction design, requirements and engineering. My approach connects those activities so the design can evolve alongside the product.",
+        "blocks": [
+          {
+            "type": "numbered",
+            "items": [
+              "Understand the operational reality: study how shipments, rider communication, dispatch and fleet activities were coordinated, including WhatsApp-based processes. Identify where a digital workflow can create clearer responsibilities and visibility.",
+              "Define the workflows and roles: translate operational activities into centralised user flows across the Business, Operator and Admin portals. Map which role needs to act, which information supports that action, and how work passes between participants.",
+              "Design and maintain consistency: develop the screens and modals required for each module, extend the existing design system, and reuse established components and interaction patterns as the scope expands.",
+              "Collaborate on implementation: agree on feature behaviour with the development team, interpret requirements and document designs. Sprint planning, product demonstrations and feature reviews create opportunities to resolve questions before release.",
+              "Review, validate and improve: review implemented interfaces and functionality against approved designs before formal QA. Raise discrepancies for correction and incorporate feedback from early organisational testing into subsequent design decisions."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decisions",
+        "nav": "Design Decisions",
+        "title": "Design decisions & product detail",
+        "intro": "Beyond the main delivery journey, I designed modules that address the operational, financial and technical needs of a logistics business. Three areas illustrate the depth of that work.",
+        "blocks": [
+          {
+            "type": "table",
+            "table": {
+              "headers": ["Area", "The challenge", "My contribution"],
+              "rows": [
+                [
+                  "Bulk deliveries & CSV uploads",
+                  "Entering delivery information individually becomes increasingly demanding for organisations managing many shipments. A bulk workflow has to translate spreadsheet data into a structured product experience.",
+                  "I designed bulk shipment creation and CSV upload experiences, alongside shipment creation and tracking. Veloura tested a shipment and shared feedback that informed changes to the bulk-shipment upload flow."
+                ],
+                [
+                  "Geofencing, regions & hubs",
+                  "Logistics involves physical locations and boundaries. Teams need to work with service areas, hubs and regions, while understanding how geographical coverage relates to delivery operations.",
+                  "I designed geofencing and hub-management experiences covering geographic boundaries, region management and operational coverage, informed by independent research into complex geospatial design challenges."
+                ],
+                [
+                  "Pricing, wallets & integrations",
+                  "A connected logistics system needs to support deliveries financially and technically. Pricing, balances, payouts and external integrations introduce different kinds of information and workflows.",
+                  "I designed distance- and location-based delivery pricing, wallets and payouts, API management, webhooks, partner integrations and developer settings."
+                ]
+              ],
+              "note": "Present requirements in the context of the user’s task, maintain clear information hierarchy and use consistent interaction patterns across operational and configuration-heavy modules."
+            }
+          },
+          {
+            "type": "cards",
+            "heading": "Work across the wider suite",
+            "intro": "Selected modules and responsibilities from the product design scope.",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Shipment operations",
+                "body": "Individual and bulk shipment creation, delivery tracking, delivery history and rider communication."
+              },
+              {
+                "title": "Fleet & dispatch",
+                "body": "Fleet management, operational coordination and dispatch workflows."
+              },
+              {
+                "title": "Coverage & hubs",
+                "body": "Geofencing, geographic boundaries, region management and operational coverage."
+              },
+              {
+                "title": "Commercial tools",
+                "body": "Distance- and location-based pricing, wallets, payouts and billing records."
+              },
+              {
+                "title": "Technical integrations",
+                "body": "API management, webhooks, partner integrations and developer settings."
+              },
+              {
+                "title": "Design system",
+                "body": "Reusable components, consistent interactions and design documentation across the ecosystem."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "impact",
+        "nav": "Impact",
+        "title": "Validation & impact",
+        "intro": "Early organisational use and adoption provided a real-world context for the product’s continued development.",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Veloura tested a shipment and provided feedback that informed changes to the bulk-shipment upload flow. M-KOPA and Veloura signed agreements to adopt the platform. These are early signals of organisational interest alongside the ongoing product work."
+            ]
+          },
+          {
+            "type": "stats",
+            "heading": "Reported platform operating scale",
+            "stats": [
+              {
+                "value": "₦2B+",
+                "label": "Goods moved through Moovable",
+                "description": "Reported cumulative goods value handled through the platform."
+              },
+              {
+                "value": "₦14M+",
+                "label": "Goods value every two weeks",
+                "description": "Reported value of goods processed by the platform in a two-week period."
+              }
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Reported in my CV. These figures describe platform-wide goods value and do not represent company revenue."
+            ]
+          },
+          {
+            "type": "stats",
+            "heading": "Public platform figures",
+            "stats": [
+              {
+                "value": "2,000+",
+                "label": "Pilot shipments processed",
+                "description": "Reported on Moovable’s public homepage."
+              },
+              {
+                "value": "70+",
+                "label": "Verified operators",
+                "description": "Reported on Moovable’s public homepage."
+              },
+              {
+                "value": "72%",
+                "label": "Operators active after three months",
+                "description": "Reported on Moovable’s public homepage."
+              }
+            ]
+          },
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Reported on Moovable’s public homepage, reviewed 26 November 2026. These are platform-level figures. Design-specific outcome measurement is separate."
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "cards": [
+              {
+                "title": "Design delivery",
+                "body": "450+ major screens and modals across three connected portals, with reusable interaction patterns and an extended design system."
+              },
+              {
+                "title": "Product delivery & learning",
+                "body": "Requirements collaboration, sprint involvement, implementation reviews and early customer feedback inform continuous refinement."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reflection",
+        "nav": "Reflection",
+        "title": "Reflection",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "This project reinforces how important it is to understand the operations behind an interface. Each role needs a clear experience for its own responsibilities, and the connections between those experiences are just as important.",
+              "Combining product ownership and design gives me the opportunity to work across the requirements, interface decisions, technical collaboration and implementation review that turn a complex product into a coherent experience. Moovable is an ongoing project, and continued customer feedback remains part of the product’s development."
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "Moovable",
+              "text": "One system, three connected experiences, built around the people who move goods across Africa.",
+              "tone": "brand"
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

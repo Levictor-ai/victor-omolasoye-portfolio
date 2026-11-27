@@ -31,7 +31,6 @@ declare module 'lucide-react' {
   export const Wrench: Icon;
   export const Clock: Icon;
   export const ChevronDown: Icon;
-  export const ChevronLeft: Icon;
   export const ChevronRight: Icon;
   export const LayoutGrid: Icon;
   export const PenTool: Icon;
@@ -56,22 +55,4 @@ declare module 'lucide-react' {
   export const House: Icon;
   export const Lightbulb: Icon;
   export const Ruler: Icon;
-  export const Camera: Icon;
-  export const Boxes: Icon;
-  export const Building2: Icon;
-  export const CircleDollarSign: Icon;
-  export const Compass: Icon;
-  export const MapPinned: Icon;
-  export const Package: Icon;
-  export const Route: Icon;
-  export const Truck: Icon;
-  export const Wallet: Icon;
-  export const History: Icon;
-  export const Navigation: Icon;
-  export const Receipt: Icon;
-  export const MessageCircle: Icon;
-  export const HelpCircle: Icon;
-  export const User: Icon;
-  export const CreditCard: Icon;
-  export const Bell: Icon;
 }
