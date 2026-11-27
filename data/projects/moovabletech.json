@@ -1,67 +1,94 @@
 {
   "slug": "moovabletech",
   "category": "product",
-  "title": "Moovabletech",
-  "subtitle": "Mobility & Logistics Platform",
-  "role": "UI/UX Product Designer",
+  "featured": true,
+  "featuredOrder": 1,
+  "title": "Moovable",
+  "subtitle": "A connected logistics operating system for Africa",
+  "role": "Lead Product Designer & Product Owner",
   "company": "Moovable Technology Limited",
-  "companyUrl": null,
-  "period": "Jan 2026 — Present",
+  "companyUrl": "https://getmoovable.com/",
+  "period": "2026",
+  "timeline": "January 2026 — Present",
   "coverImage": "/images/projects/moovabletech/cover.png",
-  "color": "#1A1A1A",
-  "overview": "Moovabletech is a mobility and logistics platform designed to streamline urban transportation and delivery services across African cities. The product focuses on reliability, real-time tracking, and seamless payment integration.",
-  "problem": "Urban mobility in African cities faced challenges with unreliable tracking, inconsistent pricing, fragmented payment options, and poor user experience across existing platforms.",
-  "solution": "A unified mobility platform with real-time GPS tracking, transparent fare calculation, multi-payment support (card, mobile money, cash), and an intuitive interface optimized for low-bandwidth environments.",
-  "targetAudience": ["Urban Commuters", "Delivery Businesses", "Fleet Operators"],
-  "regions": ["Nigeria"],
-  "timeline": "Ongoing",
+  "color": "#FFD400",
+  "overview": "Moovable is a connected logistics operating system for the people who move goods across Africa. I led the design of a six-surface product ecosystem that connects businesses, logistics operators, riders and administrators through role-based workflows, replacing fragmented WhatsApp coordination with shared operational records.",
+  "problem": "Logistics is a chain of human decisions. Shipment details, rider communication, dispatch decisions and tracking updates lived across conversations, making a shared understanding of each delivery difficult to maintain as activity grew.",
+  "solution": "Three web portals and three mobile apps share one product language: a Business Portal, Operator Portal, Admin Portal, Rider App, Business App and Operator App. Each experience is tailored to a role, while the workflows between roles stay connected.",
+  "targetAudience": [
+    "Businesses shipping goods",
+    "Logistics operators and fleet owners",
+    "Riders and delivery drivers",
+    "Platform administrators"
+  ],
+  "regions": ["Nigeria", "Africa"],
   "features": [
     {
-      "title": "Real-Time Tracking",
-      "description": "Live GPS tracking with estimated arrival times and route visualisation, optimised for low-bandwidth networks."
+      "title": "Business Portal",
+      "description": "Shipment creation, bulk uploads, tracking and business delivery management."
     },
     {
-      "title": "Multi-Payment Gateway",
-      "description": "Integrated card payments, mobile money (Paystack, Flutterwave), and cash options with instant confirmation."
+      "title": "Operator Portal",
+      "description": "Fleet management, coverage, dispatch and delivery operations."
     },
     {
-      "title": "Fleet Management Dashboard",
-      "description": "Operator dashboard for managing drivers, monitoring trips, and viewing analytics on fleet performance."
+      "title": "Admin Portal",
+      "description": "Platform oversight, operational controls and configuration."
+    },
+    {
+      "title": "Rider App",
+      "description": "Assigned deliveries, trip evidence, communication and in-field updates."
+    },
+    {
+      "title": "Business App",
+      "description": "Shipment management and tracking on the go."
+    },
+    {
+      "title": "Operator App",
+      "description": "Mobile access to operator and dispatch workflows."
     }
   ],
   "techStack": [
-    { "name": "Figma", "category": "design" },
-    { "name": "Framer", "category": "design" },
-    { "name": "React Native", "category": "frontend" },
-    { "name": "TypeScript", "category": "frontend" },
-    { "name": "Node.js", "category": "backend" },
-    { "name": "PostgreSQL", "category": "backend" },
-    { "name": "Firebase", "category": "backend" },
-    { "name": "Google Maps API", "category": "tools" }
+    { "name": "Product Design", "category": "design" },
+    { "name": "Product Ownership", "category": "design" },
+    { "name": "Design Systems", "category": "design" },
+    { "name": "Figma", "category": "tools" },
+    { "name": "Web Portals", "category": "frontend" },
+    { "name": "Mobile Apps", "category": "frontend" }
   ],
   "architecture": {
-    "title": "Mobile-First with Real-Time Sync",
-    "description": "The platform uses a mobile-first architecture with Firestore real-time listeners for live tracking updates and a Node.js backend for fare calculation and payment orchestration.",
+    "title": "One product language across six surfaces",
+    "description": "The work spans web portals and mobile apps with different operational contexts but a shared design language. Components, interaction patterns and product terminology are reused so workflows that cross roles feel like one system.",
     "highlights": [
-      "Firestore real-time listeners for live GPS updates",
-      "Serverless fare calculation via Firebase Functions",
-      "Offline-first data synchronisation for low-connectivity areas"
+      "Role-based information architecture across three web portals and three mobile apps",
+      "Shared design system, reusable components and interaction patterns",
+      "Complex operational workflows including bulk shipments, geofencing, pricing, wallets and integrations",
+      "Implementation review against approved designs before formal QA"
     ]
   },
   "results": [
     {
-      "metric": "Active Users",
-      "value": "500+",
-      "description": "Beta users across Lagos and Accra"
+      "metric": "Major screens and modals designed",
+      "value": "450+",
+      "description": "Across multi-module portals and role-based mobile experiences"
     },
     {
-      "metric": "On-Time Rate",
-      "value": "92%",
-      "description": "Trip completion within estimated window"
+      "metric": "Connected product surfaces",
+      "value": "6",
+      "description": "Three web portals and three mobile apps"
+    },
+    {
+      "metric": "Developers collaborating",
+      "value": "6",
+      "description": "Working across design, requirements and implementation"
     }
   ],
   "links": [
-    { "label": "Live Platform", "url": "https://getmoovable.com/", "type": "live" }
+    {
+      "label": "Visit live project",
+      "url": "https://getmoovable.com/",
+      "type": "live"
+    }
   ],
   "images": []
 }

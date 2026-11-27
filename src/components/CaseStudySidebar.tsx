@@ -46,16 +46,18 @@ export function CaseStudySidebar({ meta, links, items }: CaseStudySidebarProps) 
 
   return (
     <aside className="lg:sticky lg:top-24 lg:self-start">
-      <dl className="grid grid-cols-2 gap-x-6 gap-y-5 border-b border-ios-separator pb-6 sm:grid-cols-3 lg:block lg:space-y-5 lg:border-b-0 lg:pb-0">
-        {meta.map((row) => (
-          <div key={row.label}>
-            <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-ios-tertiary">
-              {row.label}
-            </dt>
-            <dd className="mt-1 text-sm text-ios-label">{row.value}</dd>
-          </div>
-        ))}
-      </dl>
+      {meta.length > 0 && (
+        <dl className="grid grid-cols-2 gap-x-6 gap-y-5 border-b border-ios-separator pb-6 sm:grid-cols-3 lg:block lg:space-y-5 lg:border-b-0 lg:pb-0">
+          {meta.map((row) => (
+            <div key={row.label}>
+              <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-ios-tertiary">
+                {row.label}
+              </dt>
+              <dd className="mt-1 text-sm text-ios-label">{row.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
 
       {links.length > 0 && (
         <div className="mt-6 flex flex-wrap gap-2 lg:mt-8 lg:flex-col">

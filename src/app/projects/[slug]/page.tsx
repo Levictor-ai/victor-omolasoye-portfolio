@@ -19,6 +19,7 @@ import { CaseStudySidebar } from '@/components/CaseStudySidebar';
 import type { CaseStudyNavItem, CaseStudyMetaRow } from '@/components/CaseStudySidebar';
 import { StudyCaseStudy } from '@/components/StudyCaseStudy';
 import { StudyDocCaseStudy } from '@/components/StudyDocCaseStudy';
+import { MoovableCaseStudy } from '@/components/moovable/MoovableCaseStudy';
 import { buildStudyDoc } from '@/lib/projectStudyDoc';
 import { ButtonLink } from '@/components/ui/Button';
 import { QuoteCard } from '@/components/ui/QuoteCard';
@@ -788,7 +789,9 @@ export default async function ProjectPage({
             Back to projects
           </a>
 
-        {project.study ? (
+        {project.slug === 'moovabletech' ? (
+          <MoovableCaseStudy project={project} />
+        ) : project.study ? (
           <StudyCaseStudy project={project} />
         ) : (
           <StudyDocCaseStudy

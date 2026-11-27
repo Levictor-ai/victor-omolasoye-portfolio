@@ -18,7 +18,7 @@ const VARIANT: Record<ButtonVariant, string> = {
     'bg-ios-electric text-white shadow-ios-button hover:bg-ios-bluePressed active:bg-ios-bluePressed',
   secondary: 'bg-ios-ink text-white hover:bg-black/80',
   outline:
-    'bg-ios-fill text-ios-electric hover:bg-ios-fill-strong',
+    'border border-ios-separator-strong bg-transparent text-ios-ink hover:bg-ios-fill active:bg-ios-fill-strong',
   ghost: 'text-ios-electric hover:bg-ios-fill',
   light: 'bg-white text-ios-ink shadow-ios hover:bg-white/90',
 };
