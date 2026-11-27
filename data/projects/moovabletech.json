@@ -5,14 +5,14 @@
   "featuredOrder": 1,
   "title": "Moovable",
   "subtitle": "A connected logistics operating system for Africa",
-  "role": "Lead Product Designer & Product Owner",
+  "role": "Product Designer & Product Owner",
   "company": "Moovable Technology Limited",
   "companyUrl": "https://getmoovable.com/",
   "period": "2026",
   "timeline": "January 2026 — Present",
   "coverImage": "/images/projects/moovabletech/cover.png",
   "color": "#FFD400",
-  "overview": "Moovable is a connected logistics operating system for the people who move goods across Africa. I led the design of a role-based product ecosystem that connects businesses, logistics operators and administrators through shared operational records, replacing fragmented WhatsApp coordination with structured logistics workflows.",
+  "overview": "Moovable is a connected logistics operating system for the people who move goods across Africa. I contributed to the design of a role-based product ecosystem that connects businesses, logistics operators and administrators through shared operational records, replacing fragmented WhatsApp coordination with structured logistics workflows.",
   "problem": "Logistics is a chain of human decisions. Shipment details, rider communication, dispatch decisions and tracking updates lived across conversations, making a shared understanding of each delivery difficult to maintain as activity grew.",
   "solution": "A connected web platform with dedicated Business, Operator and Admin portals. Each experience is tailored to the responsibilities of its role, while the workflows between roles share one product language and one operational record.",
   "targetAudience": [
@@ -83,8 +83,6 @@
     "meta": [
       { "label": "Company", "value": "Moovable Technology Limited" },
       { "label": "Timeline", "value": "January 2026 — Present" },
-      { "label": "Scope", "value": "Web portals · Operational workflows" },
-      { "label": "Team", "value": "Six-person development team" },
       { "label": "Location", "value": "Lagos, Nigeria" }
     ],
     "sections": [
@@ -97,7 +95,7 @@
             "type": "paragraphs",
             "lead": true,
             "paragraphs": [
-              "Moovable is a connected logistics operating system for the people who move goods across Africa. I led the design of a product ecosystem that connects businesses, logistics operators and administrators through role-based workflows, replacing fragmented WhatsApp coordination with shared operational records.",
+              "Moovable is a connected logistics operating system for the people who move goods across Africa. I contributed to the design of a product ecosystem that connects businesses, logistics operators and administrators through role-based workflows, replacing fragmented WhatsApp coordination with shared operational records.",
               "The work spans three web portals. Each experience is tailored to a particular operational context, with a shared product language connecting the workflows that cross roles. My challenge was to translate the operational reality into a product structure that would be understandable to each participant, while supporting more complex requirements such as bulk shipments, fleet operations, geographical coverage, pricing and financial workflows."
             ]
           },
@@ -246,7 +244,7 @@
         "id": "role",
         "nav": "My Role",
         "title": "My involvement",
-        "intro": "My role combines end-to-end product design with Product Owner responsibilities. I work across the product lifecycle, translating operational requirements into usable experiences and helping the team agree on what to build.",
+        "intro": "My role combines product design with Product Owner responsibilities as part of the team. I work across the product lifecycle, translating operational requirements into usable experiences and contributing to decisions about what to build.",
         "blocks": [
           {
             "type": "paragraphs",
@@ -259,7 +257,7 @@
             "columns": 2,
             "cards": [
               {
-                "title": "Lead Product Designer",
+                "title": "Product Designer",
                 "body": "Translate operational research into user flows, information architecture and interfaces. Design responsive and role-specific workflows across the portals. Explore complex geospatial interactions through independent research. Extend the design system, component library and interaction patterns. Document designs and review implementation fidelity before formal QA."
               },
               {
