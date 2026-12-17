@@ -8,7 +8,7 @@
   "role": "UI Designer",
   "company": "Zanga",
   "period": "2026",
-  "coverImage": "/images/projects/zanga/cover-wide.png",
+  "coverImage": "/images/projects/zanga/cover-wide.jpg",
   "color": "#663398",
   "overview": "Zanga is a roommate and housing discovery app that helps people in Nigeria find compatible roommates and trustworthy shared accommodation with less stress, lower cost and more confidence. The product combines lifestyle matching, verified listings, nearby places, identity verification, in-app messaging and viewing requests into one mobile-first experience.",
   "problem": "Finding a roommate or shared home in Nigeria has no dedicated, structured platform. People post on Twitter, Facebook and WhatsApp groups, ask friends and family, or approach random landlords. These routes are scattered, slow and often unsafe: there is no central place, no trust layer, no structured matching, and too much money is lost to inspection fees, transport and fake listings.",
@@ -88,7 +88,7 @@
   ],
   "architecture": {
     "title": "Five tabs, one connected product",
-    "description": "The experience is organised around five tabs — Discover, Saved, Create, Inbox and Profile — connecting onboarding and matching, search and listing detail, nearby places, chat and viewing requests, and lister tools in one system. A shared design system keeps every state consistent.",
+    "description": "The experience is organised around five tabs â€” Discover, Saved, Create, Inbox and Profile â€” connecting onboarding and matching, search and listing detail, nearby places, chat and viewing requests, and lister tools in one system. A shared design system keeps every state consistent.",
     "highlights": [
       "Onboarding captures city, budget, space type and lifestyle data before discovery",
       "Match scores are explained through a dedicated match breakdown",
@@ -1336,7 +1336,7 @@
           {
             "type": "screens",
             "heading": "Brand entry, onboarding and authentication",
-            "intro": "The splash, welcome and intro screens establish the Zanga promise before asking for anything. Onboarding then collects the minimum needed to personalise discovery — city, budget, space type and move-in timing — and closes with a summary of matches ready.",
+            "intro": "The splash, welcome and intro screens establish the Zanga promise before asking for anything. Onboarding then collects the minimum needed to personalise discovery â€” city, budget, space type and move-in timing â€” and closes with a summary of matches ready.",
             "screens": [
               {
                 "src": "/images/projects/zanga/splash-9.png",
@@ -1842,7 +1842,7 @@
           {
             "type": "screens",
             "heading": "Listing management and insights",
-            "intro": "Once published, listers can see insights, handle viewing requests and manage the listing lifecycle — published, options, mark as rented or delete — with clear confirmation dialogs.",
+            "intro": "Once published, listers can see insights, handle viewing requests and manage the listing lifecycle â€” published, options, mark as rented or delete â€” with clear confirmation dialogs.",
             "screens": [
               {
                 "src": "/images/projects/zanga/08-10-my-listings-published.png",
