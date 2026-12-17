@@ -1,0 +1,2343 @@
+{
+  "slug": "zanga",
+  "category": "product",
+  "featured": true,
+  "featuredOrder": 1,
+  "title": "Zanga",
+  "subtitle": "Finding safe, compatible roommates and shared housing in Nigeria",
+  "role": "UI Designer",
+  "company": "Zanga",
+  "period": "2026",
+  "coverImage": "/images/projects/zanga/cover-wide.png",
+  "color": "#663398",
+  "overview": "Zanga is a roommate and housing discovery app that helps people in Nigeria find compatible roommates and trustworthy shared accommodation with less stress, lower cost and more confidence. The product combines lifestyle matching, verified listings, nearby places, identity verification, in-app messaging and viewing requests into one mobile-first experience.",
+  "problem": "Finding a roommate or shared home in Nigeria has no dedicated, structured platform. People post on Twitter, Facebook and WhatsApp groups, ask friends and family, or approach random landlords. These routes are scattered, slow and often unsafe: there is no central place, no trust layer, no structured matching, and too much money is lost to inspection fees, transport and fake listings.",
+  "solution": "Zanga gives people one safe, structured place to find a roommate or a shared home. A short lifestyle quiz powers match scores, ID verification replaces blind trust, nearby places help people settle into a new area, and in-app messaging with viewing requests keeps the whole journey in one place, without agent fees.",
+  "targetAudience": [
+    "The New City Graduate",
+    "The Budget-Conscious Student",
+    "The Room Lister"
+  ],
+  "regions": [
+    "Nigeria"
+  ],
+  "timeline": "8 weeks",
+  "features": [
+    {
+      "title": "Onboarding, Auth & Lifestyle Quiz",
+      "description": "A warm brand intro leads into city, budget, space type and move-in questions, followed by email, Google and Apple sign-up, OTP verification and a short lifestyle quiz that powers compatibility matches."
+    },
+    {
+      "title": "Profile & ID Verification",
+      "description": "Profiles carry the compatibility information roommates need, with a verified badge once government ID and selfie checks are complete. Verification gates messaging, saving and listing, and explains what is checked and what stays private."
+    },
+    {
+      "title": "Search, Filters & Map Discovery",
+      "description": "Search by area, filter by price, room type, amenities and lifestyle, save searches with alerts, sort results and browse rooms, new listings, matches and top-rated homes on a map."
+    },
+    {
+      "title": "Listing Detail, Reviews & Match Breakdown",
+      "description": "Each listing shows photos, amenities, lister details, ratings, reviews and a match breakdown, with share, report and viewing request actions."
+    },
+    {
+      "title": "Nearby Places & Neighbourhood Guide",
+      "description": "Restaurants, supermarkets, gyms, pharmacies and transport around a listing, with place details and walking context so people can picture life in the area."
+    },
+    {
+      "title": "Chat, Inbox & Viewing Requests",
+      "description": "Inbox and chat keep conversations, viewing schedules and attachments in one place, with search, archive, swipe actions, report and block tools."
+    },
+    {
+      "title": "Listing Creation, Insights & Management",
+      "description": "Listers post a room in a guided four-step flow, then track performance, manage viewing requests and publish, mark as rented or delete listings."
+    },
+    {
+      "title": "Saved Homes, Searches & Alerts",
+      "description": "Save homes and searches, manage search alerts and return to recently viewed listings and similar homes."
+    },
+    {
+      "title": "Preferences, Support & Settings",
+      "description": "Edit lifestyle and search preferences, manage notifications, language, password and two-factor authentication, and reach support through common questions or a message."
+    }
+  ],
+  "techStack": [
+    {
+      "name": "Figma",
+      "category": "design"
+    },
+    {
+      "name": "Design Systems",
+      "category": "design"
+    },
+    {
+      "name": "Prototyping",
+      "category": "design"
+    },
+    {
+      "name": "User Research",
+      "category": "tools"
+    },
+    {
+      "name": "Product Management",
+      "category": "tools"
+    },
+    {
+      "name": "ClickUp",
+      "category": "tools"
+    }
+  ],
+  "architecture": {
+    "title": "Five tabs, one connected product",
+    "description": "The experience is organised around five tabs — Discover, Saved, Create, Inbox and Profile — connecting onboarding and matching, search and listing detail, nearby places, chat and viewing requests, and lister tools in one system. A shared design system keeps every state consistent.",
+    "highlights": [
+      "Onboarding captures city, budget, space type and lifestyle data before discovery",
+      "Match scores are explained through a dedicated match breakdown",
+      "Verification gates messaging, saving and listing",
+      "Nearby places extend every listing into its neighbourhood",
+      "Viewing requests and chat turn interest into a scheduled conversation",
+      "Listing creation, insights and lifecycle management sit with the lister"
+    ]
+  },
+  "results": [
+    {
+      "metric": "Duration",
+      "value": "8 weeks",
+      "description": "Research through to handoff"
+    },
+    {
+      "metric": "Teams",
+      "value": "4",
+      "description": "UX, UI, brand and product management"
+    },
+    {
+      "metric": "Personas",
+      "value": "3",
+      "description": "Student, young professional and room lister"
+    },
+    {
+      "metric": "V1 features",
+      "value": "9",
+      "description": "Scoped for the first release"
+    }
+  ],
+  "links": [
+    {
+      "label": "View Figma prototype",
+      "url": "https://www.figma.com/proto/buuBN9Rbnql83P1VuFYbkC/Project-Bunkie?node-id=2468-18507&viewport=-9314%2C4031%2C0.26&t=DYR1rfYT1NZ3kOCm-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2468%3A18351&show-proto-sidebar=1&page-id=704%3A350",
+      "type": "figma"
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/projects/zanga/06-1-discover-guest.png",
+      "alt": "Zanga 06 1 Discover Guest"
+    },
+    {
+      "src": "/images/projects/zanga/06-10-selfie-review.png",
+      "alt": "Zanga 06 10 Selfie Review"
+    },
+    {
+      "src": "/images/projects/zanga/06-11-selfie-failed.png",
+      "alt": "Zanga 06 11 Selfie Failed"
+    },
+    {
+      "src": "/images/projects/zanga/06-12-processing.png",
+      "alt": "Zanga 06 12 Processing"
+    },
+    {
+      "src": "/images/projects/zanga/06-13-result-in-review.png",
+      "alt": "Zanga 06 13 Result In Review"
+    },
+    {
+      "src": "/images/projects/zanga/06-14-result-verified.png",
+      "alt": "Zanga 06 14 Result Verified"
+    },
+    {
+      "src": "/images/projects/zanga/06-2-verify-prompt-sheet.png",
+      "alt": "Zanga 06 2 Verify Prompt Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/06-3-why-verify-gate.png",
+      "alt": "Zanga 06 3 Why Verify Gate"
+    },
+    {
+      "src": "/images/projects/zanga/06-4-what-you-need-instructions.png",
+      "alt": "Zanga 06 4 What You Need Instructions"
+    },
+    {
+      "src": "/images/projects/zanga/06-5-choose-id-type.png",
+      "alt": "Zanga 06 5 Choose Id Type"
+    },
+    {
+      "src": "/images/projects/zanga/06-6-id-scan-camera.png",
+      "alt": "Zanga 06 6 Id Scan Camera"
+    },
+    {
+      "src": "/images/projects/zanga/06-7-id-captured-review.png",
+      "alt": "Zanga 06 7 Id Captured Review"
+    },
+    {
+      "src": "/images/projects/zanga/06-8-id-scan-failed.png",
+      "alt": "Zanga 06 8 Id Scan Failed"
+    },
+    {
+      "src": "/images/projects/zanga/06-9-selfie-camera.png",
+      "alt": "Zanga 06 9 Selfie Camera"
+    },
+    {
+      "src": "/images/projects/zanga/07-1-intro.png",
+      "alt": "Zanga 07 1 Intro"
+    },
+    {
+      "src": "/images/projects/zanga/07-2-q1-cleanliness.png",
+      "alt": "Zanga 07 2 Q1 Cleanliness"
+    },
+    {
+      "src": "/images/projects/zanga/07-3-q2-noise.png",
+      "alt": "Zanga 07 3 Q2 Noise"
+    },
+    {
+      "src": "/images/projects/zanga/07-4-q3-smoking.png",
+      "alt": "Zanga 07 4 Q3 Smoking"
+    },
+    {
+      "src": "/images/projects/zanga/07-5-q4-schedule.png",
+      "alt": "Zanga 07 5 Q4 Schedule"
+    },
+    {
+      "src": "/images/projects/zanga/07-6-q5-guests.png",
+      "alt": "Zanga 07 6 Q5 Guests"
+    },
+    {
+      "src": "/images/projects/zanga/07-7-q6-dealbreakers.png",
+      "alt": "Zanga 07 7 Q6 Dealbreakers"
+    },
+    {
+      "src": "/images/projects/zanga/07-8-done-matches-ready.png",
+      "alt": "Zanga 07 8 Done Matches Ready"
+    },
+    {
+      "src": "/images/projects/zanga/08-1-my-listings-empty.png",
+      "alt": "Zanga 08 1 My Listings Empty"
+    },
+    {
+      "src": "/images/projects/zanga/08-10-my-listings-published-1.png",
+      "alt": "Zanga 08 10 My Listings Published 1"
+    },
+    {
+      "src": "/images/projects/zanga/08-10-my-listings-published.png",
+      "alt": "Zanga 08 10 My Listings Published"
+    },
+    {
+      "src": "/images/projects/zanga/08-11-viewing-requests.png",
+      "alt": "Zanga 08 11 Viewing Requests"
+    },
+    {
+      "src": "/images/projects/zanga/08-12-request-detail.png",
+      "alt": "Zanga 08 12 Request Detail"
+    },
+    {
+      "src": "/images/projects/zanga/08-13-listing-insights.png",
+      "alt": "Zanga 08 13 Listing Insights"
+    },
+    {
+      "src": "/images/projects/zanga/08-14-listing-options-sheet.png",
+      "alt": "Zanga 08 14 Listing Options Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/08-15-delete-listing-dialog.png",
+      "alt": "Zanga 08 15 Delete Listing Dialog"
+    },
+    {
+      "src": "/images/projects/zanga/08-16-mark-as-rented-dialog.png",
+      "alt": "Zanga 08 16 Mark As Rented Dialog"
+    },
+    {
+      "src": "/images/projects/zanga/08-2-my-listings-drafts.png",
+      "alt": "Zanga 08 2 My Listings Drafts"
+    },
+    {
+      "src": "/images/projects/zanga/08-3-step-1-listing-info.png",
+      "alt": "Zanga 08 3 Step 1 Listing Info"
+    },
+    {
+      "src": "/images/projects/zanga/08-4-step-2-photos.png",
+      "alt": "Zanga 08 4 Step 2 Photos"
+    },
+    {
+      "src": "/images/projects/zanga/08-5-step-2-details.png",
+      "alt": "Zanga 08 5 Step 2 Details"
+    },
+    {
+      "src": "/images/projects/zanga/08-6-step-3-preferences.png",
+      "alt": "Zanga 08 6 Step 3 Preferences"
+    },
+    {
+      "src": "/images/projects/zanga/08-7-step-3-custom-stay.png",
+      "alt": "Zanga 08 7 Step 3 Custom Stay"
+    },
+    {
+      "src": "/images/projects/zanga/08-8-step-4-review.png",
+      "alt": "Zanga 08 8 Step 4 Review"
+    },
+    {
+      "src": "/images/projects/zanga/08-9-published-success.png",
+      "alt": "Zanga 08 9 Published Success"
+    },
+    {
+      "src": "/images/projects/zanga/09-1-saved-empty.png",
+      "alt": "Zanga 09 1 Saved Empty"
+    },
+    {
+      "src": "/images/projects/zanga/09-2-saved-homes.png",
+      "alt": "Zanga 09 2 Saved Homes"
+    },
+    {
+      "src": "/images/projects/zanga/09-3-saved-searches.png",
+      "alt": "Zanga 09 3 Saved Searches"
+    },
+    {
+      "src": "/images/projects/zanga/09-4-saved-removed-toast.png",
+      "alt": "Zanga 09 4 Saved Removed Toast"
+    },
+    {
+      "src": "/images/projects/zanga/09-5-search-alerts-sheet.png",
+      "alt": "Zanga 09 5 Search Alerts Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/09-6-remove-search-dialog.png",
+      "alt": "Zanga 09 6 Remove Search Dialog"
+    },
+    {
+      "src": "/images/projects/zanga/10-1-profile.png",
+      "alt": "Zanga 10 1 Profile"
+    },
+    {
+      "src": "/images/projects/zanga/10-2-personal-information.png",
+      "alt": "Zanga 10 2 Personal Information"
+    },
+    {
+      "src": "/images/projects/zanga/10-3-verify-id-verified.png",
+      "alt": "Zanga 10 3 Verify Id Verified"
+    },
+    {
+      "src": "/images/projects/zanga/10-4-verify-id-not-verified.png",
+      "alt": "Zanga 10 4 Verify Id Not Verified"
+    },
+    {
+      "src": "/images/projects/zanga/10-5-my-requests.png",
+      "alt": "Zanga 10 5 My Requests"
+    },
+    {
+      "src": "/images/projects/zanga/10-6-my-listings.png",
+      "alt": "Zanga 10 6 My Listings"
+    },
+    {
+      "src": "/images/projects/zanga/10-7-change-photo-sheet.png",
+      "alt": "Zanga 10 7 Change Photo Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/10-8-invite-friends.png",
+      "alt": "Zanga 10 8 Invite Friends"
+    },
+    {
+      "src": "/images/projects/zanga/10-9-log-out-dialog.png",
+      "alt": "Zanga 10 9 Log Out Dialog"
+    },
+    {
+      "src": "/images/projects/zanga/11-1-preferences-overview.png",
+      "alt": "Zanga 11 1 Preferences Overview"
+    },
+    {
+      "src": "/images/projects/zanga/11-2-edit-lifestyle.png",
+      "alt": "Zanga 11 2 Edit Lifestyle"
+    },
+    {
+      "src": "/images/projects/zanga/11-3-edit-search.png",
+      "alt": "Zanga 11 3 Edit Search"
+    },
+    {
+      "src": "/images/projects/zanga/12-1-home.png",
+      "alt": "Zanga 12 1 Home"
+    },
+    {
+      "src": "/images/projects/zanga/12-10-viewing-requested.png",
+      "alt": "Zanga 12 10 Viewing Requested"
+    },
+    {
+      "src": "/images/projects/zanga/12-11-notifications.png",
+      "alt": "Zanga 12 11 Notifications"
+    },
+    {
+      "src": "/images/projects/zanga/12-12-notifications-empty.png",
+      "alt": "Zanga 12 12 Notifications Empty"
+    },
+    {
+      "src": "/images/projects/zanga/12-13-sort-sheet.png",
+      "alt": "Zanga 12 13 Sort Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/12-14-location-sheet.png",
+      "alt": "Zanga 12 14 Location Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/12-15-share-sheet.png",
+      "alt": "Zanga 12 15 Share Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/12-16-report-listing-sheet.png",
+      "alt": "Zanga 12 16 Report Listing Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/12-17-photo-gallery.png",
+      "alt": "Zanga 12 17 Photo Gallery"
+    },
+    {
+      "src": "/images/projects/zanga/12-18-lister-profile.png",
+      "alt": "Zanga 12 18 Lister Profile"
+    },
+    {
+      "src": "/images/projects/zanga/12-19-reviews.png",
+      "alt": "Zanga 12 19 Reviews"
+    },
+    {
+      "src": "/images/projects/zanga/12-2-search-focused.png",
+      "alt": "Zanga 12 2 Search Focused"
+    },
+    {
+      "src": "/images/projects/zanga/12-20-match-breakdown.png",
+      "alt": "Zanga 12 20 Match Breakdown"
+    },
+    {
+      "src": "/images/projects/zanga/12-21-see-all-rooms-near-you.png",
+      "alt": "Zanga 12 21 See All Rooms Near You"
+    },
+    {
+      "src": "/images/projects/zanga/12-22-see-all-new-listings.png",
+      "alt": "Zanga 12 22 See All New Listings"
+    },
+    {
+      "src": "/images/projects/zanga/12-23-see-all-matches-for-you.png",
+      "alt": "Zanga 12 23 See All Matches For You"
+    },
+    {
+      "src": "/images/projects/zanga/12-24-see-all-top-rated-this-week.png",
+      "alt": "Zanga 12 24 See All Top Rated This Week"
+    },
+    {
+      "src": "/images/projects/zanga/12-25-see-all-recently-viewed.png",
+      "alt": "Zanga 12 25 See All Recently Viewed"
+    },
+    {
+      "src": "/images/projects/zanga/12-26-see-all-similar-homes.png",
+      "alt": "Zanga 12 26 See All Similar Homes"
+    },
+    {
+      "src": "/images/projects/zanga/12-27-see-all-sarah-s-listings.png",
+      "alt": "Zanga 12 27 See All Sarah S Listings"
+    },
+    {
+      "src": "/images/projects/zanga/12-3-search-results.png",
+      "alt": "Zanga 12 3 Search Results"
+    },
+    {
+      "src": "/images/projects/zanga/12-4-filters-sheet.png",
+      "alt": "Zanga 12 4 Filters Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/12-5-save-search-sheet.png",
+      "alt": "Zanga 12 5 Save Search Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/12-6-search-saved-toast.png",
+      "alt": "Zanga 12 6 Search Saved Toast"
+    },
+    {
+      "src": "/images/projects/zanga/12-7-map-view.png",
+      "alt": "Zanga 12 7 Map View"
+    },
+    {
+      "src": "/images/projects/zanga/12-8-listing-detail.png",
+      "alt": "Zanga 12 8 Listing Detail"
+    },
+    {
+      "src": "/images/projects/zanga/12-9-request-a-viewing-sheet.png",
+      "alt": "Zanga 12 9 Request A Viewing Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/13-1-restaurants.png",
+      "alt": "Zanga 13 1 Restaurants"
+    },
+    {
+      "src": "/images/projects/zanga/13-2-gyms.png",
+      "alt": "Zanga 13 2 Gyms"
+    },
+    {
+      "src": "/images/projects/zanga/13-2-pharmacy.png",
+      "alt": "Zanga 13 2 Pharmacy"
+    },
+    {
+      "src": "/images/projects/zanga/13-2-supermarkets.png",
+      "alt": "Zanga 13 2 Supermarkets"
+    },
+    {
+      "src": "/images/projects/zanga/13-2-transport.png",
+      "alt": "Zanga 13 2 Transport"
+    },
+    {
+      "src": "/images/projects/zanga/13-3-place-detail-1.png",
+      "alt": "Zanga 13 3 Place Detail 1"
+    },
+    {
+      "src": "/images/projects/zanga/13-3-place-detail-gyms.png",
+      "alt": "Zanga 13 3 Place Detail Gyms"
+    },
+    {
+      "src": "/images/projects/zanga/13-3-place-detail-pharmacy.png",
+      "alt": "Zanga 13 3 Place Detail Pharmacy"
+    },
+    {
+      "src": "/images/projects/zanga/13-3-place-detail-transport.png",
+      "alt": "Zanga 13 3 Place Detail Transport"
+    },
+    {
+      "src": "/images/projects/zanga/13-3-place-detail.png",
+      "alt": "Zanga 13 3 Place Detail"
+    },
+    {
+      "src": "/images/projects/zanga/14-1-contact-us.png",
+      "alt": "Zanga 14 1 Contact Us"
+    },
+    {
+      "src": "/images/projects/zanga/14-2-send-a-message.png",
+      "alt": "Zanga 14 2 Send A Message"
+    },
+    {
+      "src": "/images/projects/zanga/14-3-common-questions.png",
+      "alt": "Zanga 14 3 Common Questions"
+    },
+    {
+      "src": "/images/projects/zanga/14-4-message-sent.png",
+      "alt": "Zanga 14 4 Message Sent"
+    },
+    {
+      "src": "/images/projects/zanga/15-1-chat-new-conversation.png",
+      "alt": "Zanga 15 1 Chat New Conversation"
+    },
+    {
+      "src": "/images/projects/zanga/15-2-chat-conversation.png",
+      "alt": "Zanga 15 2 Chat Conversation"
+    },
+    {
+      "src": "/images/projects/zanga/15-3-chat-schedule-viewing.png",
+      "alt": "Zanga 15 3 Chat Schedule Viewing"
+    },
+    {
+      "src": "/images/projects/zanga/15-4-chat-options.png",
+      "alt": "Zanga 15 4 Chat Options"
+    },
+    {
+      "src": "/images/projects/zanga/15-5-attach-sheet.png",
+      "alt": "Zanga 15 5 Attach Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/15-6-viewing-details-sheet.png",
+      "alt": "Zanga 15 6 Viewing Details Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/15-7-report-user-sheet.png",
+      "alt": "Zanga 15 7 Report User Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/15-8-block-user-dialog.png",
+      "alt": "Zanga 15 8 Block User Dialog"
+    },
+    {
+      "src": "/images/projects/zanga/16-1-inbox-all-1.png",
+      "alt": "Zanga 16 1 Inbox All 1"
+    },
+    {
+      "src": "/images/projects/zanga/16-1-inbox-all.png",
+      "alt": "Zanga 16 1 Inbox All"
+    },
+    {
+      "src": "/images/projects/zanga/16-2-inbox-swipe-actions.png",
+      "alt": "Zanga 16 2 Inbox Swipe Actions"
+    },
+    {
+      "src": "/images/projects/zanga/16-3-inbox-empty.png",
+      "alt": "Zanga 16 3 Inbox Empty"
+    },
+    {
+      "src": "/images/projects/zanga/16-4-inbox-verify-to-message.png",
+      "alt": "Zanga 16 4 Inbox Verify To Message"
+    },
+    {
+      "src": "/images/projects/zanga/16-5-inbox-search.png",
+      "alt": "Zanga 16 5 Inbox Search"
+    },
+    {
+      "src": "/images/projects/zanga/16-6-archived-chats.png",
+      "alt": "Zanga 16 6 Archived Chats"
+    },
+    {
+      "src": "/images/projects/zanga/17-1-settings.png",
+      "alt": "Zanga 17 1 Settings"
+    },
+    {
+      "src": "/images/projects/zanga/17-10-privacy-policy.png",
+      "alt": "Zanga 17 10 Privacy Policy"
+    },
+    {
+      "src": "/images/projects/zanga/17-2-notification-settings.png",
+      "alt": "Zanga 17 2 Notification Settings"
+    },
+    {
+      "src": "/images/projects/zanga/17-3-language-sheet.png",
+      "alt": "Zanga 17 3 Language Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/17-4-deactivate-dialog.png",
+      "alt": "Zanga 17 4 Deactivate Dialog"
+    },
+    {
+      "src": "/images/projects/zanga/17-5-change-password.png",
+      "alt": "Zanga 17 5 Change Password"
+    },
+    {
+      "src": "/images/projects/zanga/17-6-two-factor-authentication.png",
+      "alt": "Zanga 17 6 Two Factor Authentication"
+    },
+    {
+      "src": "/images/projects/zanga/17-7-blocked-users.png",
+      "alt": "Zanga 17 7 Blocked Users"
+    },
+    {
+      "src": "/images/projects/zanga/17-8-data-and-privacy.png",
+      "alt": "Zanga 17 8 Data And Privacy"
+    },
+    {
+      "src": "/images/projects/zanga/17-9-terms-of-service.png",
+      "alt": "Zanga 17 9 Terms Of Service"
+    },
+    {
+      "src": "/images/projects/zanga/chat-states-component.png",
+      "alt": "Zanga Chat States Component"
+    },
+    {
+      "src": "/images/projects/zanga/done-summary.png",
+      "alt": "Zanga Done Summary"
+    },
+    {
+      "src": "/images/projects/zanga/dropdown-menu-items-1.png",
+      "alt": "Zanga Dropdown Menu Items 1"
+    },
+    {
+      "src": "/images/projects/zanga/dropdown-menu-items.png",
+      "alt": "Zanga Dropdown Menu Items"
+    },
+    {
+      "src": "/images/projects/zanga/email-verified-success.png",
+      "alt": "Zanga Email Verified Success"
+    },
+    {
+      "src": "/images/projects/zanga/intro.png",
+      "alt": "Zanga Intro"
+    },
+    {
+      "src": "/images/projects/zanga/notification-states-component-1.png",
+      "alt": "Zanga Notification States Component 1"
+    },
+    {
+      "src": "/images/projects/zanga/notification-states-component.png",
+      "alt": "Zanga Notification States Component"
+    },
+    {
+      "src": "/images/projects/zanga/otp-1-digit.png",
+      "alt": "Zanga Otp 1 Digit"
+    },
+    {
+      "src": "/images/projects/zanga/otp-2-digits.png",
+      "alt": "Zanga Otp 2 Digits"
+    },
+    {
+      "src": "/images/projects/zanga/otp-code-expired.png",
+      "alt": "Zanga Otp Code Expired"
+    },
+    {
+      "src": "/images/projects/zanga/otp-empty.png",
+      "alt": "Zanga Otp Empty"
+    },
+    {
+      "src": "/images/projects/zanga/otp-typing.png",
+      "alt": "Zanga Otp Typing"
+    },
+    {
+      "src": "/images/projects/zanga/otp-wrong-code.png",
+      "alt": "Zanga Otp Wrong Code"
+    },
+    {
+      "src": "/images/projects/zanga/q1-city.png",
+      "alt": "Zanga Q1 City"
+    },
+    {
+      "src": "/images/projects/zanga/q2-budget.png",
+      "alt": "Zanga Q2 Budget"
+    },
+    {
+      "src": "/images/projects/zanga/q3-space-type.png",
+      "alt": "Zanga Q3 Space Type"
+    },
+    {
+      "src": "/images/projects/zanga/q4-date-picker-sheet.png",
+      "alt": "Zanga Q4 Date Picker Sheet"
+    },
+    {
+      "src": "/images/projects/zanga/q4-move-in-time.png",
+      "alt": "Zanga Q4 Move In Time"
+    },
+    {
+      "src": "/images/projects/zanga/sign-in-empty.png",
+      "alt": "Zanga Sign In Empty"
+    },
+    {
+      "src": "/images/projects/zanga/sign-in-error.png",
+      "alt": "Zanga Sign In Error"
+    },
+    {
+      "src": "/images/projects/zanga/sign-in-typing.png",
+      "alt": "Zanga Sign In Typing"
+    },
+    {
+      "src": "/images/projects/zanga/sign-up-empty.png",
+      "alt": "Zanga Sign Up Empty"
+    },
+    {
+      "src": "/images/projects/zanga/sign-up-error.png",
+      "alt": "Zanga Sign Up Error"
+    },
+    {
+      "src": "/images/projects/zanga/sign-up-ready.png",
+      "alt": "Zanga Sign Up Ready"
+    },
+    {
+      "src": "/images/projects/zanga/sign-up-typing.png",
+      "alt": "Zanga Sign Up Typing"
+    },
+    {
+      "src": "/images/projects/zanga/splash-7.png",
+      "alt": "Zanga Splash 7"
+    },
+    {
+      "src": "/images/projects/zanga/splash-8.png",
+      "alt": "Zanga Splash 8"
+    },
+    {
+      "src": "/images/projects/zanga/splash-9.png",
+      "alt": "Zanga Splash 9"
+    },
+    {
+      "src": "/images/projects/zanga/state-13-1-restaurants.png",
+      "alt": "Zanga State 13 1 Restaurants"
+    },
+    {
+      "src": "/images/projects/zanga/state-13-2-supermarkets.png",
+      "alt": "Zanga State 13 2 Supermarkets"
+    },
+    {
+      "src": "/images/projects/zanga/state-state3.png",
+      "alt": "Zanga State State3"
+    },
+    {
+      "src": "/images/projects/zanga/welcome-screen.png",
+      "alt": "Zanga Welcome Screen"
+    }
+  ],
+  "studyDoc": {
+    "badge": "8-week team project",
+    "tagline": "A product and design case study",
+    "meta": [
+      {
+        "label": "Role",
+        "value": "UI Designer"
+      },
+      {
+        "label": "Duration",
+        "value": "8 weeks"
+      },
+      {
+        "label": "Tools",
+        "value": "Figma, ClickUp, Google Workspace"
+      },
+      {
+        "label": "Deliverables",
+        "value": "Research, user flows, design system, high-fidelity screens, interactive prototype"
+      }
+    ],
+    "sections": [
+      {
+        "id": "summary",
+        "nav": "Summary",
+        "title": "Project Overview",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "lead": true,
+            "paragraphs": [
+              "Zanga is a roommate and housing discovery app that helps people in Nigeria find compatible roommates and trustworthy shared accommodation with less stress, lower cost and more confidence.",
+              "This was an 8-week project by a cross-functional team of UX designers, UI designers, brand designers and product managers. Our job was to research, design and document Zanga to a standard a development team could pick up and build from."
+            ]
+          },
+          {
+            "type": "stats",
+            "stats": [
+              {
+                "value": "8",
+                "label": "Weeks",
+                "description": "Research through to handoff"
+              },
+              {
+                "value": "4",
+                "label": "Teams",
+                "description": "UX, UI, brand and product management"
+              },
+              {
+                "value": "3",
+                "label": "Personas",
+                "description": "Student, young professional and room lister"
+              },
+              {
+                "value": "9",
+                "label": "V1 features",
+                "description": "Scoped for the first release"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "problem",
+        "nav": "The Problem",
+        "title": "The Problem",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Finding a roommate or shared home in Nigeria has no dedicated, structured platform. People post on Twitter, Facebook and WhatsApp groups, ask friends and family, or approach random landlords. These routes are scattered, slow and often unsafe."
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 2,
+            "cards": [
+              {
+                "title": "No central place",
+                "body": "Listings are spread across social media with no consistency, so search starts from scratch every time."
+              },
+              {
+                "title": "No trust layer",
+                "body": "There is no easy way to verify that a person, landlord or listing is real, so scams are common."
+              },
+              {
+                "title": "Poor matching",
+                "body": "People with a spare room and people looking for one have no structured way to find each other."
+              },
+              {
+                "title": "Wasted money",
+                "body": "People pay inspection fees, transport costs and sometimes deposits for apartments that turn out to be fake or misrepresented."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "Design challenge",
+              "text": "How might we help people find a verified, compatible roommate and an affordable home without relying on expensive agents or risky social media posts?",
+              "tone": "brand"
+            }
+          }
+        ]
+      },
+      {
+        "id": "users",
+        "nav": "Who We Designed For",
+        "title": "Who We Designed For",
+        "intro": "We started with three assumed user groups and refined them through research.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Students",
+                "body": "Living away from home for the first time, on a tight budget, wanting affordable housing near campus."
+              },
+              {
+                "title": "Young professionals and relocators",
+                "body": "New to a city, with no network to rely on for referrals and a short window to find somewhere safe."
+              },
+              {
+                "title": "Existing tenants and homeowners",
+                "body": "People with a room or apartment who need a reliable person to share it with."
+              }
+            ]
+          },
+          {
+            "type": "personas",
+            "heading": "Research narrowed these into three personas",
+            "personas": [
+              {
+                "name": "Amara",
+                "age": "24",
+                "role": "Junior Software Engineer",
+                "summary": "Moving from Ibadan to Lagos. She wants a safe, affordable room near work, but she knows nobody, fears scams and feels overwhelmed by WhatsApp group listings.",
+                "quote": "I just want to know the person I'm moving in with is normal and we won't clash."
+              },
+              {
+                "name": "Tunde",
+                "age": "20",
+                "role": "University Student",
+                "summary": "Needs a room within budget and a study-focused roommate. Listings are overpriced or require guarantors, and roommates found on social media feel risky.",
+                "quote": "I need somewhere quiet, close to school, and someone who won't throw parties every night."
+              },
+              {
+                "name": "Chisom",
+                "age": "31",
+                "role": "Marketing Manager and Homeowner",
+                "summary": "Based in Abuja and wants a quiet, responsible flatmate for her two-bedroom apartment. Vetting strangers is stressful after bad tenant experiences.",
+                "quote": "I don't want to post on Facebook again. I need a platform that actually vets people."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "The common thread",
+              "text": "Every persona was making a high-trust decision with low-trust tools.",
+              "tone": "neutral"
+            }
+          }
+        ]
+      },
+      {
+        "id": "research",
+        "nav": "Research",
+        "title": "Research",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "We ran a UX survey with prospective users across Lagos, Ilorin, Bauchi and Port Harcourt. Respondents were NYSC members, students and young professionals, mostly aged 18 to 35, living with family, with roommates or in temporary accommodation.",
+              "The survey was paired with interviews and affinity mapping to separate recurring frustrations from one-off complaints."
+            ]
+          },
+          {
+            "type": "stats",
+            "stats": [
+              {
+                "value": "99%",
+                "label": "Had searched before",
+                "description": "Respondents who had previously looked for shared accommodation or a roommate"
+              },
+              {
+                "value": "1+ month",
+                "label": "Search timeline",
+                "description": "Most respondents took more than a month to secure their current place"
+              },
+              {
+                "value": "18-35",
+                "label": "Age range",
+                "description": "Students, NYSC members and young professionals"
+              }
+            ]
+          },
+          {
+            "type": "bullets",
+            "heading": "What we found",
+            "items": [
+              "Almost everyone had searched before. Most had used agents.",
+              "Agents are the norm, and the main frustration. High agent and inspection fees were the top complaint, validating the idea of cutting agents out of the search.",
+              "Search takes too long. Most respondents took more than a month to secure their current place.",
+              "Scams are a real fear. Respondents specifically named financial scams and fake listings.",
+              "Roommate trust is a recurring issue. No trustworthy roommates and poor communication came up repeatedly.",
+              "Affordability decides everything. Budget had to be a primary filter, not an afterthought.",
+              "Compatibility criteria were consistent: cleanliness, gender, budget, lifestyle habits, noise level, safety, personality and location, with religion and work or study schedule also mattering to many, particularly outside Lagos."
+            ]
+          },
+          {
+            "type": "quotes",
+            "heading": "In their words",
+            "quotes": [
+              {
+                "quote": "Honestly I've been on the hunt for a house for the past two months. The agent fee is too high.",
+                "source": "NYSC member, Ilorin"
+              },
+              {
+                "quote": "A reliable app to find accommodation easily.",
+                "source": "Young professional, Bauchi"
+              },
+              {
+                "quote": "Eliminate or limit agency fees, including inspection fees.",
+                "source": "Young professional, Lagos"
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "heading": "Prioritised pain points",
+            "table": {
+              "headers": [
+                "Pain point",
+                "Severity",
+                "Frequency"
+              ],
+              "rows": [
+                [
+                  "High agent fees",
+                  "High",
+                  "Very common"
+                ],
+                [
+                  "Lack of affordable options",
+                  "High",
+                  "Very common"
+                ],
+                [
+                  "Scams and fake listings",
+                  "High",
+                  "Common"
+                ],
+                [
+                  "No trustworthy roommates",
+                  "High",
+                  "Common"
+                ],
+                [
+                  "Safety and security concerns",
+                  "High",
+                  "Common"
+                ],
+                [
+                  "Hard to find suitable locations",
+                  "Medium",
+                  "Very common"
+                ],
+                [
+                  "Long search timelines",
+                  "Medium",
+                  "Very common"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "bullets",
+            "heading": "What this meant for the design",
+            "items": [
+              "Simplify housing and roommate discovery into one connected experience.",
+              "Make compatibility information accessible during discovery, not after commitment.",
+              "Introduce trust-building elements that help users make informed decisions before they message.",
+              "Make budget and location primary filters rather than settings buried in a form."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "competitors",
+        "nav": "Competitive Analysis",
+        "title": "Competitive Analysis",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "We compared Zanga with Roomies.com, Roomi, Facebook Marketplace, SpareRoom and WhatsApp groups across roommate matching, in-app messaging, identity verification, lifestyle filters and mobile availability. Most competitors offered limited or no structured lifestyle matching, and several had no real identity verification."
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Roomies.com",
+                "body": "Roommate profiles and a familiar search model, but lifestyle matching is shallow and verification is not the centre of the experience."
+              },
+              {
+                "title": "Roomi",
+                "body": "Combines rooms and roommates in one app, but the trust layer is thin for a decision this personal."
+              },
+              {
+                "title": "Facebook Marketplace",
+                "body": "Huge reach and a familiar posting flow, with no structured matching, verification or safe handoff into a conversation."
+              },
+              {
+                "title": "SpareRoom",
+                "body": "Strong listing filters and room search, weaker lifestyle compatibility, and not built around the Nigerian market."
+              },
+              {
+                "title": "WhatsApp groups",
+                "body": "Where people already search, but there is no search, no verification and no record of who is real."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "The opportunity",
+              "text": "Combine full lifestyle compatibility, integrated identity verification, and in-app messaging with a booking flow in a mobile-first product built for markets where phones, not desktops, are the main device.",
+              "tone": "brand"
+            }
+          }
+        ]
+      },
+      {
+        "id": "scope",
+        "nav": "Defining the Product",
+        "title": "Defining the Product",
+        "intro": "Research shaped our scope. Zanga has two core functions: find a roommate for people with an existing apartment, and find shared accommodation for people looking for a place.",
+        "blocks": [
+          {
+            "type": "numbered",
+            "heading": "Version 1.0 features",
+            "items": [
+              "Onboarding and profiles with email, Google or Apple sign-up, and a profile that must reach 70% completion before appearing in search.",
+              "Lifestyle questionnaire covering schedule, cleanliness, noise, pets, smoking, guests, religion, gender preference and budget.",
+              "Smart compatibility matching with a ranked list of matches, plus like, skip and save.",
+              "Housing and roommate listings with photos, price, location and listers' roommate preferences.",
+              "Search and filters by price, location, room type and lifestyle, with real-time results.",
+              "In-app messaging unlocked by mutual match, with report and block tools.",
+              "Identity verification via government ID and selfie check, shown as a verified badge.",
+              "Booking request flow between seeker and lister."
+            ]
+          },
+          {
+            "type": "bullets",
+            "heading": "Deliberately out of scope for V1",
+            "items": [
+              "Payments",
+              "Tenancy agreements",
+              "Background checks",
+              "A landlord portal",
+              "External property integrations"
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "Why we cut them",
+              "text": "Keeping payments, leases and integrations out of V1 let us focus on the trust and matching problems users cared about most.",
+              "tone": "warm"
+            }
+          },
+          {
+            "type": "stats",
+            "heading": "Success targets",
+            "intro": "Targets defined for the first three months after launch.",
+            "stats": [
+              {
+                "value": "500",
+                "label": "Registered users",
+                "description": "Within the first three months"
+              },
+              {
+                "value": "75%",
+                "label": "Match satisfaction",
+                "description": "Roommate match satisfaction rate"
+              },
+              {
+                "value": "70%",
+                "label": "Verified accounts",
+                "description": "At least 70% of active accounts verified"
+              },
+              {
+                "value": "65%",
+                "label": "Profile completion",
+                "description": "Profiles completed past the visibility threshold"
+              },
+              {
+                "value": "40+",
+                "label": "NPS",
+                "description": "Net Promoter Score target"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "principles",
+        "nav": "Design Principles",
+        "title": "Design Principles",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Mobile-first",
+                "body": "Every screen is designed for a 375px width minimum, with desktop as a secondary experience."
+              },
+              {
+                "title": "Progressive disclosure",
+                "body": "Show only what matters for the current task so new users are not overwhelmed."
+              },
+              {
+                "title": "Trustworthy aesthetic",
+                "body": "A clean, minimal language that signals safety and reliability at every step."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "flows",
+        "nav": "User Flows & IA",
+        "title": "User Flows & Information Architecture",
+        "intro": "We mapped the key journeys before any wireframing, and used them to sequence the work across UX, UI, brand and product. The final design covers onboarding, verification, matching, search, listing detail, nearby places, chat, inbox, lister tools and settings.",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Onboarding and matching",
+                "body": "Splash, welcome and intro, city, budget, space type and move-in questions, sign-up, OTP verification, profile, lifestyle quiz, optional ID upload and a personalised home."
+              },
+              {
+                "title": "Search and listing detail",
+                "body": "Discover, focused search, filters, sort, map view, saved searches, listing detail, photo gallery, lister profile, reviews, match breakdown, nearby places and viewing requests."
+              },
+              {
+                "title": "Chat, inbox and lister tools",
+                "body": "Inbox with search, swipe actions and archive, chat with schedule viewing, attachments and safety tools, plus a guided listing flow, insights and request management."
+              }
+            ]
+          },
+          {
+            "type": "bullets",
+            "heading": "Navigation model",
+            "items": [
+              "Discover: the shared entry point for rooms, matches and nearby places.",
+              "Saved: a shortlist of homes and searches with alerts.",
+              "Create: the lister's entry point into the guided listing flow.",
+              "Inbox: conversations unlocked by verification, a viewing request or a match.",
+              "Profile: identity, lifestyle preferences, listings, requests, invite friends and settings."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "brand",
+        "nav": "Brand Identity",
+        "title": "Brand Identity",
+        "intro": "The Zanga brand needed to feel warm and friendly, but also dependable, because users are being asked to trust strangers with their homes. The tagline, \"no place like home\", anchors the identity.",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Purple carries trust, blush pink brings warmth and energy, and a rounded geometric sans keeps the interface friendly on small screens. The type scale starts at 32px headings and 16px body text.",
+              "The wordmark sets ZANGA in chunky rounded letterforms with a small house tucked into the A, a subtle detail that signals home and belonging. It stays legible at app-icon size and works across splash, onboarding and marketing surfaces."
+            ]
+          },
+          {
+            "type": "swatches",
+            "heading": "Colour",
+            "swatches": [
+              {
+                "name": "Zanga purple",
+                "value": "#663398",
+                "usage": "Primary actions, identity and trust"
+              },
+              {
+                "name": "Blush pink",
+                "value": "#F7D9D6",
+                "usage": "Warmth, illustrations and brand moments"
+              },
+              {
+                "name": "Soft lilac",
+                "value": "#EFE9F7",
+                "usage": "Cards, highlights and gentle fills"
+              },
+              {
+                "name": "Ink",
+                "value": "#1F1F1F",
+                "usage": "Titles and primary text"
+              },
+              {
+                "name": "Paper",
+                "value": "#FFFFFF",
+                "usage": "Cards, forms and surfaces"
+              }
+            ]
+          },
+          {
+            "type": "scale",
+            "heading": "Typography",
+            "scale": [
+              {
+                "label": "Heading",
+                "px": 32,
+                "weight": "700",
+                "usage": "Screen titles and section openers"
+              },
+              {
+                "label": "Body",
+                "px": 16,
+                "weight": "400",
+                "usage": "Descriptions, profile copy and forms"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "system",
+        "nav": "Design System",
+        "title": "Design System",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "Before high-fidelity screens, we built a design system covering buttons, cards, forms, icons, chips and spacing rules so every screen stayed consistent and handoff to developers would be smooth."
+            ]
+          },
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "Foundations",
+                "body": "Colour roles, type scale, spacing, radii and elevation, shared by product and brand."
+              },
+              {
+                "title": "Components",
+                "body": "Buttons, inputs, listing cards, match cards, chat bubbles, chips, filters, sheets, toasts and the bottom navigation."
+              },
+              {
+                "title": "Patterns",
+                "body": "Verification prompts, empty states, bottom sheets, viewing requests, notifications, search alerts and listing lifecycle actions."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "Why it mattered",
+              "text": "A shared system let UI and brand work in parallel without drifting, and gave the development team one set of rules instead of four interpretations.",
+              "tone": "brand"
+            }
+          }
+        ]
+      },
+      {
+        "id": "screens",
+        "nav": "Key Screens",
+        "title": "Key Screens",
+        "intro": "We moved from low-fidelity wireframes based on the flows into a high-fidelity library of over 150 screens covering every happy path, empty state, error state and edge case. The screens below follow the journey from first launch to a managed listing.",
+        "blocks": [
+          {
+            "type": "screens",
+            "heading": "Brand entry, onboarding and authentication",
+            "intro": "The splash, welcome and intro screens establish the Zanga promise before asking for anything. Onboarding then collects the minimum needed to personalise discovery — city, budget, space type and move-in timing — and closes with a summary of matches ready.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/splash-9.png",
+                "alt": "Zanga splash",
+                "label": "Splash"
+              },
+              {
+                "src": "/images/projects/zanga/welcome-screen.png",
+                "alt": "Zanga welcome",
+                "label": "Welcome"
+              },
+              {
+                "src": "/images/projects/zanga/intro.png",
+                "alt": "Zanga intro",
+                "label": "Intro"
+              },
+              {
+                "src": "/images/projects/zanga/q1-city.png",
+                "alt": "Zanga city",
+                "label": "City"
+              },
+              {
+                "src": "/images/projects/zanga/q2-budget.png",
+                "alt": "Zanga budget",
+                "label": "Budget"
+              },
+              {
+                "src": "/images/projects/zanga/q3-space-type.png",
+                "alt": "Zanga space type",
+                "label": "Space type"
+              },
+              {
+                "src": "/images/projects/zanga/q4-move-in-time.png",
+                "alt": "Zanga move-in time",
+                "label": "Move-in time"
+              },
+              {
+                "src": "/images/projects/zanga/q4-date-picker-sheet.png",
+                "alt": "Zanga date picker",
+                "label": "Date picker"
+              },
+              {
+                "src": "/images/projects/zanga/done-summary.png",
+                "alt": "Zanga done summary",
+                "label": "Done summary"
+              },
+              {
+                "src": "/images/projects/zanga/sign-up-empty.png",
+                "alt": "Zanga sign up",
+                "label": "Sign up"
+              },
+              {
+                "src": "/images/projects/zanga/sign-up-typing.png",
+                "alt": "Zanga sign up typing",
+                "label": "Sign up typing"
+              },
+              {
+                "src": "/images/projects/zanga/sign-up-ready.png",
+                "alt": "Zanga sign up ready",
+                "label": "Sign up ready"
+              },
+              {
+                "src": "/images/projects/zanga/otp-empty.png",
+                "alt": "Zanga otp entry",
+                "label": "OTP entry"
+              },
+              {
+                "src": "/images/projects/zanga/otp-typing.png",
+                "alt": "Zanga otp typing",
+                "label": "OTP typing"
+              },
+              {
+                "src": "/images/projects/zanga/email-verified-success.png",
+                "alt": "Zanga email verified",
+                "label": "Email verified"
+              },
+              {
+                "src": "/images/projects/zanga/sign-in-empty.png",
+                "alt": "Zanga sign in",
+                "label": "Sign in"
+              },
+              {
+                "src": "/images/projects/zanga/sign-in-error.png",
+                "alt": "Zanga sign in error",
+                "label": "Sign in error"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Identity verification",
+            "intro": "Verification gates messaging, saving and listing. Guests can browse Discover, but a clear banner explains the benefit of verifying. The flow covers the prompt, the gate, what users need, ID type, ID capture and review, selfie capture and review, failure states, processing and the final verified or in-review result.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/06-1-discover-guest.png",
+                "alt": "Zanga discover as guest",
+                "label": "Discover as guest"
+              },
+              {
+                "src": "/images/projects/zanga/06-2-verify-prompt-sheet.png",
+                "alt": "Zanga verify prompt",
+                "label": "Verify prompt"
+              },
+              {
+                "src": "/images/projects/zanga/06-3-why-verify-gate.png",
+                "alt": "Zanga why verify",
+                "label": "Why verify"
+              },
+              {
+                "src": "/images/projects/zanga/06-4-what-you-need-instructions.png",
+                "alt": "Zanga what you need",
+                "label": "What you need"
+              },
+              {
+                "src": "/images/projects/zanga/06-5-choose-id-type.png",
+                "alt": "Zanga choose id type",
+                "label": "Choose ID type"
+              },
+              {
+                "src": "/images/projects/zanga/06-6-id-scan-camera.png",
+                "alt": "Zanga id scan",
+                "label": "ID scan"
+              },
+              {
+                "src": "/images/projects/zanga/06-7-id-captured-review.png",
+                "alt": "Zanga id captured review",
+                "label": "ID captured review"
+              },
+              {
+                "src": "/images/projects/zanga/06-8-id-scan-failed.png",
+                "alt": "Zanga id scan failed",
+                "label": "ID scan failed"
+              },
+              {
+                "src": "/images/projects/zanga/06-9-selfie-camera.png",
+                "alt": "Zanga selfie camera",
+                "label": "Selfie camera"
+              },
+              {
+                "src": "/images/projects/zanga/06-10-selfie-review.png",
+                "alt": "Zanga selfie review",
+                "label": "Selfie review"
+              },
+              {
+                "src": "/images/projects/zanga/06-11-selfie-failed.png",
+                "alt": "Zanga selfie failed",
+                "label": "Selfie failed"
+              },
+              {
+                "src": "/images/projects/zanga/06-12-processing.png",
+                "alt": "Zanga processing",
+                "label": "Processing"
+              },
+              {
+                "src": "/images/projects/zanga/06-13-result-in-review.png",
+                "alt": "Zanga result in review",
+                "label": "Result in review"
+              },
+              {
+                "src": "/images/projects/zanga/06-14-result-verified.png",
+                "alt": "Zanga result verified",
+                "label": "Result verified"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Lifestyle questionnaire",
+            "intro": "A short questionnaire, kept to a small set of questions with the benefit of better matches explained up front, reduces drop-off. Cleanliness, noise, smoking, schedule, guests and dealbreakers feed the match score.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/07-1-intro.png",
+                "alt": "Zanga questionnaire intro",
+                "label": "Questionnaire intro"
+              },
+              {
+                "src": "/images/projects/zanga/07-2-q1-cleanliness.png",
+                "alt": "Zanga cleanliness",
+                "label": "Cleanliness"
+              },
+              {
+                "src": "/images/projects/zanga/07-3-q2-noise.png",
+                "alt": "Zanga noise",
+                "label": "Noise"
+              },
+              {
+                "src": "/images/projects/zanga/07-4-q3-smoking.png",
+                "alt": "Zanga smoking",
+                "label": "Smoking"
+              },
+              {
+                "src": "/images/projects/zanga/07-5-q4-schedule.png",
+                "alt": "Zanga schedule",
+                "label": "Schedule"
+              },
+              {
+                "src": "/images/projects/zanga/07-6-q5-guests.png",
+                "alt": "Zanga guests",
+                "label": "Guests"
+              },
+              {
+                "src": "/images/projects/zanga/07-7-q6-dealbreakers.png",
+                "alt": "Zanga dealbreakers",
+                "label": "Dealbreakers"
+              },
+              {
+                "src": "/images/projects/zanga/07-8-done-matches-ready.png",
+                "alt": "Zanga matches ready",
+                "label": "Matches ready"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Discover, search and map",
+            "intro": "Discover is the shared entry point for rooms near you, new listings, matches and top-rated homes. Search, filters, sort, saved searches, location and map view make it easy to narrow down quickly, while notifications keep users up to date.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/12-1-home.png",
+                "alt": "Zanga home",
+                "label": "Home"
+              },
+              {
+                "src": "/images/projects/zanga/12-2-search-focused.png",
+                "alt": "Zanga search focused",
+                "label": "Search focused"
+              },
+              {
+                "src": "/images/projects/zanga/12-3-search-results.png",
+                "alt": "Zanga search results",
+                "label": "Search results"
+              },
+              {
+                "src": "/images/projects/zanga/12-4-filters-sheet.png",
+                "alt": "Zanga filters",
+                "label": "Filters"
+              },
+              {
+                "src": "/images/projects/zanga/12-5-save-search-sheet.png",
+                "alt": "Zanga save search",
+                "label": "Save search"
+              },
+              {
+                "src": "/images/projects/zanga/12-6-search-saved-toast.png",
+                "alt": "Zanga search saved",
+                "label": "Search saved"
+              },
+              {
+                "src": "/images/projects/zanga/12-7-map-view.png",
+                "alt": "Zanga map view",
+                "label": "Map view"
+              },
+              {
+                "src": "/images/projects/zanga/12-13-sort-sheet.png",
+                "alt": "Zanga sort",
+                "label": "Sort"
+              },
+              {
+                "src": "/images/projects/zanga/12-14-location-sheet.png",
+                "alt": "Zanga location",
+                "label": "Location"
+              },
+              {
+                "src": "/images/projects/zanga/12-21-see-all-rooms-near-you.png",
+                "alt": "Zanga see all rooms near you",
+                "label": "See all rooms near you"
+              },
+              {
+                "src": "/images/projects/zanga/12-22-see-all-new-listings.png",
+                "alt": "Zanga see all new listings",
+                "label": "See all new listings"
+              },
+              {
+                "src": "/images/projects/zanga/12-23-see-all-matches-for-you.png",
+                "alt": "Zanga see all matches",
+                "label": "See all matches"
+              },
+              {
+                "src": "/images/projects/zanga/12-24-see-all-top-rated-this-week.png",
+                "alt": "Zanga top rated this week",
+                "label": "Top rated this week"
+              },
+              {
+                "src": "/images/projects/zanga/12-25-see-all-recently-viewed.png",
+                "alt": "Zanga recently viewed",
+                "label": "Recently viewed"
+              },
+              {
+                "src": "/images/projects/zanga/12-26-see-all-similar-homes.png",
+                "alt": "Zanga similar homes",
+                "label": "Similar homes"
+              },
+              {
+                "src": "/images/projects/zanga/12-11-notifications.png",
+                "alt": "Zanga notifications",
+                "label": "Notifications"
+              },
+              {
+                "src": "/images/projects/zanga/12-12-notifications-empty.png",
+                "alt": "Zanga notifications empty",
+                "label": "Notifications empty"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Listing detail, reviews and viewing requests",
+            "intro": "The listing detail brings together photos, amenities, lister information, ratings and a match score with a plain-language breakdown. Seekers can share or report a listing and request a viewing through a short sheet, then track its status.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/12-8-listing-detail.png",
+                "alt": "Zanga listing detail",
+                "label": "Listing detail"
+              },
+              {
+                "src": "/images/projects/zanga/12-17-photo-gallery.png",
+                "alt": "Zanga photo gallery",
+                "label": "Photo gallery"
+              },
+              {
+                "src": "/images/projects/zanga/12-18-lister-profile.png",
+                "alt": "Zanga lister profile",
+                "label": "Lister profile"
+              },
+              {
+                "src": "/images/projects/zanga/12-19-reviews.png",
+                "alt": "Zanga reviews",
+                "label": "Reviews"
+              },
+              {
+                "src": "/images/projects/zanga/12-20-match-breakdown.png",
+                "alt": "Zanga match breakdown",
+                "label": "Match breakdown"
+              },
+              {
+                "src": "/images/projects/zanga/12-9-request-a-viewing-sheet.png",
+                "alt": "Zanga request a viewing",
+                "label": "Request a viewing"
+              },
+              {
+                "src": "/images/projects/zanga/12-10-viewing-requested.png",
+                "alt": "Zanga viewing requested",
+                "label": "Viewing requested"
+              },
+              {
+                "src": "/images/projects/zanga/12-15-share-sheet.png",
+                "alt": "Zanga share sheet",
+                "label": "Share sheet"
+              },
+              {
+                "src": "/images/projects/zanga/12-16-report-listing-sheet.png",
+                "alt": "Zanga report listing",
+                "label": "Report listing"
+              },
+              {
+                "src": "/images/projects/zanga/12-27-see-all-sarah-s-listings.png",
+                "alt": "Zanga lister listings",
+                "label": "Lister listings"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Nearby places",
+            "intro": "Every listing extends into its neighbourhood. Restaurants, supermarkets, gyms, pharmacies and transport are grouped by category, with place detail screens showing what is around each spot.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/13-1-restaurants.png",
+                "alt": "Zanga restaurants",
+                "label": "Restaurants"
+              },
+              {
+                "src": "/images/projects/zanga/13-2-supermarkets.png",
+                "alt": "Zanga supermarkets",
+                "label": "Supermarkets"
+              },
+              {
+                "src": "/images/projects/zanga/13-2-gyms.png",
+                "alt": "Zanga gyms",
+                "label": "Gyms"
+              },
+              {
+                "src": "/images/projects/zanga/13-2-pharmacy.png",
+                "alt": "Zanga pharmacy",
+                "label": "Pharmacy"
+              },
+              {
+                "src": "/images/projects/zanga/13-2-transport.png",
+                "alt": "Zanga transport",
+                "label": "Transport"
+              },
+              {
+                "src": "/images/projects/zanga/13-3-place-detail.png",
+                "alt": "Zanga place detail",
+                "label": "Place detail"
+              },
+              {
+                "src": "/images/projects/zanga/13-3-place-detail-gyms.png",
+                "alt": "Zanga gym detail",
+                "label": "Gym detail"
+              },
+              {
+                "src": "/images/projects/zanga/13-3-place-detail-pharmacy.png",
+                "alt": "Zanga pharmacy detail",
+                "label": "Pharmacy detail"
+              },
+              {
+                "src": "/images/projects/zanga/13-3-place-detail-transport.png",
+                "alt": "Zanga transport detail",
+                "label": "Transport detail"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Saved homes, searches and alerts",
+            "intro": "Saved keeps shortlisted homes and saved searches in one place, with empty states, removal toasts and dialogs, plus a sheet for managing search alerts.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/09-1-saved-empty.png",
+                "alt": "Zanga saved empty",
+                "label": "Saved empty"
+              },
+              {
+                "src": "/images/projects/zanga/09-2-saved-homes.png",
+                "alt": "Zanga saved homes",
+                "label": "Saved homes"
+              },
+              {
+                "src": "/images/projects/zanga/09-3-saved-searches.png",
+                "alt": "Zanga saved searches",
+                "label": "Saved searches"
+              },
+              {
+                "src": "/images/projects/zanga/09-4-saved-removed-toast.png",
+                "alt": "Zanga saved removed toast",
+                "label": "Saved removed toast"
+              },
+              {
+                "src": "/images/projects/zanga/09-5-search-alerts-sheet.png",
+                "alt": "Zanga search alerts",
+                "label": "Search alerts"
+              },
+              {
+                "src": "/images/projects/zanga/09-6-remove-search-dialog.png",
+                "alt": "Zanga remove search dialog",
+                "label": "Remove search dialog"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Listing creation",
+            "intro": "Listers post a room in a guided four-step flow: listing info, photos and details, preferences including custom stay options, then review and publish. Drafts and published listings sit in My listings.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/08-1-my-listings-empty.png",
+                "alt": "Zanga my listings empty",
+                "label": "My listings empty"
+              },
+              {
+                "src": "/images/projects/zanga/08-2-my-listings-drafts.png",
+                "alt": "Zanga my listings drafts",
+                "label": "My listings drafts"
+              },
+              {
+                "src": "/images/projects/zanga/08-3-step-1-listing-info.png",
+                "alt": "Zanga step 1 listing info",
+                "label": "Step 1 listing info"
+              },
+              {
+                "src": "/images/projects/zanga/08-4-step-2-photos.png",
+                "alt": "Zanga step 2 photos",
+                "label": "Step 2 photos"
+              },
+              {
+                "src": "/images/projects/zanga/08-5-step-2-details.png",
+                "alt": "Zanga step 2 details",
+                "label": "Step 2 details"
+              },
+              {
+                "src": "/images/projects/zanga/08-6-step-3-preferences.png",
+                "alt": "Zanga step 3 preferences",
+                "label": "Step 3 preferences"
+              },
+              {
+                "src": "/images/projects/zanga/08-7-step-3-custom-stay.png",
+                "alt": "Zanga step 3 custom stay",
+                "label": "Step 3 custom stay"
+              },
+              {
+                "src": "/images/projects/zanga/08-8-step-4-review.png",
+                "alt": "Zanga step 4 review",
+                "label": "Step 4 review"
+              },
+              {
+                "src": "/images/projects/zanga/08-9-published-success.png",
+                "alt": "Zanga published success",
+                "label": "Published success"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Listing management and insights",
+            "intro": "Once published, listers can see insights, handle viewing requests and manage the listing lifecycle — published, options, mark as rented or delete — with clear confirmation dialogs.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/08-10-my-listings-published.png",
+                "alt": "Zanga my listings published",
+                "label": "My listings published"
+              },
+              {
+                "src": "/images/projects/zanga/08-13-listing-insights.png",
+                "alt": "Zanga listing insights",
+                "label": "Listing insights"
+              },
+              {
+                "src": "/images/projects/zanga/08-11-viewing-requests.png",
+                "alt": "Zanga viewing requests",
+                "label": "Viewing requests"
+              },
+              {
+                "src": "/images/projects/zanga/08-12-request-detail.png",
+                "alt": "Zanga request detail",
+                "label": "Request detail"
+              },
+              {
+                "src": "/images/projects/zanga/08-14-listing-options-sheet.png",
+                "alt": "Zanga listing options",
+                "label": "Listing options"
+              },
+              {
+                "src": "/images/projects/zanga/08-15-delete-listing-dialog.png",
+                "alt": "Zanga delete listing dialog",
+                "label": "Delete listing dialog"
+              },
+              {
+                "src": "/images/projects/zanga/08-16-mark-as-rented-dialog.png",
+                "alt": "Zanga mark as rented dialog",
+                "label": "Mark as rented dialog"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Inbox and chat",
+            "intro": "Inbox brings conversations together with search, swipe actions, archived chats, empty states and a verification gate before messaging. Chat supports scheduling a viewing, attachments, viewing details, reporting a user and blocking a user.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/16-1-inbox-all.png",
+                "alt": "Zanga inbox all",
+                "label": "Inbox all"
+              },
+              {
+                "src": "/images/projects/zanga/16-2-inbox-swipe-actions.png",
+                "alt": "Zanga inbox swipe actions",
+                "label": "Inbox swipe actions"
+              },
+              {
+                "src": "/images/projects/zanga/16-3-inbox-empty.png",
+                "alt": "Zanga inbox empty",
+                "label": "Inbox empty"
+              },
+              {
+                "src": "/images/projects/zanga/16-4-inbox-verify-to-message.png",
+                "alt": "Zanga verify to message",
+                "label": "Verify to message"
+              },
+              {
+                "src": "/images/projects/zanga/16-5-inbox-search.png",
+                "alt": "Zanga inbox search",
+                "label": "Inbox search"
+              },
+              {
+                "src": "/images/projects/zanga/16-6-archived-chats.png",
+                "alt": "Zanga archived chats",
+                "label": "Archived chats"
+              },
+              {
+                "src": "/images/projects/zanga/15-1-chat-new-conversation.png",
+                "alt": "Zanga new conversation",
+                "label": "New conversation"
+              },
+              {
+                "src": "/images/projects/zanga/15-2-chat-conversation.png",
+                "alt": "Zanga conversation",
+                "label": "Conversation"
+              },
+              {
+                "src": "/images/projects/zanga/15-3-chat-schedule-viewing.png",
+                "alt": "Zanga schedule viewing",
+                "label": "Schedule viewing"
+              },
+              {
+                "src": "/images/projects/zanga/15-4-chat-options.png",
+                "alt": "Zanga chat options",
+                "label": "Chat options"
+              },
+              {
+                "src": "/images/projects/zanga/15-5-attach-sheet.png",
+                "alt": "Zanga attach sheet",
+                "label": "Attach sheet"
+              },
+              {
+                "src": "/images/projects/zanga/15-6-viewing-details-sheet.png",
+                "alt": "Zanga viewing details",
+                "label": "Viewing details"
+              },
+              {
+                "src": "/images/projects/zanga/15-7-report-user-sheet.png",
+                "alt": "Zanga report user",
+                "label": "Report user"
+              },
+              {
+                "src": "/images/projects/zanga/15-8-block-user-dialog.png",
+                "alt": "Zanga block user",
+                "label": "Block user"
+              },
+              {
+                "src": "/images/projects/zanga/chat-states-component.png",
+                "alt": "Zanga chat states",
+                "label": "Chat states"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Profile and preferences",
+            "intro": "Profiles show the compatibility information roommates need, account shortcuts, verification status and a match-profile completion prompt. Preferences keep lifestyle and search answers editable after onboarding.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/10-1-profile.png",
+                "alt": "Zanga profile",
+                "label": "Profile"
+              },
+              {
+                "src": "/images/projects/zanga/10-2-personal-information.png",
+                "alt": "Zanga personal information",
+                "label": "Personal information"
+              },
+              {
+                "src": "/images/projects/zanga/10-3-verify-id-verified.png",
+                "alt": "Zanga verify id verified",
+                "label": "Verify ID verified"
+              },
+              {
+                "src": "/images/projects/zanga/10-4-verify-id-not-verified.png",
+                "alt": "Zanga verify id not verified",
+                "label": "Verify ID not verified"
+              },
+              {
+                "src": "/images/projects/zanga/10-5-my-requests.png",
+                "alt": "Zanga my requests",
+                "label": "My requests"
+              },
+              {
+                "src": "/images/projects/zanga/10-6-my-listings.png",
+                "alt": "Zanga my listings",
+                "label": "My listings"
+              },
+              {
+                "src": "/images/projects/zanga/10-7-change-photo-sheet.png",
+                "alt": "Zanga change photo",
+                "label": "Change photo"
+              },
+              {
+                "src": "/images/projects/zanga/10-8-invite-friends.png",
+                "alt": "Zanga invite friends",
+                "label": "Invite friends"
+              },
+              {
+                "src": "/images/projects/zanga/10-9-log-out-dialog.png",
+                "alt": "Zanga log out dialog",
+                "label": "Log out dialog"
+              },
+              {
+                "src": "/images/projects/zanga/11-1-preferences-overview.png",
+                "alt": "Zanga preferences overview",
+                "label": "Preferences overview"
+              },
+              {
+                "src": "/images/projects/zanga/11-2-edit-lifestyle.png",
+                "alt": "Zanga edit lifestyle",
+                "label": "Edit lifestyle"
+              },
+              {
+                "src": "/images/projects/zanga/11-3-edit-search.png",
+                "alt": "Zanga edit search",
+                "label": "Edit search"
+              }
+            ]
+          },
+          {
+            "type": "screens",
+            "heading": "Support and settings",
+            "intro": "Support lets users read common questions or send a message and confirm it was sent. Settings covers notifications, language, password, two-factor authentication, blocked users, data and privacy, terms and privacy policy, with deactivation behind a confirmation dialog.",
+            "screens": [
+              {
+                "src": "/images/projects/zanga/14-1-contact-us.png",
+                "alt": "Zanga contact us",
+                "label": "Contact us"
+              },
+              {
+                "src": "/images/projects/zanga/14-2-send-a-message.png",
+                "alt": "Zanga send a message",
+                "label": "Send a message"
+              },
+              {
+                "src": "/images/projects/zanga/14-3-common-questions.png",
+                "alt": "Zanga common questions",
+                "label": "Common questions"
+              },
+              {
+                "src": "/images/projects/zanga/14-4-message-sent.png",
+                "alt": "Zanga message sent",
+                "label": "Message sent"
+              },
+              {
+                "src": "/images/projects/zanga/17-1-settings.png",
+                "alt": "Zanga settings",
+                "label": "Settings"
+              },
+              {
+                "src": "/images/projects/zanga/17-2-notification-settings.png",
+                "alt": "Zanga notification settings",
+                "label": "Notification settings"
+              },
+              {
+                "src": "/images/projects/zanga/17-3-language-sheet.png",
+                "alt": "Zanga language sheet",
+                "label": "Language sheet"
+              },
+              {
+                "src": "/images/projects/zanga/17-4-deactivate-dialog.png",
+                "alt": "Zanga deactivate dialog",
+                "label": "Deactivate dialog"
+              },
+              {
+                "src": "/images/projects/zanga/17-5-change-password.png",
+                "alt": "Zanga change password",
+                "label": "Change password"
+              },
+              {
+                "src": "/images/projects/zanga/17-6-two-factor-authentication.png",
+                "alt": "Zanga two-factor authentication",
+                "label": "Two-factor authentication"
+              },
+              {
+                "src": "/images/projects/zanga/17-7-blocked-users.png",
+                "alt": "Zanga blocked users",
+                "label": "Blocked users"
+              },
+              {
+                "src": "/images/projects/zanga/17-8-data-and-privacy.png",
+                "alt": "Zanga data and privacy",
+                "label": "Data and privacy"
+              },
+              {
+                "src": "/images/projects/zanga/17-9-terms-of-service.png",
+                "alt": "Zanga terms of service",
+                "label": "Terms of service"
+              },
+              {
+                "src": "/images/projects/zanga/17-10-privacy-policy.png",
+                "alt": "Zanga privacy policy",
+                "label": "Privacy policy"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "testing",
+        "nav": "Prototype & Testing",
+        "title": "Prototype and Usability Testing",
+        "blocks": [
+          {
+            "type": "paragraphs",
+            "paragraphs": [
+              "We built an interactive Figma prototype connecting onboarding, verification, lifestyle matching, search, listing detail, nearby places, saving, viewing requests, chat and listing management, and tested it with five participants."
+            ]
+          },
+          {
+            "type": "bullets",
+            "heading": "Tasks we set",
+            "items": [
+              "Create an account, complete onboarding and finish the lifestyle questionnaire.",
+              "Verify an ID and explain what the badge means.",
+              "Search with filters and save a search.",
+              "Read a listing, explore nearby places and request a viewing.",
+              "Send a message in chat and schedule a viewing.",
+              "Publish a listing as a lister and review its insights."
+            ]
+          },
+          {
+            "type": "table",
+            "heading": "What we tested",
+            "table": {
+              "headers": [
+                "Area",
+                "What we tested",
+                "Why it mattered"
+              ],
+              "rows": [
+                [
+                  "Onboarding",
+                  "Splash, welcome, onboarding questions, sign-up and OTP",
+                  "Drop-off risk was highest before the first match"
+                ],
+                [
+                  "Verification",
+                  "The prompt, gate, ID capture, selfie review and the verified state",
+                  "Trust had to be earned before a conversation started"
+                ],
+                [
+                  "Matching",
+                  "Lifestyle questions and the match breakdown on a listing",
+                  "Compatibility had to feel explainable, not mysterious"
+                ],
+                [
+                  "Discovery",
+                  "Search, filters, sort, map view and saved searches",
+                  "Budget and location had to be fast to apply"
+                ],
+                [
+                  "Listing detail",
+                  "Photos, reviews, lister profile, nearby places and viewing request",
+                  "A listing is a trust decision, not just a card"
+                ],
+                [
+                  "Chat and inbox",
+                  "Inbox states, conversation, attachments and safety tools",
+                  "The handoff from interest to viewing had to feel safe"
+                ]
+              ]
+            }
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "Iteration",
+              "text": "The sessions informed the final screen pass, from the order of the onboarding and lifestyle questions to the wording around verification, search alerts and the empty saved and inbox states.",
+              "tone": "warm"
+            }
+          }
+        ]
+      },
+      {
+        "id": "process",
+        "nav": "How We Worked",
+        "title": "How We Worked",
+        "intro": "Four teams ran in parallel across eight weeks, with weekly Friday syncs, ClickUp for task tracking, WhatsApp for quick updates and a shared Google Doc as the official record.",
+        "blocks": [
+          {
+            "type": "timeline",
+            "timeline": [
+              {
+                "when": "Weeks 1-2",
+                "title": "Research and definition",
+                "body": "Scope, survey, interviews, personas, competitive analysis and logo concepts."
+              },
+              {
+                "when": "Weeks 3-4",
+                "title": "Structure",
+                "body": "Affinity mapping, user flows, design system, wireframes and the PRD."
+              },
+              {
+                "when": "Weeks 5-6",
+                "title": "High fidelity",
+                "body": "High-fidelity screens, interactive prototype and usability test planning."
+              },
+              {
+                "when": "Weeks 7-8",
+                "title": "Testing and handoff",
+                "body": "Testing, iteration, handoff files, final documentation and demo day."
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "heading": "Who owned what",
+            "table": {
+              "headers": [
+                "Team",
+                "Responsibilities"
+              ],
+              "rows": [
+                [
+                  "UX",
+                  "Scope, survey, interviews, personas, affinity mapping, user flows and the PRD."
+                ],
+                [
+                  "UI",
+                  "Design system, high-fidelity screens, interactive prototype and handoff."
+                ],
+                [
+                  "Brand",
+                  "Name, logo, colour, typography, brand kit and social templates."
+                ],
+                [
+                  "Product Management",
+                  "Roadmap, requirements, prioritisation, risk log and reviews."
+                ]
+              ]
+            }
+          },
+          {
+            "type": "bullets",
+            "heading": "Dependencies and rituals",
+            "items": [
+              "Dependencies were mapped early: UX waited for scope, UI waited for research insights and user flows, and brand waited for the confirmed name and tone.",
+              "Weekly Friday syncs kept all four teams aligned on the same decisions.",
+              "ClickUp held tasks and status; WhatsApp handled quick updates; the Google Doc was the single source of truth.",
+              "A risk log tracked blockers throughout the eight weeks."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "risks",
+        "nav": "Risks",
+        "title": "Risks We Planned For",
+        "blocks": [
+          {
+            "type": "table",
+            "table": {
+              "headers": [
+                "Risk",
+                "Mitigation"
+              ],
+              "rows": [
+                [
+                  "Low initial listings supply",
+                  "Seed with recruited listers and early adopters."
+                ],
+                [
+                  "Fake profiles",
+                  "ID verification badges, reporting and suspension workflows."
+                ],
+                [
+                  "Low questionnaire completion",
+                  "Short questionnaire with a clear value message."
+                ],
+                [
+                  "Poor match quality",
+                  "Tune the algorithm using accept and reject feedback."
+                ],
+                [
+                  "Data privacy",
+                  "Use a reputable third-party ID verification provider."
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "reflection",
+        "nav": "Reflection",
+        "title": "Reflection and Next Steps",
+        "blocks": [
+          {
+            "type": "cards",
+            "columns": 3,
+            "cards": [
+              {
+                "title": "What I'm proud of",
+                "body": "Grounding every feature in survey evidence, from the 99% prior search rate to the frustration with agent and inspection fees."
+              },
+              {
+                "title": "The challenge",
+                "body": "Sequencing work across four teams with strong dependencies, while balancing a rich questionnaire against onboarding drop-off."
+              },
+              {
+                "title": "What I learned",
+                "body": "Trust is a product surface. Verification, reporting and the tone of a listing card do as much work as the matching algorithm."
+              }
+            ]
+          },
+          {
+            "type": "bullets",
+            "heading": "Next steps",
+            "items": [
+              "Integrated rent payments and bill splitting.",
+              "In-app lease agreements with e-signing.",
+              "AI-powered compatibility scoring.",
+              "Landlord tools and a verified lister programme.",
+              "Expanded neighbourhood guides and community reviews."
+            ]
+          },
+          {
+            "type": "callout",
+            "callout": {
+              "label": "Closing thought",
+              "text": "A home is not a listing. It is a place you can trust.",
+              "tone": "brand"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

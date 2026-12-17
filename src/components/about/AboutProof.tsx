@@ -8,7 +8,7 @@ import type { ProjectData } from '@/types/project';
 import { Reveal } from '@/components/ui/Reveal';
 import { testimonialIdentity } from '@/lib/testimonial';
 
-const selectedSlugs = ['payvo', 'bunkie-ui', 'veyra', 'hapnin'];
+const selectedSlugs = ['payvo', 'zanga', 'veyra', 'hapnin'];
 
 export function AboutProof({
   profile,

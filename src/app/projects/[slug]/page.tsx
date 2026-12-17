@@ -234,16 +234,39 @@ type SolutionBlock = {
  * feature title. Used when filenames do not map cleanly onto feature names.
  */
 const manualScreenOverrides: Record<string, Record<string, string[]>> = {
-  'bunkie-ui': {
-    'onboarding & profile creation': [
-      '/images/projects/bunkie-ui/splash.png',
-      '/images/projects/bunkie-ui/welcome.png',
-      '/images/projects/bunkie-ui/intro.png',
-      '/images/projects/bunkie-ui/sign-up.png',
-      '/images/projects/bunkie-ui/sign-in.png',
+  zanga: {
+    'onboarding, auth & lifestyle quiz': [
+      '/images/projects/zanga/splash-9.png',
+      '/images/projects/zanga/welcome-screen.png',
+      '/images/projects/zanga/intro.png',
+      '/images/projects/zanga/q1-city.png',
+      '/images/projects/zanga/sign-up-empty.png',
+      '/images/projects/zanga/otp-empty.png',
     ],
-    'roommate discovery': ['/images/projects/bunkie-ui/profile.png'],
-    'housing discovery': ['/images/projects/bunkie-ui/discover.png'],
+    'profile & id verification': [
+      '/images/projects/zanga/10-1-profile.png',
+      '/images/projects/zanga/06-3-why-verify-gate.png',
+      '/images/projects/zanga/06-14-result-verified.png',
+    ],
+    'search, filters & map discovery': [
+      '/images/projects/zanga/12-1-home.png',
+      '/images/projects/zanga/12-3-search-results.png',
+      '/images/projects/zanga/12-4-filters-sheet.png',
+      '/images/projects/zanga/12-7-map-view.png',
+    ],
+    'listing detail, reviews & match breakdown': [
+      '/images/projects/zanga/12-8-listing-detail.png',
+      '/images/projects/zanga/12-19-reviews.png',
+      '/images/projects/zanga/12-20-match-breakdown.png',
+    ],
+    'nearby places & neighbourhood guide': [
+      '/images/projects/zanga/13-1-restaurants.png',
+      '/images/projects/zanga/13-3-place-detail.png',
+    ],
+    'chat, inbox & viewing requests': [
+      '/images/projects/zanga/16-1-inbox-all.png',
+      '/images/projects/zanga/15-2-chat-conversation.png',
+    ],
   },
   fluxo: {
     'centralized order management': ['/images/projects/fluxo/order-management.png'],
