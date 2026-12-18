@@ -35,7 +35,7 @@ function CopyEmail({ email }: { email: string }) {
     <button
       type="button"
       onClick={copy}
-      className="inline-flex items-center justify-center gap-2 rounded-full border border-ios-separator bg-ios-surface px-4 py-2.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-electric/30 hover:text-ios-electric"
+      className="inline-flex items-center justify-center gap-2 rounded-full border border-ios-separator bg-white px-4 py-2.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-electric/30 hover:text-ios-electric"
     >
       {copied ? <Check className="size-3.5" /> : <Mail className="size-3.5" />}
       {copied ? 'Copied' : 'Copy email'}
@@ -118,7 +118,7 @@ export function ContactClient() {
               </div>
             </div>
 
-            <div className="relative z-10 rounded-ios-2xl border border-ios-separator bg-ios-surface/90 p-6 shadow-ios backdrop-blur-sm">
+            <div className="relative z-10 rounded-ios-2xl border border-ios-separator bg-white/90 p-6 shadow-ios backdrop-blur-sm">
               <div className="flex items-center gap-4">
                 <div className="relative size-14 overflow-hidden rounded-full bg-ios-fill">
                   <Image
@@ -177,10 +177,10 @@ export function ContactClient() {
           </div>
         </section>
 
-        <section id="brief" className="scroll-mt-24 bg-ios-grouped">
+        <section id="brief" className="scroll-mt-24 bg-[#F7F7FA]">
           <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
             <div className="grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-10">
-              <div className="rounded-ios-2xl border border-ios-separator bg-ios-surface p-6 shadow-ios sm:p-8 lg:self-start">
+              <div className="rounded-ios-2xl border border-ios-separator bg-white p-6 shadow-ios sm:p-8 lg:self-start">
                 <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-ios-tertiary">
                   Project brief
                 </p>
@@ -231,7 +231,7 @@ export function ContactClient() {
                   </ol>
                 </div>
 
-                <div className="rounded-ios-2xl border border-ios-separator bg-ios-surface p-6">
+                <div className="rounded-ios-2xl border border-ios-separator bg-white p-6">
                   <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-ios-tertiary">
                     A useful brief includes
                   </p>
@@ -257,7 +257,7 @@ export function ContactClient() {
                 </div>
 
                 {quote && quoteIdentity && (
-                  <figure className="rounded-ios-2xl border border-ios-separator bg-ios-surface p-6">
+                  <figure className="rounded-ios-2xl border border-ios-separator bg-white p-6">
                     <blockquote className="text-sm leading-relaxed text-ios-secondary">
                       &ldquo;{quote.quote}&rdquo;
                     </blockquote>

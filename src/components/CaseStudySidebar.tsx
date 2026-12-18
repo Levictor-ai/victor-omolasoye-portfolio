@@ -67,7 +67,7 @@ export function CaseStudySidebar({ meta, links, items }: CaseStudySidebarProps) 
               href={link.url}
               target={link.type !== 'case-study' ? '_blank' : undefined}
               rel={link.type !== 'case-study' ? 'noopener noreferrer' : undefined}
-              className="group inline-flex items-center justify-center gap-2 rounded-full bg-ios-electric px-4 py-2.5 text-sm font-semibold text-ios-on-accent shadow-ios-button transition-all duration-200 hover:bg-ios-bluePressed active:scale-[0.97]"
+              className="group inline-flex items-center justify-center gap-2 rounded-full bg-ios-electric px-4 py-2.5 text-sm font-semibold text-white shadow-ios-button transition-all duration-200 hover:bg-ios-bluePressed active:scale-[0.97]"
             >
               <ExternalLink className="size-4 transition-transform group-hover:translate-x-0.5" />
               {link.label}

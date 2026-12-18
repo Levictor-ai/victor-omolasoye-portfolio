@@ -93,7 +93,7 @@ export function BlogContent({
           </div>
           <a
             href="/blog/rss.xml"
-            className="inline-flex items-center gap-1.5 rounded-full border border-ios-separator bg-ios-surface/70 px-3 py-1.5 text-xs font-medium text-ios-secondary transition-colors duration-200 hover:border-ios-separator-strong hover:bg-ios-surface-raised hover:text-ios-label focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
+            className="inline-flex items-center gap-1.5 rounded-full border border-ios-separator bg-white/70 px-3 py-1.5 text-xs font-medium text-ios-secondary transition-colors duration-200 hover:border-ios-separator-strong hover:bg-white hover:text-ios-label focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
           >
             <Rss className="size-3.5" />
             RSS feed
@@ -136,15 +136,15 @@ export function BlogContent({
                 className={cn(
                   'inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40',
                   isActive
-                    ? 'border-ios-electric bg-ios-electric text-ios-on-accent shadow-ios-button'
-                    : 'border-ios-separator bg-ios-surface/70 text-ios-secondary hover:border-ios-separator-strong hover:bg-ios-surface-raised hover:text-ios-label',
+                    ? 'border-ios-ink bg-ios-ink text-white shadow-ios'
+                    : 'border-ios-separator bg-white/70 text-ios-secondary hover:border-ios-separator-strong hover:bg-white hover:text-ios-label',
                 )}
               >
                 {tag}
                 <span
                   className={cn(
                     'font-mono text-[10px] tabular-nums',
-                    isActive ? 'text-ios-on-accent/70' : 'text-ios-tertiary',
+                    isActive ? 'text-white/60' : 'text-ios-tertiary',
                   )}
                 >
                   {count}
@@ -174,7 +174,7 @@ export function BlogContent({
           >
             <Link
               href={`/blog/${featured.slug}`}
-              className="group grid overflow-hidden rounded-ios-2xl border border-ios-separator bg-ios-surface/85 shadow-ios backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-ios-separator-strong hover:bg-ios-surface-raised hover:shadow-ios-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40 lg:grid-cols-[1.06fr_0.94fr]"
+              className="group grid overflow-hidden rounded-ios-2xl border border-ios-separator bg-white/85 shadow-ios backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-ios-separator-strong hover:bg-white hover:shadow-ios-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40 lg:grid-cols-[1.06fr_0.94fr]"
             >
               <div className="order-2 flex flex-col p-6 sm:p-8 lg:order-1 lg:justify-center lg:p-10">
                 <div className="mb-4 flex flex-wrap items-center gap-2">
@@ -203,7 +203,7 @@ export function BlogContent({
                 </p>
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-3">
-                  <span className="inline-flex items-center gap-2 rounded-full bg-ios-electric px-5 py-2.5 text-sm font-semibold text-ios-on-accent shadow-ios-button transition-colors duration-200 group-hover:bg-ios-bluePressed">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-ios-electric px-5 py-2.5 text-sm font-semibold text-white shadow-ios-button transition-colors duration-200 group-hover:bg-ios-bluePressed">
                     Read article
                     <ArrowUpRight className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </span>
@@ -243,7 +243,7 @@ export function BlogContent({
           <motion.article key={post.slug} variants={gridItem} className="h-full">
             <Link
               href={`/blog/${post.slug}`}
-              className="group flex h-full flex-col overflow-hidden rounded-ios-2xl border border-ios-separator bg-ios-surface/85 shadow-ios backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-ios-separator-strong hover:bg-ios-surface-raised hover:shadow-ios-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
+              className="group flex h-full flex-col overflow-hidden rounded-ios-2xl border border-ios-separator bg-white/85 shadow-ios backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-ios-separator-strong hover:bg-white hover:shadow-ios-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
             >
               <BlogCover
                 index={indexBySlug.get(post.slug) ?? 0}
@@ -258,7 +258,7 @@ export function BlogContent({
                     <Clock className="size-3.5" />
                     {post.readingTime}
                   </span>
-                  <span className="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-ios-fill text-ios-secondary transition-colors duration-200 group-hover:bg-ios-electric group-hover:text-ios-on-accent">
+                  <span className="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-ios-fill text-ios-secondary transition-colors duration-200 group-hover:bg-ios-electric group-hover:text-white">
                     <ArrowUpRight className="size-3.5" />
                   </span>
                 </div>
@@ -289,7 +289,7 @@ export function BlogContent({
       </motion.div>
 
       {gridPosts.length === 0 && (
-        <p className="rounded-ios-xl border border-dashed border-ios-separator-strong bg-ios-surface/60 px-6 py-10 text-center text-sm text-ios-tertiary">
+        <p className="rounded-ios-xl border border-dashed border-ios-separator-strong bg-white/60 px-6 py-10 text-center text-sm text-ios-tertiary">
           No essays here yet — try another topic.
         </p>
       )}
@@ -307,7 +307,7 @@ export function BlogContent({
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-24 -left-16 size-64 rounded-full bg-ios-bluePressed/20 blur-3xl"
+          className="pointer-events-none absolute -bottom-24 -left-16 size-64 rounded-full bg-ios-purple/20 blur-3xl"
         />
         <div
           aria-hidden="true"

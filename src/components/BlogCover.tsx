@@ -1,12 +1,12 @@
 import { cn } from '@/lib/cn';
 
 const COVER_PALETTES = [
-  { from: '#120D14', to: '#FF4B1F', accent: '#FAFAFA', glow: 'rgba(255, 75, 31, 0.5)' },
-  { from: '#1B1015', to: '#7A2410', accent: '#FFB18F', glow: 'rgba(255, 75, 31, 0.4)' },
-  { from: '#1A1118', to: '#4A2A1E', accent: '#FFD0A8', glow: 'rgba(255, 176, 32, 0.35)' },
-  { from: '#2A1208', to: '#B8420B', accent: '#FDBA74', glow: 'rgba(249, 115, 22, 0.45)' },
-  { from: '#22101A', to: '#8E2F3F', accent: '#FFC2B8', glow: 'rgba(255, 75, 31, 0.35)' },
-  { from: '#171019', to: '#3D2A3F', accent: '#E9DDEB', glow: 'rgba(250, 250, 250, 0.22)' },
+  { from: '#0B1B3F', to: '#1D3F91', accent: '#8AA8FF', glow: 'rgba(47, 91, 255, 0.55)' },
+  { from: '#241044', to: '#5B21B6', accent: '#C9B6FF', glow: 'rgba(175, 82, 222, 0.5)' },
+  { from: '#052E2B', to: '#0F766E', accent: '#5EEAD4', glow: 'rgba(20, 184, 166, 0.5)' },
+  { from: '#3A1706', to: '#B8420B', accent: '#FDBA74', glow: 'rgba(249, 115, 22, 0.45)' },
+  { from: '#2B0718', to: '#B0175A', accent: '#F9A8D4', glow: 'rgba(236, 72, 153, 0.45)' },
+  { from: '#16233A', to: '#44536B', accent: '#CBD5E1', glow: 'rgba(148, 163, 184, 0.4)' },
 ];
 
 function formatCoverDate(iso: string): string {

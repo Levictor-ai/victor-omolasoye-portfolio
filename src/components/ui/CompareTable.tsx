@@ -36,7 +36,7 @@ function Cell({ value }: { value: ReactNode | boolean }) {
 export function CompareTable({ columns, groups, className }: CompareTableProps) {
   return (
     <div className={cn('w-full', className)}>
-      <div className="hidden overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-surface/80 shadow-ios backdrop-blur-xl md:block">
+      <div className="hidden overflow-hidden rounded-ios-xl border border-ios-separator bg-white/80 shadow-ios backdrop-blur-xl md:block">
         <table className="w-full table-fixed border-collapse text-left font-ios">
           <thead>
             <tr className="border-b border-ios-separator">
@@ -96,7 +96,7 @@ export function CompareTable({ columns, groups, className }: CompareTableProps) 
               {group.title}
             </h3>
             {group.rows.map((row, rowIndex) => (
-              <div key={rowIndex} className="rounded-ios-lg border border-ios-separator bg-ios-surface/80 p-4 shadow-ios">
+              <div key={rowIndex} className="rounded-ios-lg border border-ios-separator bg-white/80 p-4 shadow-ios">
                 <p className="mb-3 text-sm font-semibold text-ios-label">{row.label}</p>
                 <div className="flex flex-col gap-2">
                   {columns.map((column, columnIndex) => (

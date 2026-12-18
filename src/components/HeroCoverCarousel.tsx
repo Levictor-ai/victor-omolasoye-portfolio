@@ -114,17 +114,17 @@ export function HeroCoverCarousel({ projects }: { projects: ProjectData[] }) {
     >
       {/* Soft colour glow behind the print. */}
       <div
-        className="pointer-events-none absolute -inset-6 rounded-[3rem] bg-gradient-to-br from-ios-electric/25 via-ios-electric/10 to-ios-orange/20 blur-2xl"
+        className="pointer-events-none absolute -inset-6 rounded-[3rem] bg-gradient-to-br from-ios-electric/20 via-ios-pale/40 to-ios-teal/20 blur-2xl"
         aria-hidden="true"
       />
 
       {/* Stacked-photo backing sheet. */}
       <div
-        className="absolute inset-x-10 -bottom-1 h-6 rounded-b-[2rem] bg-ios-surface"
+        className="absolute inset-x-10 -bottom-1 h-6 rounded-b-[2rem] bg-white/50"
         aria-hidden="true"
       />
 
-      <div className="relative rounded-[2rem] border border-white/15 bg-ios-surface/80 p-2 shadow-ios-lg backdrop-blur-xl lg:h-full">
+      <div className="relative rounded-[2rem] border border-white/80 bg-white/70 p-2 shadow-ios-lg backdrop-blur-xl lg:h-full">
         <motion.div
           drag={count > 1 ? 'x' : false}
           dragConstraints={{ left: 0, right: 0 }}

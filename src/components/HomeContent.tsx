@@ -45,7 +45,7 @@ function HeroHeadline() {
       className="mb-5 block w-full"
       style={{
         fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif',
-        color: 'rgb(var(--ios-ink))',
+        color: '#101828',
         fontWeight: 600,
         fontSize: 'clamp(2.75rem,6.5vw,5.25rem)',
         lineHeight: 1.02,
@@ -103,7 +103,7 @@ function HeroSection({ profile, projects }: { profile: ProfileData; projects: Pr
           <div className="hero-rise" style={{ animationDelay: '0.02s' }}><AvailableBanner /></div>
           <div className="hero-rise" style={{ animationDelay: '0.07s' }}>
             <div className="mb-3 flex items-center gap-3">
-              <div className="relative size-12 shrink-0 overflow-hidden rounded-full border-2 border-ios-separator-strong shadow-ios">
+              <div className="relative size-12 shrink-0 overflow-hidden rounded-full border-2 border-white shadow-ios">
                 <Image
                   src={profile.avatar}
                   alt={profile.name}
@@ -230,9 +230,9 @@ function ProjectsSection({ projects }: { projects: ProjectData[] }) {
           <div className="h-full">
             <Link
               href="/projects"
-              className="group flex h-full min-h-[260px] flex-col items-center justify-center gap-3 rounded-[1.75rem] border border-dashed border-ios-separator-strong bg-ios-surface/80 p-6 text-center shadow-ios transition-all duration-300 hover:-translate-y-1 hover:border-ios-electric/30 hover:bg-ios-surface-raised focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
+              className="group flex h-full min-h-[260px] flex-col items-center justify-center gap-3 rounded-[1.75rem] border border-dashed border-ios-separator-strong bg-white/80 p-6 text-center shadow-ios transition-all duration-300 hover:-translate-y-1 hover:border-ios-electric/30 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
             >
-              <span className="flex size-12 items-center justify-center rounded-full bg-ios-surface text-ios-electric shadow-ios transition-transform duration-300 group-hover:scale-110">
+              <span className="flex size-12 items-center justify-center rounded-full bg-white text-ios-electric shadow-ios transition-transform duration-300 group-hover:scale-110">
                 <ArrowUpRight className="size-5" strokeWidth={2.2} />
               </span>
               <span className="text-lg font-semibold text-ios-label">View all projects</span>

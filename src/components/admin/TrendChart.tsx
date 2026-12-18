@@ -99,7 +99,7 @@ export function TrendChart({
             x2={WIDTH - PAD}
             y1={PAD + ratio * (height - PAD * 2)}
             y2={PAD + ratio * (height - PAD * 2)}
-            style={{ stroke: 'rgb(var(--ios-separator) / 0.12)' }}
+            stroke="rgba(60, 60, 67, 0.1)"
             strokeDasharray="4 6"
             vectorEffect="non-scaling-stroke"
           />

@@ -130,7 +130,7 @@ export function DashboardShell({
 
         <nav
           aria-label="Analytics sections"
-          className="mt-7 flex gap-1 overflow-x-auto rounded-ios-xl border border-ios-separator bg-ios-surface/70 p-1.5 shadow-ios-soft backdrop-blur-xl"
+          className="mt-7 flex gap-1 overflow-x-auto rounded-ios-xl border border-ios-separator bg-white/70 p-1.5 shadow-ios-soft backdrop-blur-xl"
         >
           {VIEWS.map((item) => {
             const active = item.id === view;
@@ -141,7 +141,7 @@ export function DashboardShell({
                 aria-current={active ? 'page' : undefined}
                 className={`shrink-0 rounded-[10px] px-3 py-2 text-xs font-semibold transition-colors sm:px-3.5 ${
                   active
-                    ? 'bg-ios-blue text-ios-on-accent shadow-ios-button-soft'
+                    ? 'bg-ios-blue text-white shadow-ios-button-soft'
                     : 'text-ios-secondary hover:bg-ios-fill hover:text-ios-label'
                 }`}
               >
@@ -155,7 +155,7 @@ export function DashboardShell({
           {!storeConfigured ? <SetupNotice compact /> : null}
 
           {error ? (
-            <div className="rounded-ios-xl border border-ios-red/25 bg-ios-surface/80 p-5 text-sm text-ios-secondary shadow-ios-soft">
+            <div className="rounded-ios-xl border border-ios-red/25 bg-white/80 p-5 text-sm text-ios-secondary shadow-ios-soft">
               <p className="font-semibold text-ios-label">Could not load analytics</p>
               <p className="mt-1">
                 {error} Check the Redis URL/token in your environment variables and try again.
@@ -201,7 +201,7 @@ function RangeControls({
               aria-current={active ? 'page' : undefined}
               className={`rounded-full px-3 py-1.5 text-xs font-semibold transition-colors ${
                 active
-                  ? 'bg-ios-surface text-ios-label shadow-sm'
+                  ? 'bg-white text-ios-label shadow-sm'
                   : 'text-ios-tertiary hover:text-ios-label'
               }`}
             >
@@ -212,13 +212,13 @@ function RangeControls({
       </div>
 
       <details className="group relative">
-        <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-full border border-ios-separator bg-ios-surface/80 px-3 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label">
+        <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-full border border-ios-separator bg-white/80 px-3 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label">
           Custom
         </summary>
         <form
           method="get"
           action="/admin"
-          className="absolute right-0 z-30 mt-2 w-64 rounded-ios-xl border border-ios-separator bg-ios-surface p-4 shadow-ios-lg"
+          className="absolute right-0 z-30 mt-2 w-64 rounded-ios-xl border border-ios-separator bg-white p-4 shadow-ios-lg"
         >
           <input type="hidden" name="view" value={view} />
           {Object.entries(filters).map(([key, value]) =>
@@ -246,7 +246,7 @@ function RangeControls({
           </label>
           <button
             type="submit"
-            className="mt-4 w-full rounded-full bg-ios-blue px-4 py-2 text-xs font-semibold text-ios-on-accent shadow-ios-button-soft transition-colors hover:bg-ios-bluePressed"
+            className="mt-4 w-full rounded-full bg-ios-blue px-4 py-2 text-xs font-semibold text-white shadow-ios-button-soft transition-colors hover:bg-ios-bluePressed"
           >
             Apply range
           </button>
@@ -280,11 +280,11 @@ function ExportMenu({
 }) {
   return (
     <details className="group relative">
-      <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-full border border-ios-separator bg-ios-surface/80 px-3 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label">
+      <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-full border border-ios-separator bg-white/80 px-3 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label">
         <Download size={13} />
         CSV
       </summary>
-      <div className="absolute right-0 z-30 mt-2 w-56 rounded-ios-xl border border-ios-separator bg-ios-surface p-2 shadow-ios-lg">
+      <div className="absolute right-0 z-30 mt-2 w-56 rounded-ios-xl border border-ios-separator bg-white p-2 shadow-ios-lg">
         {EXPORTS.map((item) => (
           <a
             key={item.section}

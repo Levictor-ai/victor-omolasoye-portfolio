@@ -133,7 +133,7 @@ function VisitorDetail({
         action={
           <Link
             href={adminHref('visitors', range)}
-            className="rounded-full border border-ios-separator bg-ios-surface/80 px-3.5 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label"
+            className="rounded-full border border-ios-separator bg-white/80 px-3.5 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label"
           >
             Back to visitors
           </Link>

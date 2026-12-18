@@ -28,7 +28,7 @@ export function PersonalProjectCard({ project, index = 0 }: PersonalProjectCardP
         href={`/projects/${project.slug}`}
         aria-label={`View ${project.title} case study`}
         onClick={() => track('project_open', { project: project.slug })}
-        className="group relative grid overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-surface/95 sm:bg-ios-surface/80 font-ios shadow-ios sm:backdrop-blur-xl transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-ios-separator-strong hover:bg-ios-surface-raised hover:shadow-ios-lg md:grid-cols-[2fr_5fr]"
+        className="group relative grid overflow-hidden rounded-ios-xl border border-ios-separator bg-white/95 sm:bg-white/80 font-ios shadow-ios sm:backdrop-blur-xl transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-ios-separator-strong hover:bg-white hover:shadow-ios-lg md:grid-cols-[2fr_5fr]"
       >
         {/* Cover Image */}
         <div className="relative aspect-video overflow-hidden bg-ios-fill md:aspect-auto md:min-h-[150px]">
@@ -95,7 +95,7 @@ export function PersonalProjectCard({ project, index = 0 }: PersonalProjectCardP
                 Coming soon
               </span>
             ) : (
-              <span className="ml-auto inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-ios-fill text-ios-secondary transition-all duration-300 group-hover:bg-ios-electric group-hover:text-ios-on-accent group-hover:shadow-ios-button">
+              <span className="ml-auto inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-ios-fill text-ios-secondary transition-all duration-300 group-hover:bg-ios-electric group-hover:text-white group-hover:shadow-ios-button">
                 <ArrowUpRight className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </span>
             )}

@@ -41,7 +41,7 @@ export function Footer({
     <footer className={cn('relative overflow-hidden border-t border-white/20 bg-ios-navy font-ios', className)}>
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
         <div className="absolute -top-24 -left-24 h-96 w-96 animate-footer-drift rounded-full bg-ios-electric/25 blur-[120px]" />
-        <div className="absolute -bottom-24 -right-24 h-96 w-96 animate-footer-drift rounded-full bg-ios-bluePressed/15 blur-[120px] [animation-delay:9s]" />
+        <div className="absolute -bottom-24 -right-24 h-96 w-96 animate-footer-drift rounded-full bg-ios-teal/20 blur-[120px] [animation-delay:9s]" />
       </div>
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 py-12 sm:px-8 sm:py-16 lg:px-12">
         <div className="lg:grid lg:grid-cols-[1.4fr_repeat(3,1fr)] lg:gap-12">

@@ -15,14 +15,12 @@ export interface ButtonStyleOptions {
 
 const VARIANT: Record<ButtonVariant, string> = {
   primary:
-    'bg-ios-electric text-ios-on-accent shadow-ios-button hover:bg-ios-bluePressed active:bg-ios-bluePressed',
-  secondary:
-    'border border-ios-separator-strong bg-ios-surface-raised text-ios-ink hover:bg-ios-fill-strong',
+    'bg-ios-electric text-white shadow-ios-button hover:bg-ios-bluePressed active:bg-ios-bluePressed',
+  secondary: 'bg-ios-ink text-white hover:bg-black/80',
   outline:
     'border border-ios-separator-strong bg-transparent text-ios-ink hover:bg-ios-fill active:bg-ios-fill-strong',
   ghost: 'text-ios-electric hover:bg-ios-fill',
-  light:
-    'border border-ios-separator-strong bg-ios-surface-raised text-ios-ink shadow-ios hover:bg-ios-fill-strong',
+  light: 'bg-white text-ios-ink shadow-ios hover:bg-white/90',
 };
 
 const SIZE: Record<ButtonSize, string> = {

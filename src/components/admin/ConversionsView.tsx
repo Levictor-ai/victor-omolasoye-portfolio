@@ -60,8 +60,8 @@ export function ConversionsView({ data }: { data: ConversionsData }) {
         <TrendChart
           data={data.daily}
           series={[
-            { key: 'conversions', label: 'Conversions', color: '#3DD68C' },
-            { key: 'sessions', label: 'Sessions', color: '#FF4B1F' },
+            { key: 'conversions', label: 'Conversions', color: '#34C759' },
+            { key: 'sessions', label: 'Sessions', color: '#314CB6' },
           ]}
           height={200}
           ariaLabel="Daily conversions and sessions"

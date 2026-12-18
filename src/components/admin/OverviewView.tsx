@@ -43,7 +43,7 @@ export function OverviewView({
         action={
           <Link
             href={adminHref('pages', range)}
-            className="rounded-full border border-ios-separator bg-ios-surface/80 px-3.5 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label"
+            className="rounded-full border border-ios-separator bg-white/80 px-3.5 py-1.5 text-xs font-semibold text-ios-secondary transition-colors hover:border-ios-separator-strong hover:text-ios-label"
           >
             Explore pages & projects
           </Link>
@@ -51,7 +51,7 @@ export function OverviewView({
       />
 
       {detailNote ? (
-        <div className="rounded-ios-xl border border-ios-orange/25 bg-ios-surface/80 p-4 text-sm leading-relaxed text-ios-secondary shadow-ios-soft">
+        <div className="rounded-ios-xl border border-ios-orange/25 bg-white/80 p-4 text-sm leading-relaxed text-ios-secondary shadow-ios-soft">
           <span className="font-semibold text-ios-label">Collection started recently.</span>{' '}
           {detailNote}
         </div>
@@ -134,9 +134,9 @@ export function OverviewView({
           <TrendChart
             data={data.daily}
             series={[
-              { key: 'views', label: 'Views', color: '#FF4B1F' },
-              { key: 'visitors', label: 'Visitors', color: '#3DD68C' },
-              { key: 'sessions', label: 'Sessions', color: '#FFB020' },
+              { key: 'views', label: 'Views', color: '#314CB6' },
+              { key: 'visitors', label: 'Visitors', color: '#34C759' },
+              { key: 'sessions', label: 'Sessions', color: '#FF9500' },
             ]}
             height={210}
             ariaLabel="Daily views, visitors and sessions"

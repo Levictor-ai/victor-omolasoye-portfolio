@@ -47,14 +47,14 @@ export function ProjectsContent({ projects }: { projects: ProjectData[] }) {
                 <span className="text-ios-tertiary">Focused views:</span>
                 <Link
                   href="/brand"
-                  className="inline-flex items-center gap-1 rounded-full bg-ios-fill px-3 py-1 font-medium text-ios-secondary transition-colors hover:bg-ios-fill-strong hover:text-ios-ink"
+                  className="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-medium text-white/70 transition-colors hover:text-white"
                 >
                   Brand design
                   <ArrowUpRight className="size-3.5" />
                 </Link>
                 <Link
                   href="/product"
-                  className="inline-flex items-center gap-1 rounded-full bg-ios-fill px-3 py-1 font-medium text-ios-secondary transition-colors hover:bg-ios-fill-strong hover:text-ios-ink"
+                  className="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-medium text-white/70 transition-colors hover:text-white"
                 >
                   Product design
                   <ArrowUpRight className="size-3.5" />

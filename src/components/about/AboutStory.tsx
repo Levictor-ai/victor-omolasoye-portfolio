@@ -22,7 +22,7 @@ export function AboutStory({ profile }: { profile: ProfileData }) {
   const currentRole = profile.experience[0];
 
   return (
-    <section id="story" className="relative scroll-mt-32 overflow-hidden bg-ios-grouped">
+    <section id="story" className="relative scroll-mt-32 overflow-hidden bg-[#F7F7FA]">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 sm:px-8 lg:grid-cols-[190px_minmax(0,1fr)_260px] lg:gap-14 lg:px-12 lg:py-28">
         <Reveal className="lg:sticky lg:top-24 lg:self-start">
           <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-ios-tertiary">
@@ -67,7 +67,7 @@ export function AboutStory({ profile }: { profile: ProfileData }) {
         </div>
 
         <Reveal delay={0.15} className="lg:sticky lg:top-24 lg:self-start">
-          <div className="rounded-ios-xl border border-ios-ink/10 bg-ios-surface p-5 shadow-ios-soft">
+          <div className="rounded-ios-xl border border-ios-ink/10 bg-white p-5 shadow-ios-soft">
             <p className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-ios-tertiary">
               <Sparkles className="size-3.5 text-ios-electric" />
               Field notes

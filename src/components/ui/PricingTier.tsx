@@ -35,8 +35,8 @@ export function PricingTier({
       className={cn(
         'relative flex h-full flex-col gap-6 rounded-ios-xl border p-7 font-ios',
         featured
-          ? 'border-ios-blue/30 bg-ios-surface shadow-ios-lg'
-          : 'border-ios-separator bg-ios-surface/80 shadow-ios backdrop-blur-xl',
+          ? 'border-ios-blue/30 bg-white shadow-ios-lg'
+          : 'border-ios-separator bg-white/80 shadow-ios backdrop-blur-xl',
         className,
       )}
     >

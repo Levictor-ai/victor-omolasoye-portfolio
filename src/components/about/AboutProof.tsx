@@ -25,7 +25,7 @@ export function AboutProof({
   if (testimonials.length === 0) return null;
 
   return (
-    <section id="proof" className="scroll-mt-32 bg-ios-grouped">
+    <section id="proof" className="scroll-mt-32 bg-[#F7F7FA]">
       <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <Reveal>
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-end">
@@ -49,7 +49,7 @@ export function AboutProof({
             const identity = testimonialIdentity(item);
             return (
               <Reveal key={`${item.author}-${index}`} delay={0.04 * index}>
-                <figure className="flex h-full flex-col rounded-ios-2xl border border-ios-ink/10 bg-ios-surface p-6 sm:p-7">
+                <figure className="flex h-full flex-col rounded-ios-2xl border border-ios-ink/10 bg-white p-6 sm:p-7">
                   <Quote
                     className="size-6 text-ios-electric"
                     strokeWidth={1.8}
@@ -118,7 +118,7 @@ export function AboutProof({
                     href={`/projects/${project.slug}`}
                     className="group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
                   >
-                    <div className="relative aspect-[4/3] overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-surface">
+                    <div className="relative aspect-[4/3] overflow-hidden rounded-ios-xl border border-ios-separator bg-white">
                       <Image
                         src={project.coverImage}
                         alt={project.title}

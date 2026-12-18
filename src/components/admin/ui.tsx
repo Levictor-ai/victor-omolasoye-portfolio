@@ -18,7 +18,7 @@ export function Card({
 }) {
   return (
     <section
-      className={`rounded-ios-xl border border-ios-separator bg-ios-surface/85 p-5 shadow-ios-soft backdrop-blur-xl sm:p-6 ${className}`}
+      className={`rounded-ios-xl border border-ios-separator bg-white/85 p-5 shadow-ios-soft backdrop-blur-xl sm:p-6 ${className}`}
     >
       {title || subtitle || action ? (
         <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
@@ -87,7 +87,7 @@ export function InfoTip({ text }: { text: string }) {
       <Info size={13} className="text-ios-tertiary transition-colors group-hover:text-ios-secondary" />
       <span
         role="tooltip"
-        className="pointer-events-none absolute left-1/2 top-full z-30 mt-2 w-56 -translate-x-1/2 rounded-ios border border-ios-separator bg-ios-surface p-3 text-left text-[11px] font-normal leading-relaxed text-ios-secondary opacity-0 shadow-ios-lg transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
+        className="pointer-events-none absolute left-1/2 top-full z-30 mt-2 w-56 -translate-x-1/2 rounded-ios border border-ios-separator bg-white p-3 text-left text-[11px] font-normal leading-relaxed text-ios-secondary opacity-0 shadow-ios-lg transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
       >
         {text}
       </span>
@@ -111,7 +111,7 @@ export function StatCard({
   note?: string;
 }) {
   return (
-    <div className="rounded-ios-xl border border-ios-separator bg-ios-surface/85 p-5 shadow-ios-soft backdrop-blur-xl">
+    <div className="rounded-ios-xl border border-ios-separator bg-white/85 p-5 shadow-ios-soft backdrop-blur-xl">
       <div className="flex items-start justify-between gap-2">
         <div className="flex items-center gap-1.5">
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ios-tertiary">
@@ -184,7 +184,7 @@ export function EmptyState({
   children?: ReactNode;
 }) {
   return (
-    <div className="rounded-ios-xl border border-dashed border-ios-separator-strong bg-ios-surface/60 p-6 text-center sm:p-8">
+    <div className="rounded-ios-xl border border-dashed border-ios-separator-strong bg-white/60 p-6 text-center sm:p-8">
       <p className="text-sm font-semibold text-ios-label">{title}</p>
       <p className="mx-auto mt-1.5 max-w-lg text-sm leading-relaxed text-ios-secondary">
         {description}

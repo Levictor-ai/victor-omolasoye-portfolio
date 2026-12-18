@@ -45,7 +45,7 @@ export default function DocIntelShowcasePage() {
           { name: project.title, path: '/showcase/docintel' },
         ])}
       />
-      <main className="min-h-screen bg-ios-page font-ios text-ios-ink">
+      <main className="min-h-screen bg-white font-ios text-ios-ink">
         <article className="mx-auto max-w-7xl px-6 py-12 sm:px-8 lg:px-12">
           <Link
             href="/#lab"

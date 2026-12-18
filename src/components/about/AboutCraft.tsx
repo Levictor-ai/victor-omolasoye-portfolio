@@ -107,7 +107,7 @@ export function AboutCraft({ profile }: { profile: ProfileData }) {
   const marquee = [...toolNames, ...toolNames];
 
   return (
-    <section id="craft" className="scroll-mt-32 bg-ios-page">
+    <section id="craft" className="scroll-mt-32 bg-white">
       <span id="services" className="block scroll-mt-32" aria-hidden="true" />
       <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <Reveal>
@@ -158,8 +158,8 @@ export function AboutCraft({ profile }: { profile: ProfileData }) {
                   <span
                     className={`mt-1 grid size-10 shrink-0 place-items-center rounded-full border transition-all duration-300 ${
                       isOpen
-                        ? 'rotate-45 border-ios-electric bg-ios-electric text-ios-on-accent shadow-ios-button'
-                        : 'border-ios-separator bg-ios-surface text-ios-secondary group-hover:border-ios-electric/40 group-hover:text-ios-electric'
+                        ? 'rotate-45 border-ios-electric bg-ios-electric text-white shadow-ios-button'
+                        : 'border-ios-separator bg-white text-ios-secondary group-hover:border-ios-electric/40 group-hover:text-ios-electric'
                     }`}
                   >
                     <Plus className="size-4" strokeWidth={2.4} />

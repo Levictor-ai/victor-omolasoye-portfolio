@@ -9,58 +9,22 @@
     box-sizing: border-box;
   }
 
-  /* Light theme only: paper page, ink text, ember accent.
-     Channels are space-separated RGB for Tailwind alpha support. */
   :root {
-    color-scheme: light;
-    --ios-page: 250 250 250;
-    --ios-surface: 255 255 255;
-    --ios-surface-raised: 240 234 241;
-    --ios-grouped: 242 237 243;
-    --ios-ink: 18 13 20;
-    --ios-label: 18 13 20;
-    --ios-paper: 250 250 250;
-    --ios-secondary: 82 73 85;
-    --ios-tertiary: 116 106 119;
-    --ios-quaternary: 158 149 161;
-    --ios-separator: 18 13 20;
-    --ios-fill: 18 13 20;
-    --ios-navy: 36 24 32;
-    --ios-pale: 255 232 224;
-    --ios-electric: 255 75 31;
-    --ios-blue: 255 75 31;
-    --ios-blue-pressed: 255 107 71;
-    --ios-on-accent: 18 13 20;
-    --ios-green: 18 138 84;
-    --ios-red: 217 45 32;
-    --ios-orange: 180 83 9;
-    --ios-yellow: 161 98 7;
-    --ios-purple: 126 34 206;
-    --ios-pink: 190 24 93;
-    --ios-teal: 14 116 144;
-
-    --color-bg-primary: rgb(var(--ios-page));
-    --color-bg-surface: rgb(var(--ios-surface));
-    --color-bg-elevated: rgb(var(--ios-surface-raised));
-    --color-text-primary: rgb(var(--ios-ink));
-    --color-text-secondary: rgb(var(--ios-secondary));
-    --color-text-tertiary: rgb(var(--ios-tertiary));
-    --color-accent: rgb(var(--ios-electric));
-    --color-accent-hover: rgb(var(--ios-blue-pressed));
-    --color-on-accent: rgb(var(--ios-on-accent));
-    --color-success: rgb(var(--ios-green));
-    --color-border: rgb(var(--ios-separator) / 0.12);
-    --color-border-hover: rgb(var(--ios-separator) / 0.24);
-    --elevation-1: 0 1px 2px rgba(18, 13, 20, 0.05), 0 12px 32px -20px rgba(18, 13, 20, 0.18);
-    --elevation-2: 0 2px 4px rgba(18, 13, 20, 0.06), 0 24px 56px -28px rgba(18, 13, 20, 0.22);
-    --elevation-3: 0 4px 8px rgba(18, 13, 20, 0.08), 0 32px 72px -32px rgba(18, 13, 20, 0.28);
-    --shadow-ios: 0 1px 2px rgba(18, 13, 20, 0.06), 0 12px 32px -20px rgba(18, 13, 20, 0.18);
-    --shadow-ios-lg: 0 2px 4px rgba(18, 13, 20, 0.06), 0 24px 56px -28px rgba(18, 13, 20, 0.22);
-    --shadow-ios-button: 0 1px 2px rgba(18, 13, 20, 0.08), 0 6px 16px -6px rgba(255, 75, 31, 0.35);
-    --shadow-ios-soft: 0 1px 2px rgba(18, 13, 20, 0.04), 0 16px 38px -26px rgba(18, 13, 20, 0.14);
-    --shadow-ios-soft-lg: 0 2px 4px rgba(18, 13, 20, 0.04), 0 28px 64px -36px rgba(18, 13, 20, 0.16);
-    --shadow-ios-button-soft: 0 1px 2px rgba(18, 13, 20, 0.06), 0 8px 20px -10px rgba(255, 75, 31, 0.28);
-    --focus-ring: 0 0 0 4px rgba(255, 75, 31, 0.3);
+    --color-bg-primary: #FFFFFF;
+    --color-bg-surface: #FFFFFF;
+    --color-bg-elevated: #FFFFFF;
+    --color-text-primary: #101828;
+    --color-text-secondary: #3C3C43;
+    --color-text-tertiary: #8E8E93;
+    --color-accent: #2F5BFF;
+    --color-accent-hover: #1A47E6;
+    --color-success: #34C759;
+    --color-border: rgba(11, 27, 63, 0.12);
+    --color-border-hover: rgba(11, 27, 63, 0.24);
+    --elevation-1: 0 1px 2px rgba(0,0,0,0.04), 0 12px 32px -20px rgba(0,0,0,0.25);
+    --elevation-2: 0 2px 4px rgba(0,0,0,0.04), 0 24px 56px -28px rgba(0,0,0,0.32);
+    --elevation-3: 0 4px 8px rgba(0,0,0,0.04), 0 32px 72px -32px rgba(0,0,0,0.4);
+    --focus-ring: 0 0 0 4px rgba(47, 91, 255, 0.25);
   }
 
   html {
@@ -110,14 +74,14 @@
   }
 
   ::selection {
-    background-color: rgba(255, 75, 31, 0.3);
-    color: rgb(var(--ios-ink));
+    background-color: rgba(47, 91, 255, 0.22);
+    color: #101828;
   }
 }
 
 @layer components {
   .card {
-    background-color: rgb(var(--ios-surface) / 0.95);
+    background-color: rgba(255, 255, 255, 0.95);
     border: 1px solid var(--color-border);
     border-radius: 22px;
     box-shadow: var(--elevation-1);
@@ -130,7 +94,7 @@
 
   @media (min-width: 768px) {
     .card {
-      background-color: rgb(var(--ios-surface) / 0.85);
+      background-color: rgba(255, 255, 255, 0.85);
       -webkit-backdrop-filter: saturate(180%) blur(16px);
       backdrop-filter: saturate(180%) blur(16px);
     }
@@ -139,7 +103,7 @@
   .card:hover {
     transform: translateY(-2px);
     border-color: var(--color-border-hover);
-    background-color: rgb(var(--ios-surface-raised));
+    background-color: #ffffff;
     box-shadow: var(--elevation-2);
   }
 
@@ -152,7 +116,7 @@
     font-weight: 500;
     line-height: 1.4;
     letter-spacing: 0.042em;
-    background-color: rgb(var(--ios-fill) / 0.07);
+    background-color: rgba(120, 120, 128, 0.12);
     color: var(--color-text-secondary);
     border: 1px solid transparent;
   }
@@ -165,20 +129,20 @@
 
   /* Reusable iOS surface: translucent material with a hairline border. */
   .ios-glass {
-    background-color: rgb(var(--ios-surface) / 0.95);
-    border: 1px solid rgb(var(--ios-separator) / 0.12);
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid rgba(60, 60, 67, 0.12);
   }
 
   @media (min-width: 768px) {
     .ios-glass {
-      background-color: rgb(var(--ios-surface) / 0.85);
+      background-color: rgba(255, 255, 255, 0.85);
       -webkit-backdrop-filter: saturate(180%) blur(16px);
       backdrop-filter: saturate(180%) blur(16px);
     }
   }
 
   .ios-grouped {
-    background-color: rgb(var(--ios-grouped));
+    background-color: #f2f2f7;
   }
 
   .ios-press {
@@ -222,15 +186,15 @@
     mask-image: linear-gradient(to bottom, transparent, #000 7%, #000 93%, transparent);
   }
 
-  /* Deep ink hero surface with a warm ember glow at the top. */
+  /* White hero surface with a soft electric-blue glow at the top. */
   .bg-hero {
     position: relative;
     isolation: isolate;
-    background-color: rgb(var(--ios-page));
+    background-color: #ffffff;
     background-image:
-      radial-gradient(75% 60% at 18% 0%, rgba(255, 75, 31, 0.16), transparent 65%),
-      radial-gradient(65% 55% at 85% 5%, rgba(255, 107, 71, 0.09), transparent 70%),
-      linear-gradient(180deg, rgb(var(--ios-page)) 0%, rgb(var(--ios-page)) 62%, rgb(var(--ios-grouped)) 100%);
+      radial-gradient(80% 60% at 18% 0%, rgba(47, 91, 255, 0.16), transparent 65%),
+      radial-gradient(70% 55% at 85% 5%, rgba(175, 82, 222, 0.12), transparent 70%),
+      linear-gradient(180deg, #ffffff 0%, #ffffff 62%, #f2f2f7 100%);
   }
 
   /* Vertical layout grid lines that fade toward the edges. */
@@ -249,7 +213,7 @@
     pointer-events: none;
     background-image: repeating-linear-gradient(
       to right,
-      rgb(var(--ios-separator) / 0.05) 0 1px,
+      rgba(17, 19, 26, 0.06) 0 1px,
       transparent 1px 240px
     );
     -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 170px, #000 calc(100% - 170px), transparent 100%);
@@ -266,20 +230,20 @@
     position: absolute;
     inset: 0;
     pointer-events: none;
-    opacity: 0.32;
-    mix-blend-mode: overlay;
+    opacity: 0.5;
+    mix-blend-mode: multiply;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR intercept='-.4' slope='1.8' type='linear'/%3E%3CfeFuncG intercept='-.4' slope='1.8' type='linear'/%3E%3CfeFuncB intercept='-.4' slope='1.8' type='linear'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 
   /* Large outlined numerals used for chapter/section markers. */
   .text-outline {
     color: transparent;
-    -webkit-text-stroke: 1.5px rgb(var(--ios-separator) / 0.28);
+    -webkit-text-stroke: 1.5px rgba(17, 19, 26, 0.28);
   }
 
   @supports not (-webkit-text-stroke: 1px black) {
     .text-outline {
-      color: rgb(var(--ios-separator) / 0.22);
+      color: rgba(17, 19, 26, 0.22);
     }
   }
 
@@ -287,7 +251,7 @@
   .ns-highlight {
     background-color: var(--color-accent);
     border-radius: 0.14em;
-    color: var(--color-on-accent);
+    color: #ffffff;
     padding: 0.06em 0.18em;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
