@@ -144,7 +144,7 @@ export function BlogContent({
                 <span
                   className={cn(
                     'font-mono text-[10px] tabular-nums',
-                    isActive ? 'text-white/60' : 'text-ios-tertiary',
+                    isActive ? 'text-ios-on-accent/70' : 'text-ios-tertiary',
                   )}
                 >
                   {count}

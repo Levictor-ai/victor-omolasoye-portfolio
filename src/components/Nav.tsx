@@ -57,8 +57,8 @@ export function Nav({ avatar }: { avatar: string }) {
 
   return (
     <nav className="sticky top-0 z-50 border-b border-ios-separator bg-ios-page/85 font-ios backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl items-center justify-center px-6 py-2.5 sm:px-8">
-        <div className="relative flex w-auto items-center justify-between gap-3 rounded-full border border-ios-separator bg-ios-surface/85 px-3 py-2 shadow-ios backdrop-blur-xl sm:px-4 sm:py-2">
+      <div className="mx-auto flex max-w-7xl items-center justify-center px-3 py-2.5 sm:px-8">
+        <div className="relative flex w-auto max-w-full items-center justify-between gap-1.5 rounded-full border border-ios-separator bg-ios-surface/85 px-2 py-1.5 shadow-ios backdrop-blur-xl sm:gap-3 sm:px-4 sm:py-2">
           <Link
             href="/#home"
             aria-label="Home"
@@ -70,14 +70,14 @@ export function Nav({ avatar }: { avatar: string }) {
               alt="Victor Omolasoye"
               width={36}
               height={36}
-              className="size-8 rounded-full object-cover ring-1 ring-white/30"
+              className="size-8 rounded-full object-cover ring-1 ring-ios-separator-strong"
               style={{ objectPosition: 'top' }}
               priority
             />
           </Link>
           <div className="flex items-center gap-0.5">
             {links.map((link) => {
-              const base = `shrink-0 rounded-full px-3 py-1.5 text-sm font-medium transition-all duration-200 active:scale-95 ${
+              const base = `shrink-0 rounded-full px-2 py-1.5 text-[13px] font-medium transition-all duration-200 active:scale-95 sm:px-3 sm:text-sm ${
                 link.hiddenMobile ? 'hidden md:block' : ''
               }`;
               return link.label === 'Contact' ? (

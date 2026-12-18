@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
       'Portfolio of Victor Omolasoye — Product designer, engineer, and brand designer crafting user-centred digital experiences.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#120D14',
-    theme_color: '#120D14',
+    background_color: '#FAFAFA',
+    theme_color: '#FAFAFA',
     icons: [
       {
         src: '/favicon-192.png',

@@ -9,22 +9,57 @@
     box-sizing: border-box;
   }
 
+  /* Light theme only: paper page, ink text, ember accent.
+     Channels are space-separated RGB for Tailwind alpha support. */
   :root {
-    --color-bg-primary: #120D14;
-    --color-bg-surface: #1B141D;
-    --color-bg-elevated: #261C29;
-    --color-text-primary: #FAFAFA;
-    --color-text-secondary: #B9B1BC;
-    --color-text-tertiary: #8E8592;
-    --color-accent: #FF4B1F;
-    --color-accent-hover: #FF6B47;
-    --color-on-accent: #120D14;
-    --color-success: #3DD68C;
-    --color-border: rgba(250, 250, 250, 0.12);
-    --color-border-hover: rgba(250, 250, 250, 0.24);
-    --elevation-1: 0 1px 2px rgba(0,0,0,0.25), 0 12px 32px -20px rgba(0,0,0,0.65);
-    --elevation-2: 0 2px 4px rgba(0,0,0,0.25), 0 24px 56px -28px rgba(0,0,0,0.72);
-    --elevation-3: 0 4px 8px rgba(0,0,0,0.25), 0 32px 72px -32px rgba(0,0,0,0.8);
+    color-scheme: light;
+    --ios-page: 250 250 250;
+    --ios-surface: 255 255 255;
+    --ios-surface-raised: 240 234 241;
+    --ios-grouped: 242 237 243;
+    --ios-ink: 18 13 20;
+    --ios-label: 18 13 20;
+    --ios-paper: 250 250 250;
+    --ios-secondary: 82 73 85;
+    --ios-tertiary: 116 106 119;
+    --ios-quaternary: 158 149 161;
+    --ios-separator: 18 13 20;
+    --ios-fill: 18 13 20;
+    --ios-navy: 36 24 32;
+    --ios-pale: 255 232 224;
+    --ios-electric: 255 75 31;
+    --ios-blue: 255 75 31;
+    --ios-blue-pressed: 255 107 71;
+    --ios-on-accent: 18 13 20;
+    --ios-green: 18 138 84;
+    --ios-red: 217 45 32;
+    --ios-orange: 180 83 9;
+    --ios-yellow: 161 98 7;
+    --ios-purple: 126 34 206;
+    --ios-pink: 190 24 93;
+    --ios-teal: 14 116 144;
+
+    --color-bg-primary: rgb(var(--ios-page));
+    --color-bg-surface: rgb(var(--ios-surface));
+    --color-bg-elevated: rgb(var(--ios-surface-raised));
+    --color-text-primary: rgb(var(--ios-ink));
+    --color-text-secondary: rgb(var(--ios-secondary));
+    --color-text-tertiary: rgb(var(--ios-tertiary));
+    --color-accent: rgb(var(--ios-electric));
+    --color-accent-hover: rgb(var(--ios-blue-pressed));
+    --color-on-accent: rgb(var(--ios-on-accent));
+    --color-success: rgb(var(--ios-green));
+    --color-border: rgb(var(--ios-separator) / 0.12);
+    --color-border-hover: rgb(var(--ios-separator) / 0.24);
+    --elevation-1: 0 1px 2px rgba(18, 13, 20, 0.05), 0 12px 32px -20px rgba(18, 13, 20, 0.18);
+    --elevation-2: 0 2px 4px rgba(18, 13, 20, 0.06), 0 24px 56px -28px rgba(18, 13, 20, 0.22);
+    --elevation-3: 0 4px 8px rgba(18, 13, 20, 0.08), 0 32px 72px -32px rgba(18, 13, 20, 0.28);
+    --shadow-ios: 0 1px 2px rgba(18, 13, 20, 0.06), 0 12px 32px -20px rgba(18, 13, 20, 0.18);
+    --shadow-ios-lg: 0 2px 4px rgba(18, 13, 20, 0.06), 0 24px 56px -28px rgba(18, 13, 20, 0.22);
+    --shadow-ios-button: 0 1px 2px rgba(18, 13, 20, 0.08), 0 6px 16px -6px rgba(255, 75, 31, 0.35);
+    --shadow-ios-soft: 0 1px 2px rgba(18, 13, 20, 0.04), 0 16px 38px -26px rgba(18, 13, 20, 0.14);
+    --shadow-ios-soft-lg: 0 2px 4px rgba(18, 13, 20, 0.04), 0 28px 64px -36px rgba(18, 13, 20, 0.16);
+    --shadow-ios-button-soft: 0 1px 2px rgba(18, 13, 20, 0.06), 0 8px 20px -10px rgba(255, 75, 31, 0.28);
     --focus-ring: 0 0 0 4px rgba(255, 75, 31, 0.3);
   }
 
@@ -39,10 +74,8 @@
     width: 100%;
     max-width: 100%;
     background-color: var(--color-bg-primary);
-    font-family: var(--font-roboto), Roboto, -apple-system, BlinkMacSystemFont,
-      'Segoe UI', system-ui, sans-serif;
-    /* Material body tracking: small positive tracking keeps Roboto legible. */
-    letter-spacing: 0.019em;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    letter-spacing: 0.005em;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -77,14 +110,14 @@
   }
 
   ::selection {
-    background-color: rgba(255, 75, 31, 0.35);
-    color: #FAFAFA;
+    background-color: rgba(255, 75, 31, 0.3);
+    color: rgb(var(--ios-ink));
   }
 }
 
 @layer components {
   .card {
-    background-color: rgba(27, 20, 29, 0.95);
+    background-color: rgb(var(--ios-surface) / 0.95);
     border: 1px solid var(--color-border);
     border-radius: 22px;
     box-shadow: var(--elevation-1);
@@ -97,7 +130,7 @@
 
   @media (min-width: 768px) {
     .card {
-      background-color: rgba(27, 20, 29, 0.85);
+      background-color: rgb(var(--ios-surface) / 0.85);
       -webkit-backdrop-filter: saturate(180%) blur(16px);
       backdrop-filter: saturate(180%) blur(16px);
     }
@@ -106,7 +139,7 @@
   .card:hover {
     transform: translateY(-2px);
     border-color: var(--color-border-hover);
-    background-color: #261C29;
+    background-color: rgb(var(--ios-surface-raised));
     box-shadow: var(--elevation-2);
   }
 
@@ -119,7 +152,7 @@
     font-weight: 500;
     line-height: 1.4;
     letter-spacing: 0.042em;
-    background-color: rgba(250, 250, 250, 0.07);
+    background-color: rgb(var(--ios-fill) / 0.07);
     color: var(--color-text-secondary);
     border: 1px solid transparent;
   }
@@ -132,20 +165,20 @@
 
   /* Reusable iOS surface: translucent material with a hairline border. */
   .ios-glass {
-    background-color: rgba(27, 20, 29, 0.95);
-    border: 1px solid rgba(250, 250, 250, 0.12);
+    background-color: rgb(var(--ios-surface) / 0.95);
+    border: 1px solid rgb(var(--ios-separator) / 0.12);
   }
 
   @media (min-width: 768px) {
     .ios-glass {
-      background-color: rgba(27, 20, 29, 0.85);
+      background-color: rgb(var(--ios-surface) / 0.85);
       -webkit-backdrop-filter: saturate(180%) blur(16px);
       backdrop-filter: saturate(180%) blur(16px);
     }
   }
 
   .ios-grouped {
-    background-color: #171019;
+    background-color: rgb(var(--ios-grouped));
   }
 
   .ios-press {
@@ -193,11 +226,11 @@
   .bg-hero {
     position: relative;
     isolation: isolate;
-    background-color: #120D14;
+    background-color: rgb(var(--ios-page));
     background-image:
       radial-gradient(75% 60% at 18% 0%, rgba(255, 75, 31, 0.16), transparent 65%),
       radial-gradient(65% 55% at 85% 5%, rgba(255, 107, 71, 0.09), transparent 70%),
-      linear-gradient(180deg, #120D14 0%, #120D14 62%, #171019 100%);
+      linear-gradient(180deg, rgb(var(--ios-page)) 0%, rgb(var(--ios-page)) 62%, rgb(var(--ios-grouped)) 100%);
   }
 
   /* Vertical layout grid lines that fade toward the edges. */
@@ -216,7 +249,7 @@
     pointer-events: none;
     background-image: repeating-linear-gradient(
       to right,
-      rgba(250, 250, 250, 0.05) 0 1px,
+      rgb(var(--ios-separator) / 0.05) 0 1px,
       transparent 1px 240px
     );
     -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 170px, #000 calc(100% - 170px), transparent 100%);
@@ -241,12 +274,12 @@
   /* Large outlined numerals used for chapter/section markers. */
   .text-outline {
     color: transparent;
-    -webkit-text-stroke: 1.5px rgba(250, 250, 250, 0.28);
+    -webkit-text-stroke: 1.5px rgb(var(--ios-separator) / 0.28);
   }
 
   @supports not (-webkit-text-stroke: 1px black) {
     .text-outline {
-      color: rgba(250, 250, 250, 0.22);
+      color: rgb(var(--ios-separator) / 0.22);
     }
   }
 

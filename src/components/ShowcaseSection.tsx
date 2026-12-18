@@ -40,7 +40,7 @@ export function ShowcaseSection({ project }: { project: ProjectData }) {
           hidden: { opacity: 0, y: 24 },
           show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
         }}
-        className="relative overflow-hidden rounded-[2rem] border border-ios-separator bg-ios-surface text-white shadow-ios-lg"
+        className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-ios-navy text-white shadow-ios-lg"
       >
         <div className="grid gap-8 p-6 sm:p-10 lg:grid-cols-[1.02fr_1fr] lg:items-center lg:gap-12 lg:p-12">
           <div className="min-w-0">

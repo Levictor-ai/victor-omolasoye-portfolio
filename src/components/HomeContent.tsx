@@ -44,9 +44,8 @@ function HeroHeadline() {
     <h1
       className="mb-5 block w-full"
       style={{
-        fontFamily:
-          'var(--font-roboto), Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif',
-        color: '#FAFAFA',
+        fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif',
+        color: 'rgb(var(--ios-ink))',
         fontWeight: 600,
         fontSize: 'clamp(2.75rem,6.5vw,5.25rem)',
         lineHeight: 1.02,
@@ -104,7 +103,7 @@ function HeroSection({ profile, projects }: { profile: ProfileData; projects: Pr
           <div className="hero-rise" style={{ animationDelay: '0.02s' }}><AvailableBanner /></div>
           <div className="hero-rise" style={{ animationDelay: '0.07s' }}>
             <div className="mb-3 flex items-center gap-3">
-              <div className="relative size-12 shrink-0 overflow-hidden rounded-full border-2 border-white/20 shadow-ios">
+              <div className="relative size-12 shrink-0 overflow-hidden rounded-full border-2 border-ios-separator-strong shadow-ios">
                 <Image
                   src={profile.avatar}
                   alt={profile.name}

@@ -49,7 +49,7 @@ const navItems = [
 ];
 
 const BRAND = '#FF4B1F';
-const BRAND_TINT = '#2A1712';
+const BRAND_TINT = 'rgb(var(--ios-electric) / 0.1)';
 
 export function StudyCaseStudy({ project }: { project: ProjectData }) {
   const study = project.study;
