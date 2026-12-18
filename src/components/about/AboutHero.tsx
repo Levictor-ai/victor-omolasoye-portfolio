@@ -34,7 +34,7 @@ function useLagosTime() {
 
 function AvailabilityStamp() {
   return (
-    <div className="absolute -right-3 -top-5 grid size-24 place-items-center rounded-full border border-ios-separator bg-white/90 shadow-ios backdrop-blur-sm sm:-right-6 sm:-top-7 sm:size-28">
+    <div className="absolute -right-3 -top-5 grid size-24 place-items-center rounded-full border border-ios-separator bg-ios-surface/90 shadow-ios backdrop-blur-sm sm:-right-6 sm:-top-7 sm:size-28">
       <svg
         viewBox="0 0 120 120"
         className="absolute inset-0 size-full animate-[spin-clock_32s_linear_infinite] motion-reduce:animate-none"
@@ -47,7 +47,7 @@ function AvailabilityStamp() {
           />
         </defs>
         <text
-          fill="#2F5BFF"
+          fill="#FF4B1F"
           fontSize="8"
           fontWeight="600"
           letterSpacing="2.4"
@@ -58,7 +58,7 @@ function AvailabilityStamp() {
           </textPath>
         </text>
       </svg>
-      <span className="grid size-10 place-items-center rounded-full bg-ios-electric text-white shadow-ios-button">
+      <span className="grid size-10 place-items-center rounded-full bg-ios-electric text-ios-on-accent shadow-ios-button">
         <ArrowUpRight className="size-4" strokeWidth={2.4} />
       </span>
     </div>
@@ -78,7 +78,7 @@ function Scribble() {
       <motion.path
         d="M4 14C42 4 82 17 122 9c30-6 68-4 114 3"
         fill="none"
-        stroke="#2F5BFF"
+        stroke="#FF4B1F"
         strokeWidth="6"
         strokeLinecap="round"
         initial={reduce ? false : { pathLength: 0, opacity: 0 }}
@@ -207,7 +207,7 @@ export function AboutHero({ profile }: { profile: ProfileData }) {
             aria-hidden="true"
           />
 
-          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2rem] border border-white/80 bg-ios-grouped shadow-ios-lg ring-1 ring-ios-electric/15">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[2rem] border border-white/15 bg-ios-grouped shadow-ios-lg ring-1 ring-ios-electric/15">
             <Image
               src={profile.avatar}
               alt={profile.name}
@@ -231,13 +231,13 @@ export function AboutHero({ profile }: { profile: ProfileData }) {
 
           <AvailabilityStamp />
 
-          <span className="absolute -left-5 top-[18%] hidden -rotate-6 rounded-full border border-ios-separator bg-white px-3 py-1.5 text-[11px] font-semibold text-ios-label shadow-ios sm:block">
+          <span className="absolute -left-5 top-[18%] hidden -rotate-6 rounded-full border border-ios-separator bg-ios-surface px-3 py-1.5 text-[11px] font-semibold text-ios-label shadow-ios sm:block">
             Brand systems
           </span>
-          <span className="absolute -right-6 top-[42%] hidden rotate-[5deg] rounded-full border border-ios-separator bg-white px-3 py-1.5 text-[11px] font-semibold text-ios-label shadow-ios sm:block">
+          <span className="absolute -right-6 top-[42%] hidden rotate-[5deg] rounded-full border border-ios-separator bg-ios-surface px-3 py-1.5 text-[11px] font-semibold text-ios-label shadow-ios sm:block">
             Product design
           </span>
-          <span className="absolute -left-6 bottom-[24%] hidden rotate-[3deg] rounded-full border border-ios-separator bg-white px-3 py-1.5 text-[11px] font-semibold text-ios-label shadow-ios sm:block">
+          <span className="absolute -left-6 bottom-[24%] hidden rotate-[3deg] rounded-full border border-ios-separator bg-ios-surface px-3 py-1.5 text-[11px] font-semibold text-ios-label shadow-ios sm:block">
             Web experiences
           </span>
         </motion.div>

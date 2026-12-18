@@ -33,7 +33,7 @@ function TrackSwitch({ active }: { active: TrackSlug }) {
             className={cn(
               'rounded-[9px] px-3 py-1.5 text-xs font-semibold transition-colors duration-200 sm:text-sm',
               isActive
-                ? 'bg-white text-ios-label shadow-[0_1px_2px_rgba(0,0,0,0.06),0_4px_12px_-6px_rgba(0,0,0,0.18)]'
+                ? 'bg-ios-surface text-ios-label shadow-[0_1px_2px_rgba(0,0,0,0.06),0_4px_12px_-6px_rgba(0,0,0,0.18)]'
                 : 'text-ios-secondary hover:text-ios-label',
             )}
           >
@@ -99,7 +99,7 @@ export function TrackProjectsContent({
             {track.focus.map((item) => (
               <span
                 key={item}
-                className="rounded-full border border-ios-separator bg-white/70 px-3 py-1 text-xs font-medium text-ios-secondary"
+                className="rounded-full border border-ios-separator bg-ios-surface/70 px-3 py-1 text-xs font-medium text-ios-secondary"
               >
                 {item}
               </span>

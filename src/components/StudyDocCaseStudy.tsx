@@ -11,18 +11,19 @@ type Accent = {
 };
 
 function readableAccent(hex: string): Accent {
-  const fallback = '#2F5BFF';
+  const fallback = '#FF4B1F';
   const value = /^#[0-9a-f]{6}$/i.test(hex) ? hex : fallback;
   const r = parseInt(value.slice(1, 3), 16);
   const g = parseInt(value.slice(3, 5), 16);
   const b = parseInt(value.slice(5, 7), 16);
   const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
   const light = luminance > 0.55;
+  const isEmber = value.toLowerCase() === '#ff4b1f';
 
   return {
     bg: value,
-    text: light ? '#101828' : '#FFFFFF',
-    ink: light ? '#101828' : value,
+    text: light || isEmber ? '#120D14' : '#FAFAFA',
+    ink: light ? '#120D14' : value,
   };
 }
 
@@ -117,7 +118,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             {(block.items ?? []).map((item, i) => (
               <li
                 key={item}
-                className="flex gap-3 rounded-ios-xl border border-ios-separator bg-white p-4 text-sm leading-relaxed text-ios-secondary"
+                className="flex gap-3 rounded-ios-xl border border-ios-separator bg-ios-surface p-4 text-sm leading-relaxed text-ios-secondary"
               >
                 <span
                   className="flex size-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold"
@@ -144,7 +145,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             {(block.cards ?? []).map((card) => (
               <div
                 key={card.title}
-                className="rounded-ios-xl border border-ios-separator bg-white p-5"
+                className="rounded-ios-xl border border-ios-separator bg-ios-surface p-5"
               >
                 <h4 className="text-base font-semibold tracking-tight text-ios-label">
                   {card.title}
@@ -164,7 +165,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             {(block.personas ?? []).map((persona) => (
               <article
                 key={persona.name}
-                className="flex flex-col rounded-ios-2xl border border-ios-separator bg-white p-6"
+                className="flex flex-col rounded-ios-2xl border border-ios-separator bg-ios-surface p-6"
               >
                 <div className="flex items-center gap-3">
                   <span
@@ -205,7 +206,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             {(block.quotes ?? []).map((quote) => (
               <blockquote
                 key={quote.quote}
-                className="rounded-ios-2xl border border-ios-separator bg-white p-6"
+                className="rounded-ios-2xl border border-ios-separator bg-ios-surface p-6"
               >
                 <Quote
                   aria-hidden="true"
@@ -248,7 +249,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
                       ))}
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-ios-separator bg-white">
+                  <tbody className="divide-y divide-ios-separator bg-ios-surface">
                     {block.table.rows.map((row) => (
                       <tr key={row[0]} className="align-top">
                         {row.map((cell, i) => (
@@ -271,7 +272,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
                 {block.table.rows.map((row) => (
                   <div
                     key={row[0]}
-                    className="rounded-ios-xl border border-ios-separator bg-white p-5"
+                    className="rounded-ios-xl border border-ios-separator bg-ios-surface p-5"
                   >
                     <p className="text-sm font-semibold text-ios-label">{row[0]}</p>
                     <dl className="mt-3 space-y-2.5">
@@ -319,7 +320,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             className={`grid gap-px overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-separator sm:grid-cols-2 ${columns}`}
           >
             {stats.map((stat) => (
-              <div key={stat.label} className="bg-white p-5">
+              <div key={stat.label} className="bg-ios-surface p-5">
                 <p className="text-2xl font-bold tracking-tight text-ios-label">
                   {stat.value}
                 </p>
@@ -348,7 +349,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             {(block.images ?? []).map((image) => (
               <figure
                 key={image.src}
-                className="overflow-hidden rounded-ios-xl border border-ios-separator bg-white"
+                className="overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-surface"
               >
                 <Image
                   src={image.src}
@@ -376,7 +377,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-4">
             {(block.screens ?? []).map((screen) => (
               <figure key={screen.src}>
-                <div className="overflow-hidden rounded-[22px] border border-ios-separator bg-white shadow-ios">
+                <div className="overflow-hidden rounded-[22px] border border-ios-separator bg-ios-surface shadow-ios">
                   <Image
                     src={screen.src}
                     alt={screen.alt}
@@ -402,7 +403,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
         <figure>
           {block.figure && (
             <>
-              <div className="overflow-hidden rounded-ios-xl border border-ios-separator bg-white">
+              <div className="overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-surface">
                 <Image
                   src={block.figure.src}
                   alt={block.figure.alt}
@@ -429,7 +430,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             block.callout?.tone === 'brand'
               ? ''
               : block.callout?.tone === 'warm'
-                ? 'border border-[#F5D9A8] bg-[#FFF8EC] text-[#7A5200]'
+                ? 'border border-ios-orange/30 bg-ios-orange/10 text-ios-orange'
                 : 'bg-ios-grouped text-ios-label'
           }`}
           style={
@@ -495,7 +496,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
             {(block.swatches ?? []).map((color) => (
               <div
                 key={color.name}
-                className="overflow-hidden rounded-ios-xl border border-ios-separator bg-white"
+                className="overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-surface"
               >
                 <div
                   aria-hidden="true"
@@ -523,7 +524,7 @@ function DocBlock({ block, accent }: { block: StudyDocBlock; accent: Accent }) {
       return (
         <div>
           <BlockHeading block={block} />
-          <div className="overflow-hidden rounded-ios-xl border border-ios-separator bg-white">
+          <div className="overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-surface">
             {(block.scale ?? []).map((row) => (
               <div
                 key={row.label}
@@ -564,7 +565,7 @@ export function StudyDocCaseStudy({
   const doc = providedDoc ?? project.studyDoc;
   if (!doc) return null;
 
-  const accent = readableAccent(project.color ?? '#2F5BFF');
+  const accent = readableAccent(project.color ?? '#FF4B1F');
 
   const meta = [{ label: 'Role', value: project.role }, ...doc.meta].filter(
     (row) => row.value,
@@ -582,7 +583,7 @@ export function StudyDocCaseStudy({
   return (
     <>
       <header className="mb-14">
-        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-ios-2xl border border-ios-separator bg-[#E5E4EA]">
+        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-ios-2xl border border-ios-separator bg-ios-surface">
           <Image
             src={project.coverImage}
             alt={`${project.title} — ${project.subtitle}`}

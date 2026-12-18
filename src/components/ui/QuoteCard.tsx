@@ -6,7 +6,7 @@ import { cn } from '@/lib/cn';
 export type QuoteVariant = 'default' | 'accent' | 'dark';
 
 const QUOTE_VARIANT: Record<QuoteVariant, string> = {
-  default: 'bg-white/95 sm:bg-white/80 border border-ios-separator shadow-ios sm:backdrop-blur-xl',
+  default: 'bg-ios-surface/95 sm:bg-ios-surface/80 border border-ios-separator shadow-ios sm:backdrop-blur-xl',
   accent: 'bg-ios-electric/10 border border-ios-electric/15',
   dark: 'bg-ios-navy border border-white/10 text-white/80',
 };
@@ -80,7 +80,7 @@ export function QuoteCard({
       )}
 
       <figcaption className="flex items-center gap-3">
-        <span className="relative grid size-11 flex-none place-items-center overflow-hidden rounded-full bg-ios-electric text-sm font-semibold text-white">
+        <span className="relative grid size-11 flex-none place-items-center overflow-hidden rounded-full bg-ios-electric text-sm font-semibold text-ios-on-accent">
           {avatar ? (
             <Image src={avatar.src} alt={avatar.alt ?? name} fill className="object-cover" sizes="44px" />
           ) : (

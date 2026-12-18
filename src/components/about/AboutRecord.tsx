@@ -36,7 +36,7 @@ export function AboutRecord({ profile }: { profile: ProfileData }) {
   );
 
   return (
-    <section id="record" className="scroll-mt-32 bg-white">
+    <section id="record" className="scroll-mt-32 bg-ios-page">
       <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <Reveal>
           <div>

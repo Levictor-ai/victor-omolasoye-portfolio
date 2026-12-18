@@ -5,9 +5,9 @@ export type BadgeVariant = 'accent' | 'subtle' | 'outline' | 'muted' | 'dark';
 export type BadgeSize = 'sm' | 'md';
 
 const BADGE_VARIANT: Record<BadgeVariant, string> = {
-  accent: 'bg-ios-electric text-white border-transparent',
+  accent: 'bg-ios-electric text-ios-on-accent border-transparent',
   subtle: 'bg-ios-electric/10 text-ios-electric border-transparent',
-  outline: 'bg-white/70 text-ios-ink border-ios-separator',
+  outline: 'bg-ios-surface/70 text-ios-ink border-ios-separator',
   muted: 'bg-ios-fill text-ios-secondary border-transparent',
   dark: 'bg-ios-navy text-white border-transparent',
 };

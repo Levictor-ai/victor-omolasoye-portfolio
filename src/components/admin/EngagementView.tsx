@@ -60,8 +60,8 @@ export function EngagementView({ data }: { data: EngagementData }) {
         <TrendChart
           data={data.daily}
           series={[
-            { key: 'interactions', label: 'Interactions', color: '#314CB6' },
-            { key: 'sessions', label: 'Sessions', color: '#FF9500' },
+            { key: 'interactions', label: 'Interactions', color: '#FF4B1F' },
+            { key: 'sessions', label: 'Sessions', color: '#FFB020' },
           ]}
           height={200}
           ariaLabel="Daily interactions and sessions"
@@ -102,10 +102,10 @@ export function EngagementView({ data }: { data: EngagementData }) {
             depth100: point.depth100,
           }))}
           series={[
-            { key: 'depth25', label: '25%', color: '#5AC8FA' },
-            { key: 'depth50', label: '50%', color: '#34C759' },
-            { key: 'depth75', label: '75%', color: '#FF9500' },
-            { key: 'depth100', label: '100%', color: '#AF52DE' },
+            { key: 'depth25', label: '25%', color: '#4DD6E8' },
+            { key: 'depth50', label: '50%', color: '#3DD68C' },
+            { key: 'depth75', label: '75%', color: '#FFB020' },
+            { key: 'depth100', label: '100%', color: '#C084FC' },
           ]}
           height={180}
           ariaLabel="Daily scroll depth events"

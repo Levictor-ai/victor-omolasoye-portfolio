@@ -5,7 +5,7 @@ import { Eyebrow } from './Badge';
 export type CtaVariant = 'light' | 'dark' | 'accent';
 
 const CTA_VARIANT: Record<CtaVariant, string> = {
-  light: 'bg-white/80 border border-ios-separator shadow-ios backdrop-blur-xl',
+  light: 'bg-ios-surface/80 border border-ios-separator shadow-ios backdrop-blur-xl',
   dark: 'bg-ios-navy border border-white/10',
     accent: 'bg-gradient-to-br from-ios-electric to-ios-bluePressed border border-ios-electric/40 shadow-ios-button',
 };
@@ -30,6 +30,7 @@ export function CtaSection({
   className,
 }: CtaSectionProps) {
   const dark = variant !== 'light';
+  const onEmber = variant === 'accent';
 
   return (
     <div
@@ -40,26 +41,41 @@ export function CtaSection({
       )}
     >
       {eyebrow && (
-        <Eyebrow accent={variant === 'light'} className={dark ? 'text-white/70' : undefined}>
+        <Eyebrow
+          accent={variant === 'light'}
+          className={onEmber ? 'text-ios-on-accent/75' : dark ? 'text-white/70' : undefined}
+        >
           {eyebrow}
         </Eyebrow>
       )}
       <h2
         className={cn(
           'text-balance font-ios text-5xl font-bold leading-[0.95] tracking-tight sm:text-6xl',
-          dark ? 'text-white' : 'text-ios-label',
+          onEmber ? 'text-ios-on-accent' : dark ? 'text-white' : 'text-ios-label',
         )}
       >
         {title}
       </h2>
       {lead && (
-        <p className={cn('max-w-xl text-lg leading-relaxed', dark ? 'text-white/75' : 'text-ios-secondary')}>
+        <p
+          className={cn(
+            'max-w-xl text-lg leading-relaxed',
+            onEmber ? 'text-ios-on-accent/75' : dark ? 'text-white/75' : 'text-ios-secondary',
+          )}
+        >
           {lead}
         </p>
       )}
       {actions && <div className="flex flex-wrap items-center justify-center gap-3">{actions}</div>}
       {note && (
-        <p className={cn('text-sm', dark ? 'text-white/60' : 'text-ios-secondary')}>{note}</p>
+        <p
+          className={cn(
+            'text-sm',
+            onEmber ? 'text-ios-on-accent/75' : dark ? 'text-white/60' : 'text-ios-secondary',
+          )}
+        >
+          {note}
+        </p>
       )}
     </div>
   );

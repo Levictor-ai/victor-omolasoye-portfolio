@@ -99,8 +99,8 @@ function PageLink({
   const classes = cn(
     className,
     current
-      ? 'border-transparent bg-ios-blue text-white shadow-ios-button'
-      : 'border-ios-separator bg-white/80 text-ios-secondary hover:border-ios-blue/30 hover:text-ios-blue',
+      ? 'border-transparent bg-ios-blue text-ios-on-accent shadow-ios-button'
+      : 'border-ios-separator bg-ios-surface/80 text-ios-secondary hover:border-ios-blue/30 hover:text-ios-blue',
     disabled && 'pointer-events-none opacity-40',
   );
 

@@ -47,7 +47,7 @@ export function PagesView({
                   aria-current={active ? 'page' : undefined}
                   className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors ${
                     active
-                      ? 'bg-ios-blue text-white'
+                      ? 'bg-ios-blue text-ios-on-accent'
                       : 'bg-ios-fill text-ios-secondary hover:text-ios-label'
                   }`}
                 >
@@ -70,7 +70,7 @@ export function PagesView({
                   aria-current={active ? 'page' : undefined}
                   className={`rounded-full px-2.5 py-1 text-[11px] font-semibold transition-colors ${
                     active
-                      ? 'bg-ios-label text-white'
+                      ? 'bg-ios-electric text-ios-on-accent'
                       : 'bg-ios-fill text-ios-secondary hover:text-ios-label'
                   }`}
                 >

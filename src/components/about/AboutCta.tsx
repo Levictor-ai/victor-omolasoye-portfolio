@@ -14,11 +14,11 @@ export function AboutCta({ profile }: { profile: ProfileData }) {
   ].filter((link): link is { label: string; href: string } => Boolean(link));
 
   return (
-    <section id="contact" className="scroll-mt-32 bg-white px-6 pb-24 pt-8 sm:px-8 lg:px-12">
+    <section id="contact" className="scroll-mt-32 bg-ios-page px-6 pb-24 pt-8 sm:px-8 lg:px-12">
       <Reveal>
         <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-ios-navy px-6 py-14 text-white sm:px-12 sm:py-18 lg:px-16 lg:py-20">
           <div
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(80%_90%_at_85%_0%,rgba(47,91,255,0.35),transparent_65%)]"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(80%_90%_at_85%_0%,rgba(255,75,31,0.3),transparent_65%)]"
             aria-hidden="true"
           />
           <span

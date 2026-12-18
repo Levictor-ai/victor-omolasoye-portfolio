@@ -12,7 +12,7 @@ import { track, trackEvent } from '@/lib/analytics';
 import { Button } from '@/components/ui/Button';
 
 const fieldClass =
-  'w-full rounded-ios-lg border border-ios-separator bg-white px-4 py-3.5 font-ios text-sm text-ios-ink placeholder:text-ios-tertiary outline-none transition-all duration-200 focus:border-ios-electric/60 focus:ring-4 focus:ring-ios-electric/10';
+  'w-full rounded-ios-lg border border-ios-separator bg-ios-grouped px-4 py-3.5 font-ios text-sm text-ios-ink placeholder:text-ios-tertiary outline-none transition-all duration-200 focus:border-ios-electric/60 focus:bg-ios-surface focus:ring-4 focus:ring-ios-electric/10';
 
 const labelClass =
   'mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ios-tertiary';
@@ -114,7 +114,7 @@ export function ContactForm({
         aria-live="polite"
         className="rounded-ios-2xl border border-ios-electric/20 bg-ios-pale p-6 text-center sm:p-8"
       >
-        <span className="mx-auto grid size-12 place-items-center rounded-full bg-ios-electric text-white">
+        <span className="mx-auto grid size-12 place-items-center rounded-full bg-ios-electric text-ios-on-accent">
           <CheckCircle2 className="size-6" strokeWidth={2.2} />
         </span>
         <h3 className="mt-5 text-xl font-bold tracking-tight text-ios-ink">
@@ -202,7 +202,7 @@ export function ContactForm({
                 required
                 className="peer sr-only"
               />
-              <span className="inline-flex rounded-full border border-ios-separator bg-white px-3 py-1.5 text-xs font-medium text-ios-secondary transition-all duration-200 peer-checked:border-ios-electric peer-checked:bg-ios-electric peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-ios-electric/30">
+              <span className="inline-flex rounded-full border border-ios-separator bg-ios-surface px-3 py-1.5 text-xs font-medium text-ios-secondary transition-all duration-200 peer-checked:border-ios-electric peer-checked:bg-ios-electric peer-checked:text-ios-on-accent peer-focus-visible:ring-2 peer-focus-visible:ring-ios-electric/30">
                 {type}
               </span>
             </label>

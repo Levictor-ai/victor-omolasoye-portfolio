@@ -405,7 +405,7 @@ function CaseStudyView({ project }: { project: ProjectData }) {
     <>
       {/* Hero */}
       <header className="mb-14">
-        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-ios-2xl border border-ios-separator bg-white">
+        <div className="relative aspect-[16/9] w-full overflow-hidden rounded-ios-2xl border border-ios-separator bg-ios-surface">
           {project.coverImage && (
             <Image
               src={project.coverImage}
@@ -459,7 +459,7 @@ function CaseStudyView({ project }: { project: ProjectData }) {
               {project.results.length > 0 && (
                 <div className="mt-8 grid max-w-3xl gap-px overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-separator sm:grid-cols-3">
                   {project.results.slice(0, 3).map((result) => (
-                    <div key={result.metric} className="bg-white p-6">
+                    <div key={result.metric} className="bg-ios-surface p-6">
                       <p className="text-3xl font-bold text-ios-ink">{result.value}</p>
                       <p className="mt-2 text-sm font-medium text-ios-ink">{result.metric}</p>
                       {result.description && (
@@ -595,7 +595,7 @@ function CaseStudyView({ project }: { project: ProjectData }) {
                               {block.images.map((img) => (
                                 <figure
                                   key={img.src}
-                                  className="overflow-hidden rounded-ios-xl bg-white/80 shadow-ios ring-1 ring-ios-separator"
+                                  className="overflow-hidden rounded-ios-xl bg-ios-surface/80 shadow-ios ring-1 ring-ios-separator"
                                 >
                                   <Image src={img.src} alt={img.alt} width={1200} height={900} className="h-auto w-full object-cover" />
                                   {img.caption && (
@@ -616,7 +616,7 @@ function CaseStudyView({ project }: { project: ProjectData }) {
                             {remaining.map((img) => (
                               <figure
                                 key={img.src}
-                                className="overflow-hidden rounded-ios-xl bg-white/80 shadow-ios ring-1 ring-ios-separator"
+                                className="overflow-hidden rounded-ios-xl bg-ios-surface/80 shadow-ios ring-1 ring-ios-separator"
                               >
                                 <Image src={img.src} alt={img.alt} width={1200} height={900} className="h-auto w-full object-cover" />
                                 {img.caption && (
@@ -665,7 +665,7 @@ function CaseStudyView({ project }: { project: ProjectData }) {
               <SectionHeading index={num('results')} title="Results & Reflection" />
               <div className="grid gap-px overflow-hidden rounded-ios-xl border border-ios-separator bg-ios-separator sm:grid-cols-3">
                 {project.results.map((result) => (
-                  <div key={result.metric} className="bg-white p-6">
+                  <div key={result.metric} className="bg-ios-surface p-6">
                     <p className="text-3xl font-bold text-ios-ink">{result.value}</p>
                     <p className="mt-2 text-sm font-medium text-ios-ink">{result.metric}</p>
                     {result.description && (
@@ -738,7 +738,7 @@ function ProjectEnquiry({ project }: { project: ProjectData }) {
   };
 
   return (
-    <section className="mt-16 rounded-ios-2xl border border-ios-separator bg-white/80 p-6 shadow-ios-soft sm:p-8">
+    <section className="mt-16 rounded-ios-2xl border border-ios-separator bg-ios-surface/80 p-6 shadow-ios-soft sm:p-8">
       <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ios-tertiary">
@@ -801,7 +801,7 @@ export default async function ProjectPage({
           }),
         ]}
       />
-      <main className="min-h-screen bg-white font-ios text-ios-ink">
+      <main className="min-h-screen bg-ios-page font-ios text-ios-ink">
       <article className="mx-auto max-w-7xl px-6 py-12 sm:px-8 lg:px-12">
           <a
             href="/projects"

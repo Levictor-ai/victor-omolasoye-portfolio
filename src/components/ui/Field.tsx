@@ -50,7 +50,7 @@ export function FieldShell({
 function controlClass(error?: boolean) {
   return cn(
     'w-full rounded-ios border border-transparent bg-ios-fill px-4 py-3.5 text-sm font-ios text-ios-label placeholder:text-ios-tertiary',
-    'transition-all duration-200 focus:border-ios-blue/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-ios-blue/20',
+    'transition-all duration-200 focus:border-ios-blue/40 focus:bg-ios-surface-raised focus:outline-none focus:ring-2 focus:ring-ios-blue/20',
     error &&
       'border-ios-red/40 bg-ios-red/5 focus:border-ios-red/50 focus:ring-ios-red/20',
     'disabled:cursor-not-allowed disabled:bg-ios-fill disabled:opacity-60',
@@ -200,7 +200,7 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(function Che
         id={checkboxId}
         type="checkbox"
         className={cn(
-          'mt-0.5 size-4 flex-none cursor-pointer accent-[#314CB6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-blue/40',
+          'mt-0.5 size-4 flex-none cursor-pointer accent-[#FF4B1F] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-blue/40',
           className,
         )}
         {...rest}

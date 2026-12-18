@@ -7,8 +7,8 @@ export type IconTileSize = 'sm' | 'md' | 'lg';
 const TILE_VARIANT: Record<IconTileVariant, string> = {
   default: 'bg-ios-fill text-ios-label border border-ios-separator',
   soft: 'bg-ios-blue/10 text-ios-blue border border-transparent',
-  accent: 'bg-ios-blue text-white border border-transparent shadow-ios-button',
-  ink: 'bg-ios-label text-white border border-transparent',
+  accent: 'bg-ios-blue text-ios-on-accent border border-transparent shadow-ios-button',
+  ink: 'bg-ios-surface-raised text-ios-ink border border-ios-separator',
 };
 
 const TILE_SIZE: Record<IconTileSize, string> = {

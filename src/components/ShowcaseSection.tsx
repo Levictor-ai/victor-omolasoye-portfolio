@@ -40,15 +40,15 @@ export function ShowcaseSection({ project }: { project: ProjectData }) {
           hidden: { opacity: 0, y: 24 },
           show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
         }}
-        className="overflow-hidden rounded-[2rem] bg-[#0F1115] text-white shadow-ios-lg"
+        className="relative overflow-hidden rounded-[2rem] border border-ios-separator bg-ios-surface text-white shadow-ios-lg"
       >
         <div className="grid gap-8 p-6 sm:p-10 lg:grid-cols-[1.02fr_1fr] lg:items-center lg:gap-12 lg:p-12">
           <div className="min-w-0">
             <div className="mb-6 flex flex-wrap items-center gap-2.5">
               <span className="inline-flex items-center gap-2 rounded-full bg-white/[0.07] px-3 py-1.5 text-[11px] font-medium uppercase tracking-[0.16em] text-white/70 ring-1 ring-inset ring-white/10">
                 <span className="relative flex size-2">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-400 opacity-75" />
-                  <span className="relative inline-flex size-2 rounded-full bg-amber-400" />
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ios-electric opacity-75" />
+                  <span className="relative inline-flex size-2 rounded-full bg-ios-electric" />
                 </span>
                 In development
               </span>

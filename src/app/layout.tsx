@@ -10,7 +10,7 @@ import { personSchema, websiteSchema } from '@/lib/schema';
 import './globals.css';
 
 export const viewport: Viewport = {
-  themeColor: '#F2F2F7',
+  themeColor: '#120D14',
   width: 'device-width',
   initialScale: 1,
 };
@@ -97,7 +97,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${jakarta.variable} ${bebasNeue.variable} ${roboto.variable} antialiased`}>
-      <body className="min-h-screen bg-white font-ios text-ios-ink">
+      <body className="min-h-screen bg-ios-page font-ios text-ios-ink">
         <JsonLd data={[personSchema(), websiteSchema()]} />
         <PageScrollReset />
         <PortfolioProvider>{children}</PortfolioProvider>

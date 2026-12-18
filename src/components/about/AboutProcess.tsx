@@ -33,7 +33,7 @@ export function AboutProcess() {
   return (
     <section id="process" className="relative scroll-mt-32 overflow-hidden bg-ios-navy text-white">
       <div
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_80%_0%,rgba(47,91,255,0.22),transparent_65%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_50%_at_80%_0%,rgba(255,75,31,0.22),transparent_65%)]"
         aria-hidden="true"
       />
       <div

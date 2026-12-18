@@ -49,7 +49,7 @@ export function Accordion({
             className={cn(
               variant === 'divided'
                 ? 'border-t border-ios-separator last:border-b'
-                : 'overflow-hidden rounded-ios-lg border border-ios-separator bg-white/80 shadow-ios backdrop-blur-xl',
+                : 'overflow-hidden rounded-ios-lg border border-ios-separator bg-ios-surface/80 shadow-ios backdrop-blur-xl',
             )}
           >
             <h3>
@@ -70,7 +70,7 @@ export function Accordion({
                 <span
                   className={cn(
                     'grid size-10 flex-none place-items-center rounded-full bg-ios-fill text-ios-secondary transition-all duration-200',
-                    isOpen && 'rotate-45 bg-ios-blue text-white shadow-ios-button',
+                    isOpen && 'rotate-45 bg-ios-blue text-ios-on-accent shadow-ios-button',
                   )}
                 >
                   <Plus className="size-4" strokeWidth={2.4} />
