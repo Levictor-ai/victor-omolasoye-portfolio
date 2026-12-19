@@ -3,7 +3,7 @@ import { Resend } from 'resend';
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const FROM = process.env.CONTACT_FROM_EMAIL ?? 'Portfolio Contact <onboarding@resend.dev>';
-const TO = process.env.CONTACT_TO_EMAIL ?? 'omolasoyevictorakinyemi@gmail.com';
+const TO = process.env.CONTACT_TO_EMAIL ?? 'hello.creativictor@gmail.com';
 
 export async function POST(req: Request) {
   try {

@@ -13,7 +13,7 @@ export const site = {
   shortDescription:
     'Product designer, brand designer and UI/UX designer in Lagos, Nigeria, crafting brands, digital products and web experiences.',
   location: 'Lagos, Nigeria',
-  email: 'omolasoyevictorakinyemi@gmail.com',
+  email: 'hello.creativictor@gmail.com',
   image: '/images/victor-profile.jpg',
   imageAlt: 'Victor Omolasoye, product and brand designer',
   locale: 'en_NG',

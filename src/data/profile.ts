@@ -66,7 +66,7 @@ My journey into design began in 2020 through curiosity and experimentation. What
 
 I'm always exploring the intersection of creativity, technology, and human experiences, driven by a desire to keep growing, create with purpose, and make meaningful contributions.`,
   avatar: '/images/victor-profile.jpg',
-  email: 'omolasoyevictorakinyemi@gmail.com',
+  email: 'hello.creativictor@gmail.com',
   location: 'Lagos, Nigeria',
   socials: {
     linkedin: 'https://www.linkedin.com/in/omolasoyevictor/',
@@ -147,7 +147,7 @@ I'm always exploring the intersection of creativity, technology, and human exper
     {
       question: 'How can I work with you?',
       answer:
-        'You can reach me via email at omolasoyevictorakinyemi@gmail.com or connect with me on LinkedIn. I typically respond within 24 hours.',
+        'You can reach me via email at hello.creativictor@gmail.com or connect with me on LinkedIn. I typically respond within 24 hours.',
     },
   ],
   resumeUrl: 'https://drive.google.com/file/d/18bYWCcV4bx5f2rkG3M-CyvL-rkh3gCdn/view?usp=sharing',

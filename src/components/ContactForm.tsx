@@ -37,7 +37,7 @@ const timelines = ['ASAP', '2–4 weeks', '1–2 months', 'Flexible'];
 
 export function ContactForm({
   className = '',
-  email = 'omolasoyevictorakinyemi@gmail.com',
+  email = 'hello.creativictor@gmail.com',
 }: {
   className?: string;
   email?: string;
