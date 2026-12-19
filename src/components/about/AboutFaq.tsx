@@ -1,6 +1,7 @@
 'use client';
 
 import type { FAQ } from '@/context/PortfolioContext';
+import { defaultProfile } from '@/data/profile';
 import { ButtonLink } from '@/components/ui/Button';
 import { Accordion } from '@/components/ui/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
@@ -10,6 +11,7 @@ export function AboutFaq({ faqs }: { faqs: FAQ[] }) {
 
   return (
     <section id="faq" className="scroll-mt-32 border-t border-ios-separator bg-ios-grouped/50">
+
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-20 sm:px-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16 lg:px-12 lg:py-28">
         <Reveal className="lg:sticky lg:top-24 lg:self-start">
           <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-ios-tertiary">
@@ -22,7 +24,11 @@ export function AboutFaq({ faqs }: { faqs: FAQ[] }) {
             If your question is not here, ask it directly. I usually reply within
             a day.
           </p>
-          <ButtonLink href="/contact" variant="outline" className="mt-6">
+          <ButtonLink
+            href={`mailto:${defaultProfile.email}`}
+            variant="outline"
+            className="mt-6"
+          >
             Ask me anything
           </ButtonLink>
         </Reveal>

@@ -1,6 +1,12 @@
 import type { Config } from 'tailwindcss';
 
-const helvetica = ['"Helvetica Neue"', 'Helvetica', 'Arial', 'sans-serif'];
+const primary = [
+  'var(--font-varela)',
+  '"Varela Round"',
+  'ui-sans-serif',
+  'system-ui',
+  'sans-serif',
+];
 
 const config: Config = {
   content: [
@@ -9,10 +15,10 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
-        sans: helvetica,
-        display: helvetica,
-        mono: helvetica,
-        ios: helvetica,
+        sans: primary,
+        display: primary,
+        mono: primary,
+        ios: primary,
       },
       fontSize: {
         'display-xl': ['4.5rem', { lineHeight: '1.08', fontWeight: '700', letterSpacing: '-0.006em' }],

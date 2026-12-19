@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -8,10 +9,9 @@ import { track } from '@/lib/analytics';
 import { usePortfolio } from '@/context/PortfolioContext';
 import type { ProfileData } from '@/context/PortfolioContext';
 import type { ProjectData } from '@/types/project';
-import { ProjectCard } from '@/components/ProjectCard';
-import { PersonalProjectCard } from '@/components/PersonalProjectCard';
+import { FeaturedProjectCard } from '@/components/FeaturedProjectCard';
+import { cn } from '@/lib/cn';
 import { HeroCoverCarousel } from '@/components/HeroCoverCarousel';
-import { ShowcaseSection } from '@/components/ShowcaseSection';
 import { projectInCategory } from '@/lib/projectCategories';
 import { BackToTop } from '@/components/BackToTop';
 import { Nav } from '@/components/Nav';
@@ -19,11 +19,40 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { ButtonLink, buttonClass } from '@/components/ui/Button';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { AboutCta } from '@/components/about/AboutCta';
-import {
-  useProjectFilter,
-  ProjectFilterTabs,
-  ProjectFilterStatus,
-} from '@/components/ProjectFilter';
+
+function pickRandomProjects(projects: ProjectData[], count = 4): ProjectData[] {
+  const pool = projects.filter(
+    (project) =>
+      !project.personal &&
+      project.period &&
+      project.subtitle !== 'Project Coming Soon' &&
+      Boolean(project.coverImage),
+  );
+
+  const shuffled = [...pool];
+  for (let i = shuffled.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+
+  return shuffled.slice(0, count);
+}
+
+function pickInitialProjects(projects: ProjectData[], count = 4): ProjectData[] {
+  const pool = projects.filter(
+    (project) =>
+      !project.personal &&
+      project.period &&
+      project.subtitle !== 'Project Coming Soon' &&
+      Boolean(project.coverImage),
+  );
+  const featured = [...pool].sort((a, b) => {
+    if (a.featured && !b.featured) return -1;
+    if (!a.featured && b.featured) return 1;
+    return (a.featuredOrder ?? Number.MAX_SAFE_INTEGER) - (b.featuredOrder ?? Number.MAX_SAFE_INTEGER);
+  });
+  return featured.slice(0, count);
+}
 
 function TypewriterText({ text, className }: { text: string; className?: string }) {
   return (
@@ -34,35 +63,28 @@ function TypewriterText({ text, className }: { text: string; className?: string 
   );
 }
 
-
-
 const HEADLINE = ['Designing', 'identities.', 'Building', 'experiences.'];
-const HEADLINE_HIGHLIGHT = new Set<number>([]);
 
 function HeroHeadline() {
   return (
     <h1
-      className="mb-5 block w-full"
+      className="mb-5 block w-full text-ios-ink"
       style={{
-        fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif',
-        color: '#101828',
         fontWeight: 600,
-        fontSize: 'clamp(2.75rem,6.5vw,5.25rem)',
-        lineHeight: 1.02,
-        letterSpacing: '-0.018em',
+        fontSize: 'clamp(2.5rem,6vw,5rem)',
+        lineHeight: 1.04,
+        letterSpacing: '-0.022em',
       }}
     >
-        <span className="sr-only">
-          Designing identities. Building experiences. &mdash; Victor Omolasoye, Brand &amp; Product
-          Designer
-        </span>
+      <span className="sr-only">
+        Designing identities. Building experiences. &mdash; Victor Omolasoye, Brand &amp; Product
+        Designer
+      </span>
       <span aria-hidden="true" className="block w-full text-balance">
         {HEADLINE.map((word, i) => (
           <span
             key={`${word}-${i}`}
-            className={`hero-word mr-[0.28em] inline-block ${
-              HEADLINE_HIGHLIGHT.has(i) ? 'text-ios-electric' : ''
-            }`}
+            className="hero-word mr-[0.28em] inline-block"
             style={{ animationDelay: `${0.16 + i * 0.055}s` }}
           >
             {word}
@@ -80,9 +102,7 @@ function AvailableBanner() {
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ios-green opacity-75" />
         <span className="relative inline-flex size-3 rounded-full bg-ios-green" />
       </span>
-      <span className="text-sm font-medium text-ios-label">
-        Open to work
-      </span>
+      <span className="text-sm font-medium text-ios-label">Open to work</span>
     </div>
   );
 }
@@ -96,11 +116,13 @@ function HeroSection({ profile, projects }: { profile: ProfileData; projects: Pr
   return (
     <section
       id="home"
-      className="bg-hero flex min-h-[calc(100dvh-57px)] w-full flex-col pt-16 pb-16 lg:min-h-[calc(100vh-57px)] lg:pt-24 lg:pb-24"
+      className="bg-hero flex min-h-[calc(100dvh-64px)] w-full flex-col pb-16 pt-16 lg:min-h-[calc(100vh-64px)] lg:pb-24 lg:pt-24"
     >
       <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-6 sm:px-8 lg:grid-cols-[1.05fr_1fr] lg:items-stretch lg:gap-12 lg:px-12 xl:gap-16">
         <div className="min-w-0 lg:order-2">
-          <div className="hero-rise" style={{ animationDelay: '0.02s' }}><AvailableBanner /></div>
+          <div className="hero-rise" style={{ animationDelay: '0.02s' }}>
+            <AvailableBanner />
+          </div>
           <div className="hero-rise" style={{ animationDelay: '0.07s' }}>
             <div className="mb-3 flex items-center gap-3">
               <div className="relative size-12 shrink-0 overflow-hidden rounded-full border-2 border-white shadow-ios">
@@ -137,36 +159,27 @@ function HeroSection({ profile, projects }: { profile: ProfileData; projects: Pr
             className="hero-rise flex w-full flex-col gap-3 sm:w-auto sm:flex-row"
             style={{ animationDelay: '0.18s' }}
           >
-            <motion.div
-              whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 0.97 }}
-              className="w-full sm:w-auto"
+            <ButtonLink
+              href="#contact"
+              onClick={() => track('cta_click', { location: 'hero', label: 'get_in_touch' })}
+              className="w-full px-7 py-4 sm:w-auto sm:px-8"
             >
-              <ButtonLink
-                href="/contact"
-                onClick={() => track('cta_click', { location: 'hero', label: 'get_in_touch' })}
-                className="w-full px-8 py-4 sm:w-auto sm:px-10"
-              >
-                Get in touch
-              </ButtonLink>
-            </motion.div>
-            <motion.a
-              whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 0.97 }}
+              Get in touch
+              <ArrowUpRight className="size-4" aria-hidden="true" />
+            </ButtonLink>
+            <a
               href={profile.resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => track('resume_click', { location: 'hero' })}
-              className={buttonClass({ variant: 'outline', className: 'w-full px-8 py-4 sm:w-auto sm:px-10' })}
+              className={buttonClass({
+                variant: 'outline',
+                className: 'w-full px-7 py-4 sm:w-auto sm:px-8',
+              })}
             >
-              <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                <polyline points="14 2 14 8 20 8" />
-                <line x1="16" y1="13" x2="8" y2="13" />
-                <line x1="16" y1="17" x2="8" y2="17" />
-              </svg>
               Resume
-            </motion.a>
+              <ArrowUpRight className="size-4" aria-hidden="true" />
+            </a>
           </div>
         </div>
         <div className="hero-rise w-full min-w-0 lg:order-1" style={{ animationDelay: '0.22s' }}>
@@ -177,11 +190,150 @@ function HeroSection({ profile, projects }: { profile: ProfileData; projects: Pr
   );
 }
 
-function ProjectsSection({ projects }: { projects: ProjectData[] }) {
-  const { activeCategory, setActiveCategory, filtered: filteredProjects } = useProjectFilter(
-    projects,
+function DisciplinePanel({
+  index,
+  title,
+  kicker,
+  description,
+  href,
+  cta,
+  projects,
+  tone,
+}: {
+  index: string;
+  title: string;
+  kicker: string;
+  description: string;
+  href: string;
+  cta: string;
+  projects: ProjectData[];
+  tone: 'light' | 'dark';
+}) {
+  const dark = tone === 'dark';
+  return (
+    <Link
+      href={href}
+      className={cn(
+        'group grid gap-8 overflow-hidden rounded-[24px] p-6 transition-transform duration-500 ease-out hover:-translate-y-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-black/30 focus-visible:ring-offset-4 sm:p-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-12 lg:p-12',
+        dark
+          ? 'bg-[#0E0E0E] text-white'
+          : 'border border-black/10 bg-[#F7F6F3] text-ios-ink',
+      )}
+    >
+      <div className="min-w-0">
+        <div className="flex items-center justify-between gap-4">
+          <span
+            className={cn(
+              'text-[11px] font-semibold uppercase tracking-[0.2em]',
+              dark ? 'text-white/45' : 'text-black/40',
+            )}
+          >
+            {index} &mdash; {kicker}
+          </span>
+          <span
+            className={cn(
+              'inline-flex size-10 items-center justify-center rounded-full border transition-colors duration-300',
+              dark
+                ? 'border-white/15 text-white group-hover:border-white group-hover:bg-white group-hover:text-ios-ink'
+                : 'border-black/10 text-ios-ink group-hover:border-ios-ink group-hover:bg-ios-ink group-hover:text-white',
+            )}
+          >
+            <ArrowUpRight className="size-4" aria-hidden="true" />
+          </span>
+        </div>
+
+        <h3 className="mt-6 text-[clamp(2rem,4vw,3.5rem)] font-semibold leading-[1] tracking-[-0.03em]">
+          {title}
+        </h3>
+        <p
+          className={cn(
+            'mt-3 max-w-md text-sm leading-relaxed sm:text-[15px]',
+            dark ? 'text-white/55' : 'text-black/55',
+          )}
+        >
+          {description}
+        </p>
+
+        <span
+          className={cn(
+            'mt-7 inline-flex items-center gap-2 text-sm font-semibold',
+            dark ? 'text-white' : 'text-ios-ink',
+          )}
+        >
+          {cta}
+          <span
+            aria-hidden="true"
+            className="inline-block transition-transform duration-300 group-hover:translate-x-1"
+          >
+            &rarr;
+          </span>
+        </span>
+      </div>
+
+      <div className="grid grid-cols-2 gap-3 sm:gap-4">
+        {projects.slice(0, 2).map((project) => (
+          <div
+            key={project.slug}
+            className={cn(
+              'relative aspect-[4/3] overflow-hidden rounded-xl',
+              dark ? 'bg-white/[0.06]' : 'bg-white',
+            )}
+          >
+            <Image
+              src={project.coverImage}
+              alt=""
+              fill
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+              sizes="(max-width: 1024px) 45vw, 24vw"
+            />
+          </div>
+        ))}
+      </div>
+    </Link>
   );
-  const visibleProjects = filteredProjects.slice(0, 5);
+}
+
+function DisciplinesSection({ projects }: { projects: ProjectData[] }) {
+  const brandProjects = projects.filter((project) => projectInCategory(project, 'brand'));
+  const productProjects = projects.filter((project) => projectInCategory(project, 'product'));
+
+  return (
+    <section
+      aria-label="Explore the two disciplines"
+      className="mx-auto max-w-7xl px-6 pb-6 pt-12 sm:px-8 lg:px-12 lg:pb-10 lg:pt-20"
+    >
+      <div className="grid grid-cols-1 gap-5 lg:gap-6">
+        <DisciplinePanel
+          index="01"
+          kicker="Visual Archive"
+          title="Brand Design"
+          description="Identity systems, logo design, packaging and campaigns — an image-led gallery of brands built to hold their character everywhere."
+          href="/brand"
+          cta="Explore Brand Design"
+          projects={brandProjects}
+          tone="light"
+        />
+        <DisciplinePanel
+          index="02"
+          kicker="Case Studies"
+          title="Product Design"
+          description="Research, user flows, interfaces and design systems — structured stories about solving real problems end to end."
+          href="/product"
+          cta="Explore Product Design"
+          projects={productProjects}
+          tone="dark"
+        />
+      </div>
+    </section>
+  );
+}
+
+function ProjectsSection({ projects }: { projects: ProjectData[] }) {
+  const [selected, setSelected] = useState<ProjectData[]>(() => pickInitialProjects(projects, 4));
+
+  useEffect(() => {
+    setSelected(pickRandomProjects(projects, 4));
+  }, [projects]);
 
   return (
     <motion.section
@@ -193,117 +345,52 @@ function ProjectsSection({ projects }: { projects: ProjectData[] }) {
         hidden: {},
         show: { transition: { staggerChildren: 0.08 } },
       }}
-      className="mb-20"
+      className="mb-20 scroll-mt-24"
     >
       <motion.div
         variants={{
           hidden: { opacity: 0, y: 20 },
           show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
         }}
-        className="mb-6"
+        className="mb-8"
       >
         <SectionHeading title="Selected Work" eyebrow="Featured Projects" />
       </motion.div>
-      <motion.div
-        variants={{
-          hidden: { opacity: 0, y: 20 },
-          show: { opacity: 1, y: 0, transition: { duration: 0.5, delay: 0.1 } },
-        }}
-        className="mb-6"
-      >
-        <ProjectFilterTabs
-          activeCategory={activeCategory}
-          onChange={setActiveCategory}
-        />
-      </motion.div>
-      <ProjectFilterStatus
-        activeCategory={activeCategory}
-        count={filteredProjects.length}
-      />
-      {filteredProjects.length > 0 ? (
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-2">
-          {visibleProjects.map((project, i) => (
-            <div key={project.slug} className="h-full">
-              <ProjectCard project={project} index={i} compactPreview />
-            </div>
-          ))}
-          <div className="h-full">
-            <Link
-              href="/projects"
-              className="group flex h-full min-h-[260px] flex-col items-center justify-center gap-3 rounded-[1.75rem] border border-dashed border-ios-separator-strong bg-white/80 p-6 text-center shadow-ios transition-all duration-300 hover:-translate-y-1 hover:border-ios-electric/30 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40"
-            >
-              <span className="flex size-12 items-center justify-center rounded-full bg-white text-ios-electric shadow-ios transition-transform duration-300 group-hover:scale-110">
-                <ArrowUpRight className="size-5" strokeWidth={2.2} />
-              </span>
-              <span className="text-lg font-semibold text-ios-label">View all projects</span>
-              <span className="text-sm text-ios-tertiary">
-                See the full collection of work
-              </span>
-            </Link>
-          </div>
+
+      {selected.length > 0 ? (
+        <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2">
+          {selected.map((project, i) => {
+            const wide = i === 0 || i === 3;
+            return (
+              <div key={project.slug} className={cn('h-full', wide && 'md:col-span-2')}>
+                <FeaturedProjectCard
+                  project={project}
+                  index={i}
+                  wide={wide}
+                  priority={i === 0}
+                />
+              </div>
+            );
+          })}
         </div>
       ) : (
-        <p className="text-body-md text-ios-tertiary">
-          No projects in this category yet.
-        </p>
+        <p className="text-body-md text-ios-tertiary">No projects yet.</p>
       )}
     </motion.section>
   );
 }
 
-function PersonalProjectsSection({ projects }: { projects: ProjectData[] }) {
-  const fadeUp = {
-    hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
-  };
-
-  const personal = projects
-    .filter((p) => p.personal)
-    .sort((a, b) => Number(b.slug === 'token-forge') - Number(a.slug === 'token-forge'));
-
-  if (personal.length === 0) return null;
-
-  return (
-    <motion.section
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, margin: '-50px' }}
-      variants={{
-        hidden: {},
-        show: { transition: { staggerChildren: 0.08 } },
-      }}
-      className="mb-20"
-    >
-      <motion.div variants={fadeUp}>
-        <SectionHeading title="Personal Projects" eyebrow="Built for the love of it" />
-      </motion.div>
-      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-2">
-        {personal.map((project, i) => (
-          <PersonalProjectCard key={project.slug} project={project} index={i} />
-        ))}
-      </div>
-    </motion.section>
-  );
-}
-
-export function HomeContent({
-  projects,
-  showcase,
-}: {
-  projects: ProjectData[];
-  showcase?: ProjectData | null;
-}) {
+export function HomeContent({ projects }: { projects: ProjectData[] }) {
   const profile = usePortfolio();
 
   return (
     <>
-      <Nav avatar={profile.avatar} />
+      <Nav />
       <main className="min-h-screen">
         <HeroSection profile={profile} projects={projects} />
-        <div className="mx-auto max-w-7xl px-6 py-6 sm:py-8 sm:px-8 lg:px-12">
+        <DisciplinesSection projects={projects} />
+        <div className="mx-auto max-w-7xl px-6 py-6 sm:px-8 sm:py-8 lg:px-12">
           <ProjectsSection projects={projects} />
-          {showcase && <ShowcaseSection project={showcase} />}
-          <PersonalProjectsSection projects={projects} />
         </div>
         <AboutCta profile={profile} />
       </main>

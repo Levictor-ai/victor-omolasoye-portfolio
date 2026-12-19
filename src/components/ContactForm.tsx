@@ -1,13 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { motion } from 'framer-motion';
-import {
-  AlertTriangle,
-  CheckCircle2,
-  ChevronDown,
-  Lock,
-} from 'lucide-react';
+import { AlertTriangle, CheckCircle2, Lock } from 'lucide-react';
 import { track, trackEvent } from '@/lib/analytics';
 import { Button } from '@/components/ui/Button';
 
@@ -16,24 +10,6 @@ const fieldClass =
 
 const labelClass =
   'mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ios-tertiary';
-
-const projectTypes = [
-  'Product design',
-  'Brand identity',
-  'Website',
-  'Design system',
-  'Something else',
-];
-
-const budgets = [
-  'Under $1k',
-  '$1k – $3k',
-  '$3k – $7k',
-  '$7k+',
-  'Not sure yet',
-];
-
-const timelines = ['ASAP', '2–4 weeks', '1–2 months', 'Flexible'];
 
 export function ContactForm({
   className = '',
@@ -56,26 +32,13 @@ export function ContactForm({
       ? requestedProject
       : '';
 
-    const projectType = String(formData.get('projectType') ?? '').trim();
-    const budget = String(formData.get('budget') ?? '').trim();
-    const timeline = String(formData.get('timeline') ?? '').trim();
-    const notes = String(formData.get('message') ?? '').trim();
-
-    const brief = [
-      projectType ? `Project type: ${projectType}` : '',
-      budget ? `Budget: ${budget}` : '',
-      timeline ? `Timeline: ${timeline}` : '',
-    ]
-      .filter(Boolean)
-      .join('\n');
-
     try {
       const res = await fetch('/api/contact', {
         method: 'POST',
         body: JSON.stringify({
           name: formData.get('name'),
           email: formData.get('email'),
-          message: [brief, notes].filter(Boolean).join('\n\n'),
+          message: formData.get('message'),
           company: formData.get('company'),
           project,
         }),
@@ -107,9 +70,7 @@ export function ContactForm({
 
   if (status === 'sent') {
     return (
-      <motion.div
-        initial={{ opacity: 0, y: 12 }}
-        animate={{ opacity: 1, y: 0 }}
+      <div
         role="status"
         aria-live="polite"
         className="rounded-ios-2xl border border-ios-electric/20 bg-ios-pale p-6 text-center sm:p-8"
@@ -117,19 +78,15 @@ export function ContactForm({
         <span className="mx-auto grid size-12 place-items-center rounded-full bg-ios-electric text-white">
           <CheckCircle2 className="size-6" strokeWidth={2.2} />
         </span>
-        <h3 className="mt-5 text-xl font-bold tracking-tight text-ios-ink">
+        <h3 className="mt-5 text-xl font-semibold tracking-tight text-ios-ink">
           Message sent.
         </h3>
         <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-ios-secondary">
-          Thanks for the context. I&rsquo;ll reply within one working day. If it
+          Thanks for reaching out. I&rsquo;ll reply within one working day. If it
           is urgent, email me directly.
         </p>
         <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-          <Button
-            type="button"
-            variant="outline"
-            onClick={() => setStatus('idle')}
-          >
+          <Button type="button" variant="outline" onClick={() => setStatus('idle')}>
             Send another message
           </Button>
           <a
@@ -139,19 +96,12 @@ export function ContactForm({
             Email directly
           </a>
         </div>
-      </motion.div>
+      </div>
     );
   }
 
   return (
-    <motion.form
-      onSubmit={handleSubmit}
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '-50px' }}
-      transition={{ duration: 0.5 }}
-      className={`space-y-5 ${className}`}
-    >
+    <form onSubmit={handleSubmit} className={`space-y-4 ${className}`}>
       <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
         <label htmlFor="company">Company</label>
         <input id="company" type="text" name="company" tabIndex={-1} autoComplete="off" />
@@ -160,13 +110,13 @@ export function ContactForm({
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label htmlFor="contact-name" className={labelClass}>
-            Your name
+            Name
           </label>
           <input
             id="contact-name"
             type="text"
             name="name"
-            placeholder="Ada Okafor"
+            placeholder="Your name"
             required
             autoComplete="name"
             maxLength={120}
@@ -190,85 +140,14 @@ export function ContactForm({
         </div>
       </div>
 
-      <fieldset>
-        <legend className={labelClass}>What do you need?</legend>
-        <div className="flex flex-wrap gap-2">
-          {projectTypes.map((type) => (
-            <label key={type} className="cursor-pointer">
-              <input
-                type="radio"
-                name="projectType"
-                value={type}
-                required
-                className="peer sr-only"
-              />
-              <span className="inline-flex rounded-full border border-ios-separator bg-white px-3 py-1.5 text-xs font-medium text-ios-secondary transition-all duration-200 peer-checked:border-ios-electric peer-checked:bg-ios-electric peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-ios-electric/30">
-                {type}
-              </span>
-            </label>
-          ))}
-        </div>
-      </fieldset>
-
-      <div className="grid gap-4 sm:grid-cols-2">
-        <div>
-          <label htmlFor="contact-budget" className={labelClass}>
-            Budget range
-          </label>
-          <div className="relative">
-            <select
-              id="contact-budget"
-              name="budget"
-              required
-              defaultValue=""
-              className={`${fieldClass} appearance-none pr-10`}
-            >
-              <option value="" disabled>
-                Select a range
-              </option>
-              {budgets.map((budget) => (
-                <option key={budget} value={budget}>
-                  {budget}
-                </option>
-              ))}
-            </select>
-            <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 size-4 -translate-y-1/2 text-ios-tertiary" />
-          </div>
-        </div>
-        <div>
-          <label htmlFor="contact-timeline" className={labelClass}>
-            Timeline
-          </label>
-          <div className="relative">
-            <select
-              id="contact-timeline"
-              name="timeline"
-              required
-              defaultValue=""
-              className={`${fieldClass} appearance-none pr-10`}
-            >
-              <option value="" disabled>
-                Select a timeline
-              </option>
-              {timelines.map((timeline) => (
-                <option key={timeline} value={timeline}>
-                  {timeline}
-                </option>
-              ))}
-            </select>
-            <ChevronDown className="pointer-events-none absolute right-3.5 top-1/2 size-4 -translate-y-1/2 text-ios-tertiary" />
-          </div>
-        </div>
-      </div>
-
       <div>
         <label htmlFor="contact-message" className={labelClass}>
-          The brief
+          Message
         </label>
         <textarea
           id="contact-message"
           name="message"
-          placeholder="What are you building? Who is it for? What does success look like?"
+          placeholder="Tell me what you're building and how I can help."
           rows={5}
           required
           maxLength={4000}
@@ -276,42 +155,39 @@ export function ContactForm({
         />
       </div>
 
-      <p className="flex items-center gap-1.5 text-[11px] leading-relaxed text-ios-tertiary">
-        <Lock className="size-3.5 shrink-0" />
-        Your details stay between us. No newsletters, no spam.
-      </p>
-
       {status === 'error' && (
         <p
           role="alert"
           className="flex items-start gap-2 rounded-ios-lg border border-ios-red/20 bg-ios-red/5 p-3 text-xs leading-relaxed text-ios-red"
         >
           <AlertTriangle className="mt-0.5 size-3.5 shrink-0" />
-          Something went wrong. Please try again or email me directly at{' '}
-          <a
-            href={`mailto:${email}`}
-            className="font-semibold underline"
-          >
+          Something went wrong. Please try again or email me at{' '}
+          <a href={`mailto:${email}`} className="font-semibold underline">
             {email}
           </a>
           .
         </p>
       )}
 
-      <Button
-        type="submit"
-        variant="primary"
-        block
-        loading={status === 'sending'}
-        className="py-4"
-      >
-        {status === 'sending' ? 'Sending…' : 'Send the brief'}
-      </Button>
+      <div className="flex flex-col gap-4 pt-1 sm:flex-row sm:items-center sm:justify-between">
+        <p className="flex items-center gap-1.5 text-[11px] leading-relaxed text-ios-tertiary">
+          <Lock className="size-3.5 shrink-0" />
+          Your details stay between us. No spam.
+        </p>
+        <Button
+          type="submit"
+          variant="primary"
+          loading={status === 'sending'}
+          className="w-full px-6 py-3.5 sm:w-auto"
+        >
+          {status === 'sending' ? 'Sending…' : 'Send message'}
+        </Button>
+      </div>
 
       <p aria-live="polite" className="sr-only">
         {status === 'sending' && 'Sending your message'}
         {status === 'error' && 'There was an error sending your message'}
       </p>
-    </motion.form>
+    </form>
   );
 }

@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import {
@@ -23,6 +24,11 @@ import { buildStudyDoc } from '@/lib/projectStudyDoc';
 import { ButtonLink } from '@/components/ui/Button';
 import { QuoteCard } from '@/components/ui/QuoteCard';
 import { SiteFooter } from '@/components/SiteFooter';
+import { Nav } from '@/components/Nav';
+import {
+  sectionHrefForProject,
+  sectionLabelForProject,
+} from '@/lib/portfolioSections';
 import { defaultProfile } from '@/data/profile';
 
 export async function generateStaticParams() {
@@ -704,22 +710,30 @@ function CaseStudyView({ project }: { project: ProjectData }) {
   );
 }
 
-function MoreProjects({ projects }: { projects: ProjectData[] }) {
+function MoreProjects({
+  projects,
+  allHref,
+  allLabel,
+}: {
+  projects: ProjectData[];
+  allHref: string;
+  allLabel: string;
+}) {
   if (projects.length === 0) return null;
 
   return (
     <section className="mt-20 border-t border-ios-separator pt-12">
       <div className="mb-6 flex flex-wrap items-baseline justify-between gap-2">
-        <h2 className="text-2xl font-bold tracking-tight text-ios-ink sm:text-3xl">
+        <h2 className="text-2xl font-semibold tracking-tight text-ios-ink sm:text-3xl">
           More Projects
         </h2>
-        <a
-          href="/projects"
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-ios-electric transition-colors hover:text-ios-electric"
+        <Link
+          href={allHref}
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-ios-ink underline decoration-black/20 underline-offset-4 transition-colors hover:decoration-ios-ink"
         >
-          View all projects
+          {allLabel}
           <ArrowUpRight className="size-4" />
-        </a>
+        </Link>
       </div>
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projects.map((project, i) => (
@@ -752,7 +766,9 @@ function ProjectEnquiry({ project }: { project: ProjectData }) {
           </p>
         </div>
         <ButtonLink
-          href={`/contact?project=${encodeURIComponent(project.slug)}`}
+          href={`mailto:${defaultProfile.email}?subject=${encodeURIComponent(
+            `Project enquiry: ${project.title}`,
+          )}`}
           icon={<ArrowUpRight className="size-4" />}
           className="shrink-0"
           {...tracking}
@@ -777,6 +793,14 @@ export default async function ProjectPage({
   }
 
   const suggestedProjects = getSuggestedProjects(slug, 3);
+  const sectionHref = sectionHrefForProject(project);
+  const sectionLabel = sectionLabelForProject(project);
+  const navSection =
+    project.category === 'brand'
+      ? 'brand'
+      : project.category === 'product'
+        ? 'product'
+        : null;
 
   return (
     <>
@@ -784,7 +808,7 @@ export default async function ProjectPage({
         data={[
           breadcrumbSchema([
             { name: 'Home', path: '/' },
-            { name: 'Projects', path: '/projects' },
+            { name: sectionLabel, path: sectionHref },
             { name: project.title, path: `/projects/${slug}` },
           ]),
           projectSchema({
@@ -801,15 +825,16 @@ export default async function ProjectPage({
           }),
         ]}
       />
+      <Nav section={navSection} />
       <main className="min-h-screen bg-white font-ios text-ios-ink">
       <article className="mx-auto max-w-7xl px-6 py-12 sm:px-8 lg:px-12">
-          <a
-            href="/projects"
+          <Link
+            href={sectionHref}
             className="mb-10 inline-flex items-center gap-2 text-sm text-ios-ink transition-colors hover:text-ios-electric"
           >
             <ArrowUpRight className="size-4 rotate-180" />
-            Back to projects
-          </a>
+            Back to {sectionLabel}
+          </Link>
 
         {project.study ? (
           <StudyCaseStudy project={project} />
@@ -820,7 +845,11 @@ export default async function ProjectPage({
           />
         )}
         <ProjectEnquiry project={project} />
-        <MoreProjects projects={suggestedProjects} />
+        <MoreProjects
+          projects={suggestedProjects}
+          allHref={sectionHref}
+          allLabel={`View all ${sectionLabel}`}
+        />
       </article>
       <SiteFooter profile={defaultProfile} />
       <BackToTop />

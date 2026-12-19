@@ -26,7 +26,7 @@ export function ProjectsContent({ projects }: { projects: ProjectData[] }) {
 
   return (
     <>
-      <Nav avatar={profile.avatar} />
+      <Nav />
       <main id="projects" className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -47,14 +47,14 @@ export function ProjectsContent({ projects }: { projects: ProjectData[] }) {
                 <span className="text-ios-tertiary">Focused views:</span>
                 <Link
                   href="/brand"
-                  className="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-medium text-white/70 transition-colors hover:text-white"
+                  className="inline-flex items-center gap-1 rounded-full border border-black/10 px-3 py-1 font-medium text-black/60 transition-colors hover:border-black/25 hover:text-ios-ink"
                 >
                   Brand design
                   <ArrowUpRight className="size-3.5" />
                 </Link>
                 <Link
                   href="/product"
-                  className="inline-flex items-center gap-1 rounded-full bg-white/10 px-3 py-1 font-medium text-white/70 transition-colors hover:text-white"
+                  className="inline-flex items-center gap-1 rounded-full border border-black/10 px-3 py-1 font-medium text-black/60 transition-colors hover:border-black/25 hover:text-ios-ink"
                 >
                   Product design
                   <ArrowUpRight className="size-3.5" />

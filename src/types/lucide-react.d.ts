@@ -55,4 +55,9 @@ declare module 'lucide-react' {
   export const House: Icon;
   export const Lightbulb: Icon;
   export const Ruler: Icon;
+  export const Menu: Icon;
+  export const X: Icon;
+  export const Linkedin: Icon;
+  export const Sun: Icon;
+  export const Moon: Icon;
 }

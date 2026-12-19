@@ -47,7 +47,7 @@ export default function BlogPage() {
           }),
         ]}
       />
-      <Nav avatar={defaultProfile.avatar} />
+      <Nav />
       <BlogContent posts={posts} tags={tags} description={description} />
       <SiteFooter profile={defaultProfile} />
       <BackToTop />

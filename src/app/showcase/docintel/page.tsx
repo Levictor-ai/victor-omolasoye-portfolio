@@ -9,6 +9,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { breadcrumbSchema } from '@/lib/schema';
 import { StudyDocCaseStudy } from '@/components/StudyDocCaseStudy';
 import { SiteFooter } from '@/components/SiteFooter';
+import { Nav } from '@/components/Nav';
 import { BackToTop } from '@/components/BackToTop';
 import { defaultProfile } from '@/data/profile';
 
@@ -45,14 +46,15 @@ export default function DocIntelShowcasePage() {
           { name: project.title, path: '/showcase/docintel' },
         ])}
       />
+      <Nav section="product" />
       <main className="min-h-screen bg-white font-ios text-ios-ink">
         <article className="mx-auto max-w-7xl px-6 py-12 sm:px-8 lg:px-12">
           <Link
-            href="/#lab"
+            href="/product"
             className="mb-10 inline-flex items-center gap-2 text-sm text-ios-ink transition-colors hover:text-ios-electric"
           >
             <ArrowUpRight className="size-4 rotate-180" />
-            Back to showcase
+            Back to Product Design
           </Link>
 
           <StudyDocCaseStudy

@@ -72,7 +72,7 @@ export function TrackProjectsContent({
 
   return (
     <>
-      <Nav avatar={profile.avatar} />
+      <Nav />
       <main className="w-full px-6 py-16">
         <Link
           href="/projects"

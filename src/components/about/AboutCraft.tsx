@@ -107,7 +107,7 @@ export function AboutCraft({ profile }: { profile: ProfileData }) {
   const marquee = [...toolNames, ...toolNames];
 
   return (
-    <section id="craft" className="scroll-mt-32 bg-white">
+    <section id="craft" className="scroll-mt-32 border-t border-ios-separator bg-white">
       <span id="services" className="block scroll-mt-32" aria-hidden="true" />
       <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <Reveal>

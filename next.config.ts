@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
         destination: '/showcase/docintel',
         permanent: true,
       },
+      {
+        source: '/contact',
+        destination: '/about',
+        permanent: true,
+      },
     ];
   },
   async headers() {

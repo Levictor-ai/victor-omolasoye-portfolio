@@ -153,8 +153,11 @@ export function AboutHero({ profile }: { profile: ProfileData }) {
             transition={{ duration: 0.55, delay: 0.3 }}
             className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap"
           >
-            <ButtonLink href="/contact" className="w-full px-7 py-4 sm:w-auto">
-              Start a conversation
+            <ButtonLink
+              href={`mailto:${profile.email}`}
+              className="w-full px-7 py-4 sm:w-auto"
+            >
+              Let&rsquo;s work together
               <ArrowUpRight className="size-4" />
             </ButtonLink>
             <a

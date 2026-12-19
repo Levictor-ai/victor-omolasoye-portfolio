@@ -25,7 +25,7 @@ export function AboutProof({
   if (testimonials.length === 0) return null;
 
   return (
-    <section id="proof" className="scroll-mt-32 bg-[#F7F7FA]">
+    <section id="proof" className="scroll-mt-32 border-t border-ios-separator bg-white">
       <div className="mx-auto max-w-7xl px-6 py-20 sm:px-8 lg:px-12 lg:py-28">
         <Reveal>
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-end">

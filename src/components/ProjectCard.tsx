@@ -4,122 +4,109 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowUpRight, MapPin, Clock } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { track } from '@/lib/analytics';
 import type { ProjectData } from '@/types/project';
+import { cn } from '@/lib/cn';
+import { categoryLabel } from '@/lib/portfolioSections';
 
 interface ProjectCardProps {
   project: ProjectData;
   index?: number;
   compactPreview?: boolean;
+  /** Full-width card in the 1 / 2 / 1 homepage layout. */
+  wide?: boolean;
 }
 
 const CARD_CLASSES =
-  'group relative flex h-full flex-col overflow-hidden rounded-ios-xl border border-ios-separator bg-white/95 sm:bg-white/80 font-ios shadow-ios sm:backdrop-blur-xl transition-all duration-300 ease-out hover:-translate-y-1 hover:border-ios-separator-strong hover:bg-white hover:shadow-ios-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ios-electric/40';
+  'group flex h-full flex-col font-ios focus-visible:outline-none';
 
-export function ProjectCard({ project, index = 0, compactPreview = false }: ProjectCardProps) {
+export function ProjectCard({
+  project,
+  index = 0,
+  compactPreview = false,
+  wide = false,
+}: ProjectCardProps) {
   const [imgError, setImgError] = useState(false);
-  const isUpcoming = !project.period;
+  const isUpcoming = !project.period || project.subtitle === 'Project Coming Soon';
 
   const cardContent = (
     <>
-      {/* Cover Image */}
-      <div className={`relative m-1.5 mb-0 overflow-hidden rounded-ios-lg bg-ios-fill ${compactPreview ? 'aspect-[2/1]' : 'aspect-[16/10]'}`}>
+      {/* Cover */}
+      <div
+        className={cn(
+          'relative w-full overflow-hidden rounded-2xl border border-black/[0.06] bg-[#F2F2EF]',
+          wide
+            ? 'aspect-[16/10] md:aspect-[21/9]'
+            : compactPreview
+              ? 'aspect-[16/10]'
+              : 'aspect-[16/11]',
+        )}
+      >
         {project.coverImage && !imgError ? (
           <Image
             src={project.coverImage}
-            alt={project.title}
+            alt={`${project.title} — ${project.subtitle}`}
             fill
-            className={`object-cover transition-transform duration-500 ${isUpcoming ? '' : 'group-hover:scale-[1.04]'}`}
-            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            className={cn(
+              'object-cover transition-transform duration-700 ease-out',
+              !isUpcoming && 'group-hover:scale-[1.03]',
+            )}
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 40vw"
             onError={() => setImgError(true)}
           />
         ) : null}
-        <div
-          className="absolute inset-0 opacity-20"
-          style={{
-            background: `radial-gradient(ellipse at center, ${project.color ?? '#1A1A1A'}33 0%, transparent 70%)`,
-          }}
-        />
-        <div
-          className="pointer-events-none absolute inset-0 rounded-ios-lg ring-1 ring-inset ring-ios-separator"
-          aria-hidden="true"
-        />
       </div>
 
-      {/* Content */}
-      <div className="flex flex-1 flex-col gap-2.5 p-5">
-        {/* Meta */}
-        <div className="flex items-center gap-3 text-xs text-ios-tertiary">
+      {/* Editorial caption */}
+      <div className="flex flex-1 flex-col pt-4">
+        <div className="flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-black/40">
+          <span className="tabular-nums text-ios-ink">
+            {String(index + 1).padStart(2, '0')}
+          </span>
+          <span className="h-px w-4 bg-black/20" aria-hidden="true" />
+          <span className="truncate">{categoryLabel(project.category)}</span>
           {project.period && (
-            <span className="flex items-center gap-1.5">
-              <Clock className="size-3" />
+            <span className="ml-auto shrink-0 normal-case tracking-normal text-black/35">
               {project.period}
             </span>
           )}
-          {project.regions.length > 0 && (
-            <span className="flex items-center gap-1.5">
-              <MapPin className="size-3" />
-              {project.regions[0]}
-              {project.regions.length > 1 && ` +${project.regions.length - 1}`}
-            </span>
-          )}
-          <span className="ml-auto font-mono text-[11px] text-ios-quaternary">
-            {String(index + 1).padStart(2, '0')}
-          </span>
         </div>
 
-        {/* Title & subtitle */}
-        <div>
-          <h3 className="text-lg font-semibold tracking-tight text-ios-label transition-colors duration-300 group-hover:text-ios-electric">
-            {project.title}
-          </h3>
-          <p className="mt-1 text-sm leading-relaxed text-ios-secondary">{project.subtitle}</p>
-        </div>
-
-        {/* Role */}
-        {project.role && (
-          <p className="text-xs font-medium text-ios-tertiary">
-            {project.role}
-            {project.company ? ` @ ${project.company}` : ''}
-          </p>
-        )}
-
-        {/* Tags + action */}
-        <div className="mt-auto flex flex-wrap items-center gap-2 pt-2">
-          {project.techStack.slice(0, 3).map((tech) => (
-            <span
-              key={tech.name}
-              className="rounded-full bg-ios-fill px-2.5 py-1 text-[11px] font-medium text-ios-secondary"
-            >
-              {tech.name}
-            </span>
-          ))}
-          {project.techStack.length > 3 && (
-            <span className="rounded-full bg-ios-fill px-2.5 py-1 text-[11px] font-medium text-ios-tertiary">
-              +{project.techStack.length - 3}
-            </span>
-          )}
+        <div className="mt-2.5 flex items-start justify-between gap-4">
+          <div className="min-w-0">
+            <h3 className="text-xl font-semibold tracking-[-0.02em] text-ios-ink sm:text-2xl">
+              {project.title}
+            </h3>
+            <p className="mt-1 text-sm leading-relaxed text-black/55">{project.subtitle}</p>
+          </div>
           {isUpcoming ? (
-            <span className="ml-auto inline-flex shrink-0 items-center rounded-full bg-ios-fill px-3 py-1.5 text-[11px] font-medium text-ios-secondary">
+            <span className="mt-1 shrink-0 rounded-full border border-black/10 px-3 py-1 text-[11px] font-medium text-black/50">
               Coming soon
             </span>
           ) : (
-            <span className="ml-auto inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-ios-fill text-ios-secondary transition-all duration-300 group-hover:bg-ios-electric group-hover:text-white group-hover:shadow-ios-button">
-              <ArrowUpRight className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <span className="mt-1 inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-black/10 text-ios-ink transition-colors duration-300 group-hover:border-ios-ink group-hover:bg-ios-ink group-hover:text-white">
+              <ArrowUpRight className="size-4" aria-hidden="true" />
             </span>
           )}
         </div>
+
+        {project.role && (
+          <p className="mt-2 text-xs text-black/40">
+            {project.role}
+            {project.company ? ` — ${project.company}` : ''}
+          </p>
+        )}
       </div>
     </>
   );
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 24 }}
+      initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-50px' }}
-      transition={{ duration: 0.4, delay: Math.min(index, 3) * 0.08 }}
+      transition={{ duration: 0.45, delay: Math.min(index, 3) * 0.06 }}
       className="h-full"
     >
       {isUpcoming ? (

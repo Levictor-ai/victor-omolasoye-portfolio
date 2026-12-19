@@ -10,6 +10,7 @@ import { AboutReadingProgress } from '@/components/about/AboutProgress';
 import { AboutStory } from '@/components/about/AboutStory';
 import { AboutCraft } from '@/components/about/AboutCraft';
 import { AboutProcess } from '@/components/about/AboutProcess';
+import { AboutWriting } from '@/components/about/AboutWriting';
 import { AboutProof } from '@/components/about/AboutProof';
 import { AboutRecord } from '@/components/about/AboutRecord';
 import { AboutFaq } from '@/components/about/AboutFaq';
@@ -20,13 +21,14 @@ export function AboutClient({ projects }: { projects: ProjectData[] }) {
 
   return (
     <>
-      <Nav avatar={profile.avatar} />
+      <Nav />
       <AboutReadingProgress />
       <main className="font-ios">
         <AboutHero profile={profile} />
         <AboutStory profile={profile} />
         <AboutCraft profile={profile} />
         <AboutProcess />
+        <AboutWriting />
         <AboutProof profile={profile} projects={projects} />
         <AboutRecord profile={profile} />
         <AboutFaq faqs={profile.faqs} />

@@ -86,7 +86,7 @@ export default async function BlogPostPage({
           ]),
         ]}
       />
-      <Nav avatar={defaultProfile.avatar} />
+      <Nav />
       <main className="mx-auto min-h-screen max-w-3xl px-6 py-12 sm:px-8 sm:py-16">
         <Link
           href="/blog"

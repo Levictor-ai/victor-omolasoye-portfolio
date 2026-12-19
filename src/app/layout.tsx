@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import localFont from 'next/font/local';
 import { PortfolioProvider } from '@/context/PortfolioContext';
 import { PageScrollReset } from '@/components/PageScrollReset';
 import { Analytics } from '@/components/Analytics';
@@ -8,8 +9,18 @@ import { primaryKeywords, SITE_URL, site } from '@/lib/seo';
 import { personSchema, websiteSchema } from '@/lib/schema';
 import './globals.css';
 
+const varelaRound = localFont({
+  src: './fonts/varela-round.woff2',
+  variable: '--font-varela',
+  weight: '400',
+  style: 'normal',
+  display: 'swap',
+  fallback: ['Varela Round', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+  preload: true,
+});
+
 export const viewport: Viewport = {
-  themeColor: '#F2F2F7',
+  themeColor: '#FFFFFF',
   width: 'device-width',
   initialScale: 1,
 };
@@ -75,7 +86,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={varelaRound.variable}>
       <body className="min-h-screen bg-white font-ios text-ios-ink">
         <JsonLd data={[personSchema(), websiteSchema()]} />
         <PageScrollReset />

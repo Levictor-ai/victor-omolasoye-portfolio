@@ -22,7 +22,7 @@ export function AboutStory({ profile }: { profile: ProfileData }) {
   const currentRole = profile.experience[0];
 
   return (
-    <section id="story" className="relative scroll-mt-32 overflow-hidden bg-[#F7F7FA]">
+    <section id="story" className="relative scroll-mt-32 overflow-hidden border-t border-ios-separator bg-[#F7F7FA]">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 sm:px-8 lg:grid-cols-[190px_minmax(0,1fr)_260px] lg:gap-14 lg:px-12 lg:py-28">
         <Reveal className="lg:sticky lg:top-24 lg:self-start">
           <p className="font-mono text-[10px] uppercase tracking-[0.24em] text-ios-tertiary">

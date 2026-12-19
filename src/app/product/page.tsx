@@ -1,12 +1,17 @@
 import type { Metadata } from 'next';
 import { PortfolioProvider } from '@/context/PortfolioContext';
-import { TrackProjectsContent } from '@/components/TrackProjectsContent';
+import { Nav } from '@/components/Nav';
+import { ProductShowcase } from '@/components/ProductShowcase';
+import { AlsoExplore } from '@/components/AlsoExplore';
+import { SiteFooter } from '@/components/SiteFooter';
+import { BackToTop } from '@/components/BackToTop';
 import { JsonLd } from '@/components/JsonLd';
-import { getAllProjects } from '@/lib/projects';
+import { getAllProjects, getProject } from '@/lib/projects';
 import { projectInCategory } from '@/lib/projectCategories';
 import { breadcrumbSchema, collectionSchema } from '@/lib/schema';
 import { pageMetadata } from '@/lib/seo';
 import { getTrack } from '@/lib/tracks';
+import { defaultProfile } from '@/data/profile';
 
 const track = getTrack('product');
 
@@ -19,9 +24,17 @@ export const metadata: Metadata = pageMetadata({
 
 export default function ProductTrackPage() {
   const projects = getAllProjects();
-  const items = projects
-    .filter((project) => projectInCategory(project, 'product'))
-    .map((project) => ({ name: project.title, path: `/projects/${project.slug}` }));
+  const productProjects = projects.filter((project) => projectInCategory(project, 'product'));
+  const personal = projects.filter((project) => project.personal);
+  const showcase = getProject('docintel');
+
+  const items = [
+    ...productProjects.map((project) => ({
+      name: project.title,
+      path: `/projects/${project.slug}`,
+    })),
+    ...(showcase ? [{ name: showcase.title, path: `/showcase/${showcase.slug}` }] : []),
+  ];
 
   return (
     <>
@@ -29,7 +42,6 @@ export default function ProductTrackPage() {
         data={[
           breadcrumbSchema([
             { name: 'Home', path: '/' },
-            { name: 'Work', path: '/projects' },
             { name: 'Product Design', path: '/product' },
           ]),
           collectionSchema({
@@ -41,7 +53,19 @@ export default function ProductTrackPage() {
         ]}
       />
       <PortfolioProvider>
-        <TrackProjectsContent track={track} projects={projects} />
+        <Nav />
+        <ProductShowcase
+          projects={productProjects}
+          showcase={showcase}
+          personal={personal}
+        />
+        <AlsoExplore
+          href="/brand"
+          label="Brand Design"
+          description="Identity systems, logo design, packaging and campaigns — browse the visual archive."
+        />
+        <SiteFooter profile={defaultProfile} />
+        <BackToTop />
       </PortfolioProvider>
     </>
   );
