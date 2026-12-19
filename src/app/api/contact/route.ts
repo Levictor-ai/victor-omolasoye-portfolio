@@ -35,9 +35,14 @@ export async function POST(req: Request) {
     const projectSlug =
       typeof project === 'string' && /^[a-z0-9-]{1,80}$/i.test(project) ? project : '';
 
-    const resend = new Resend(process.env.RESEND_API_KEY!);
+    if (!process.env.RESEND_API_KEY) {
+      console.error('Contact form error: RESEND_API_KEY is not configured');
+      return Response.json({ error: 'Email service is not configured' }, { status: 500 });
+    }
 
-    await resend.emails.send({
+    const resend = new Resend(process.env.RESEND_API_KEY);
+
+    const { data, error } = await resend.emails.send({
       from: FROM,
       to: [TO],
       subject: projectSlug
@@ -54,8 +59,17 @@ export async function POST(req: Request) {
       ].join('\n'),
     });
 
-    return Response.json({ ok: true });
-  } catch {
+    if (error) {
+      console.error('Contact form Resend error:', error);
+      return Response.json(
+        { error: error.message ?? 'Failed to send' },
+        { status: 502 },
+      );
+    }
+
+    return Response.json({ ok: true, id: data?.id });
+  } catch (err) {
+    console.error('Contact form error:', err);
     return Response.json({ error: 'Failed to send' }, { status: 500 });
   }
 }
